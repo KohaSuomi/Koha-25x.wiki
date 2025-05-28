@@ -261,8 +261,182 @@ This enhancement adds an easier way to format dates in notices, and minimise pot
 – Date and time field: [% borrower.lastseen.strftime(“%d-%m-%y %H:%M”) %]
 – Locale: [% borrower.dateexpiry.strftime(“%d %B %Y”, “nl_NL”) %]
 
+## Asiakkaat
 
+* [25947](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=25947) Improve locked account message in brief patron info in staff interface
 
+* [26744](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=26744) Log changes to extended patron attributes
 
+The enhancements allows for the logging of patron attribute types when adding, removing, or updating them in a patron record.
 
+* [35635](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35635) Expand patron attribute type mandatory field to allow different settings for OPAC and staff interface
 
+This enhancement expands the patron attribute type “Mandatory” field, allowing for different configurations for the OPAC and the staff interface.
+
+* [38532](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38532) Show both credits and debits on checkouts and details tabs in staff
+
+This fixes the patron check out and details pages. They now show both charges and credits, for example:
+– Charges: Patron has outstanding charges of 10.00.
+– Credits: Patron has outstanding credits of 35.00
+Previously, the pages only listed the charges – which could be misleading.
+
+* [39452](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39452) Log cardnumber changes as distinct action within borrower logs
+
+* [39579](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39579) Add ability to restrict patron date of birth on self registration
+
+This new feature adds a new system preference PatronSelfRegistrationAgeRestriction to restrict the maximum age of patrons self registering.
+
+## Raportit
+
+* [32034](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=32034) Library branch transfers should be in the action logs
+
+* [37050](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37050) Add select2 to SQL report multi select
+
+When writing SQL reports with SQL runtime parameters for selecting multiple items from a list, this is now easier with a Select2-style pull-down that allows for searching and displays choices as a list with ‘x’ for easy removal of previous selections.
+
+## Tiedonhaku
+
+* [36729](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36729) Add publisher/distributor number (MARC21 028$a) to standard identifier search index
+
+This enhancement adds 028$a (MARC21 – Publisher or distributor number) to the standard number (standard-identifier) search index, searchable using the Advanced search > Standard number (in the staff interface and OPAC).
+
+Note: This change only affects new installations, or when resetting mappings. To update existing installations, either manually make the change and reindex, or reset the mappings and reindex. It may also require updating your bibliographic frameworks.
+
+* [38694](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38694) Boost exact title matches in Elasticsearch
+
+## Kausijulkaisut
+
+* [35152](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35152) Convert RoutingListNote system preference to additional contents
+
+This enhancement converts the RoutingListNote system preference to an HTML customization, making it possible to have language- and library-specific content.
+
+NOTE: This removes the default content that was previously used in the RoutingListNote system preference. The RoutingSerials system preference was updated to mention the RoutingListNote HTML customization option.
+
+* [37094](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37094) Improve layout of serial claims page
+
+## Virkailijaliittymä
+
+* [15461](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=15461) Add shelving location to holdings table as a separate column
+
+* [35154](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35154) Convert StaffLoginInstructions system preference to additional contents
+
+This enhancement moves the StaffLoginInstructions system preference into HTML customizations, making it possible to have language-specific content.
+
+* [36275](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36275) The displayed values for ‘client ID’ and ‘secret’ need copy to clipboard buttons when managing API keys in patron accounts
+
+This enhancement adds copy buttons to the API keys in patron accounts to make it clear and easy to copy the values correctly. There is now a tooltip to indicate a successful copy.
+
+* [38116](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38116) Patrons search description should be built from DT’s search settings
+
+This enhancement improves the search description (or criteria) shown above the patrons page search results table.It now displays the additional search criteria entered in the global search filter and column filters, for example:Patrons found for: Anywhere: eStandard starting with ‘a’Library=Franklin
+
+* [38521](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38521) Add classes to reports homepage
+
+This enhancement adds CSS classes to each of the main sections on the reports home page:
+– Reports dictionary: rep_dictionary *
+– Statistics wizards: rep_wizards
+– Report plugins: rep_plugins
+– Top lists: rep_top
+– Inactive: rep_inactive
+– Other: rep_other
+
+This change also corrects the heading level for reports dictionary to an H2 (from an H5), to correctly reflect the page structure.
+
+* [38662](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38662) Additional fields admin page hard to read
+
+This enhancement to the Administration > Additional parameters > Additional fields page makes it easier to read. The tables are now grouped and listed alphabetically by module and table name, instead of alphabetically by database table name.
+
+* [38663](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38663) Add additional fields to libraries
+
+This enhancement lets you add additional fields to libraries (Koha administration > Additional parameters > Additional fields ).
+
+* [38790](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38790) Add HTML classes to item information fields for a record – item page (moredetail.pl)
+
+This enhancement adds CSS classes to each field on the record’s item page. This makes it easier to customize the page, for example, hiding the “Paid for?” field.
+Field name: class name
+Record information:
+– Biblionumber: biblionumber
+– Item type: itemtype
+– Rental charge: rentalcharge
+– Daily rental charge: rentlcharge_daily
+– Hourly rental charge: rentalcharge_hourly
+– ISBN: isbn
+– Publication details: publication_details
+– Volume: volume
+– Physical details: physical_details
+– Notes: biblio_note
+– No. of items: item_count
+Item information:
+– Home library: homebranch
+– Item type: itype
+– Collection: ccode
+– Item call number: itemcallnumber
+– Copy number: copynumber
+– Shelving location: location
+– Replacement price: replacementprice
+– Materials specified: materials
+Statuses:
+– Current library: holdingbranch
+– Current renewals: renewals_count
+– Lost status: lost
+– Damaged status: damaged
+– Withdrawn status: withdrawn
+Priority:
+– Exclude from local holds priority: local_holds_priority
+– Bookable: bookable
+History:
+– Order date: order_info
+– Accession date: dateaccessioned
+– Invoice number: invoice
+– Total checkouts: issues
+– Last seen: datelastseen
+– Last borrowed: datelastborrowed
+– Last borrower: previous_borrowers
+– Paid for?: paidfor
+– Serial enumeration: enumchron
+– Public note: itemnotes
+– Non-public note: itemnotes_nonpublic
+
+* [38994](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38994) Add class attributes to the circulation homepage to ease customization
+
+* [39099](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39099) Use select2 to select library limitations in item types, patron categories, and authorized values
+
+This improves the selection of the values for the ‘Libraries limitation’ field when adding and editing:
+
+- item types
+- patron categories
+- authorized value categories
+
+Instead of selecting multiple values from a drop-down list using the Ctrl key, you can either select or start typing the value, select or press enter, then repeat to select additional values.
+
+## Ylläpito
+
+## Sivupohjat
+
+* [7508](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=7508) Collapsable items on items tab
+
+This enhancement to the staff interface bibliographic record items detail tab:
+
+Adds a sidebar sub-menu showing barcodes (or item numbers) so that staff can jump directly to an item. (The sub-menu uses a scrollbar if the record has around 15 or more items.)
+Makes each item on the page collapsible, so item details are hidden when clicking the item header.
+
+Note: The heading for each item is “Barcode …”. For an item without a barcode, the heading is “Item number …”.
+
+Technical changes:
+
+JavaScript code moved from the authority and MARC editors into the global JavaScript file. This is the code that helps you jump to a specific part of a page.
+staff-global.scss modified to improve the readability of the sidebar sub-menu and removes CSS which was specific to the system preferences page. This makes the sub-menus on the item details and system preferences pages consistent with each other.
+
+## Työkalut
+
+* [18657](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=18657) Inventory tool should display more statuses/problems
+
+This enhancement adds two new checkboxes to the inventory tool. One will show lost items and the other will show items without a problem when barcodes aren’t compared.
+
+* [37360](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37360) Add ‘protected status’ as one of the things that can be updated via batch patron modification
+
+This enhancement to the batch patron modification tool allows superlibrarians to batch update the protected status setting for patrons, instead of having to change each patron individually. The edit patrons form now includes the “Protected” field. (The protected status option for patrons was added in Koha 23.11.
+
+* [39628](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39628) Display ‘diff’ in action logs
+
+Adds a “diff” column to the action logs viewer. This column will display the old (O) and new (N) values of the fields that were changed, for modules that store that information.
