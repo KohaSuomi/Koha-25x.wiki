@@ -1,4 +1,4 @@
-Tänne kerätään uusia ominaisuuksia, jotka ovat tulleet Kohaan edellisen versionvaihdon jälkeen.
+Tänne kerätään uusia ominaisuuksia ja korjauksia, jotka ovat tulleet Kohaan edellisen versionvaihdon jälkeen.
 
 * [Koha 24.11.00 released](https://koha-community.org/koha-24-11-00-released/)
 * [Koha 24.11.01 released](https://koha-community.org/koha-24-11-01-released/)
@@ -16,14 +16,14 @@ Hankinnassa toimittajien ylläpito-sivu on muutettu toimimaan [Vuella](https://f
 
 * [38689](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38689) EDIFACT errors should log to a staff accessible location
 
-    Summary:
-    Previously, EDIFACT import errors were only visible in server logs, making troubleshooting difficult for staff.
+Summary:
+Previously, EDIFACT import errors were only visible in server logs, making troubleshooting difficult for staff.
 
-    Fix:
-    Errors are now logged in a location accessible via the staff interface, allowing easier review and follow-up.
+Fix:
+Errors are now logged in a location accessible via the staff interface, allowing easier review and follow-up.
 
-    Impact:
-    Helps acquisitions staff and sysadmins quickly identify and resolve issues with vendor data.
+Impact:
+Helps acquisitions staff and sysadmins quickly identify and resolve issues with vendor data.
 
 Koha-Suomen EDItX-versioon lisätään ominaisuus, jolla saa hyödynnettyä tätä uutta ominaisuutta. [Tiketti koha-plugin-editx #7](https://github.com/KohaSuomi/koha-plugin-editx/issues/7)
 
@@ -31,24 +31,26 @@ Koha-Suomen EDItX-versioon lisätään ominaisuus, jolla saa hyödynnettyä tät
 
 * [38664](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38664) Tidy the whole codebase
 
-    This is an improvement to the internals of Koha, which will not cause any changes to library workflows. Release notes for developers:
+This is an improvement to the internals of Koha, which will not cause any changes to library workflows. Release notes for developers:
 
-    Most of the codebase is now tidy.
-    .pm, .pl, .t, .tt, .inc, .vue, and .js files are, and will continue to be, kept tidy!
+Most of the codebase is now tidy.
+.pm, .pl, .t, .tt, .inc, .vue, and .js files are, and will continue to be, kept tidy!
 
-    Update your ktd to get:
+Update your ktd to get:
 
-    The new images with a pre-commit Git hook, which will be installed at ktd startup.
-    The updated QA script.
-    A Prettier plugin for tidying Template Toolkit files: https://gitlab.com/koha-community/prettier-plugin-template-toolkit
-    For new patches you don’t need to do anything special:
+The new images with a pre-commit Git hook, which will be installed at ktd startup.
+The updated QA script.
+A Prettier plugin for tidying Template Toolkit files: https://gitlab.com/koha-community/prettier-plugin-template-toolkit
+For new patches you don’t need to do anything special:
 
-    The pre-commit hook will automatically tidy files when you commit your changes.
-    The QA script will check that your commits contain tidy versions of the files.
+The pre-commit hook will automatically tidy files when you commit your changes.
+The QA script will check that your commits contain tidy versions of the files.
 
-    There are two new scripts available for developers:
-    misc/devel/tidy.pl – Used to tidy files.
-    misc/devel/auto_rebase.pl – Automatically attempts to rebase your patches.
+There are two new scripts available for developers:
+misc/devel/tidy.pl – Used to tidy files.
+misc/devel/auto_rebase.pl – Automatically attempts to rebase your patches.
+
+* [38411](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38411) When adding multiple items on receive, mandatory fields are not checked (25.05.00)
 
 ## Kuvailu
 
@@ -427,6 +429,8 @@ Technical changes:
 JavaScript code moved from the authority and MARC editors into the global JavaScript file. This is the code that helps you jump to a specific part of a page.
 staff-global.scss modified to improve the readability of the sidebar sub-menu and removes CSS which was specific to the system preferences page. This makes the sub-menus on the item details and system preferences pages consistent with each other.
 
+* [39305](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39305) About page must warn if Plack is not running (25.05.00)
+
 ## Työkalut
 
 * [18657](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=18657) Inventory tool should display more statuses/problems
@@ -440,3 +444,5 @@ This enhancement to the batch patron modification tool allows superlibrarians to
 * [39628](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39628) Display ‘diff’ in action logs
 
 Adds a “diff” column to the action logs viewer. This column will display the old (O) and new (N) values of the fields that were changed, for modules that store that information.
+
+* [39848](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39848) Users without edit_catalogue permission can delete the record if no items remain from the batch item deletion tool (25.05.00)
