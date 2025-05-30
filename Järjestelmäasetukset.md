@@ -50,8 +50,8 @@
 
 ## Poistuneet järjestelmäasetukset
 
-* IntranetmainUserblock
+* IntranetmainUserblock > Moved to HTML customizations
 * OpacItemLocation
 * StaffDetailItemSelection
-* RoutingListNote>MovedtoHTMLcustomizations
-* StaffLoginInstructions>MovedtoHTMLcustomizations
+* RoutingListNote > Moved to HTML customizations
+* StaffLoginInstructions > Moved to HTML customizations
