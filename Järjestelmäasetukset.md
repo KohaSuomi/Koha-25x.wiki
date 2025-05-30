@@ -1,57 +1,57 @@
 ## Uudet järjestelmäasetukset
 
-AllowItemsOnLoanCheckoutSIP
-AlwaysLoadCheckoutsTable
-AuthorityXSLTDetailsDisplay
-ForcePasswordResetWhenSetByStaff
-HoldsQueueParallelLoopsCount
-IncludeSeeAlsoFromInSearches
-JobsNotificationMethod
-MarcOrderingAutomation
-NoRefundOnLostFinesPaidAge
-OAI-PMH:HarvestEmailReport
-OPACItemLocation
-OPACLoginLabelTextContent
-OPACOverDrive
-OPACShowLibraries
-OPACVirtualCard
-OPACVirtualCardBarcode
-OpacMetaRobots
-ReportsExportFormatODS
-ReportsExportLimit
-RestrictPatronsWithFailedNotices
-SMSSendMaxChar
-SearchCancelledAndInvalidISBNandISSN
-StaffInterfaceLanguages
-SuggestionsLog
-z3950Status
-AlwaysShowHoldingsTableFilters
-AlwaysShowHoldingsTableFilters
-AutoILLBackendPriority
-AutomaticEmailReceipts
-CardnumberLog
-ConsiderHeadingUse
-ElasticsearchBoostFieldMatch
-HoldCancellationRequestSIP
-ILLHistoryCheck
-ILLOpacUnauthenticatedRequest
-ILLRequestsTabs
-LanguageToUseOnMerge
-LinkerConsiderDiacritics
-OPACDisableSendList
-PatronSelfRegistrationAgeRestriction
-PatronSelfRegistrationAlert
-TransfersLog
+* AllowItemsOnLoanCheckoutSIP
+* AlwaysLoadCheckoutsTable
+* AuthorityXSLTDetailsDisplay
+* ForcePasswordResetWhenSetByStaff
+* HoldsQueueParallelLoopsCount
+* IncludeSeeAlsoFromInSearches
+* JobsNotificationMethod
+* MarcOrderingAutomation
+* NoRefundOnLostFinesPaidAge
+* OAI-PMH:HarvestEmailReport
+* OPACItemLocation
+* OPACLoginLabelTextContent
+* OPACOverDrive
+* OPACShowLibraries
+* OPACVirtualCard
+* OPACVirtualCardBarcode
+* OpacMetaRobots
+* ReportsExportFormatODS
+* ReportsExportLimit
+* RestrictPatronsWithFailedNotices
+* SMSSendMaxChar
+* SearchCancelledAndInvalidISBNandISSN
+* StaffInterfaceLanguages
+* SuggestionsLog
+* z3950Status
+* AlwaysShowHoldingsTableFilters
+* AlwaysShowHoldingsTableFilters
+* AutoILLBackendPriority
+* AutomaticEmailReceipts
+* CardnumberLog
+* ConsiderHeadingUse
+* ElasticsearchBoostFieldMatch
+* HoldCancellationRequestSIP
+* ILLHistoryCheck
+* ILLOpacUnauthenticatedRequest
+* ILLRequestsTabs
+* LanguageToUseOnMerge
+* LinkerConsiderDiacritics
+* OPACDisableSendList
+* PatronSelfRegistrationAgeRestriction
+* PatronSelfRegistrationAlert
+* TransfersLog
 
 ## Muuttuneet järjestelmäasetukset
 
-language > StaffInterfaceLanguages
-UseEmailReceipts > AutomaticEmailReceipts
+* language > StaffInterfaceLanguages
+* UseEmailReceipts > AutomaticEmailReceipts
 
 ## Poistuneet järjestelmäasetukset
 
-IntranetmainUserblock
-OpacItemLocation
-StaffDetailItemSelection
-RoutingListNote>MovedtoHTMLcustomizations
-StaffLoginInstructions>MovedtoHTMLcustomizations
+* IntranetmainUserblock
+* OpacItemLocation
+* StaffDetailItemSelection
+* RoutingListNote>MovedtoHTMLcustomizations
+* StaffLoginInstructions>MovedtoHTMLcustomizations
