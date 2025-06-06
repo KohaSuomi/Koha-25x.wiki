@@ -102,6 +102,8 @@ With this enhancement it’s now possible to copy the content of MARC control fi
 
 This allows to use the MARC modification templates in combination with the batch record modifications to add items to records already in the Koha catalog. In order to add items you have to add a 952 (MARC21) or 995 (UNIMARC) field using the templates.
 
+[Bywater Solutions: Monday Minutes Batch Record Modification to create Items](https://www.youtube.com/watch?v=8NraqqqYWOM)
+
 * [37398](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37398) Initialize a datepicker on all date/datetime fields when adding/editing items
 
 This enhancement adds the date picker by default to all item date and datetime fields.
