@@ -1,0 +1,17 @@
+# Tehdään seuraavat muutokset versionvaihdon yhteydessä:
+
+Osa hankinta-moduulin toiminnallisuudesta on siirtynyt käyttämään Vue:ta. Tämän vuoksi toimittajat-sivun näkymään saaminen vaatii muutoksia Apachen asetuksiin. Tiedostoon koha-httpd.conf on lisättävä seuraavat rivit:
+
+`RewriteCond %{QUERY_STRING} booksellerid=(.*)`
+
+`RewriteRule ^/cgi-bin/koha/acqui/supplier.pl$ /cgi-bin/koha/acquisition/vendors/%1? [R]`
+
+`RewriteRule ^/cgi-bin/koha/acquisition/vendors(.*)?$ /cgi-bin/koha/acqui/vendors.pl [PT]`
+
+
+# Työjärjestys
+
+# Cronit
+
+# Nexteiltä kopioitavat tiedot
+
