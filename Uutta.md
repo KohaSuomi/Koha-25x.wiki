@@ -41,10 +41,13 @@ Tämä lisää uuden API endpointin, jolla pystyy listaamaan hankinnan tilauskor
 
 [38204](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38204) Add GET /acquisitions/baskets
 
+### Toimittajien ylläpito-sivu toimimaan Vuella
 
-* [38010](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38010) Migrate vendors to Vue
+Hankinnassa toimittajien ylläpito-sivu on muutettu toimimaan [Vuella](https://fi.wikipedia.org/wiki/Vue.js). Tämä on ns. pellin alla oleva muutos, joten käytännössä muutos ei näy juurikaan käyttäjille.
 
-Hankinnassa toimittajien ylläpito-sivu on muutettu toimimaan [Vuella](https://fi.wikipedia.org/wiki/Vue.js).
+[38010](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38010) Migrate vendors to Vue
+
+### EDIFACT-virheet näkyviin virkailijaliittymään
 
 * [38689](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38689) EDIFACT errors should log to a staff accessible location
 
