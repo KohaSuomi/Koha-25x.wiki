@@ -11,7 +11,15 @@ Tänne kerätään uusia ominaisuuksia ja korjauksia, jotka ovat tulleet Kohaan 
 
 ## Hankinta
 
-* [8855](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=8855) Link from receipt to invoice
+### Linkki vastaanotosta laskun tietoihin
+
+Kun tilauksia vastaanottaa, on vastaanottosivulle lisätty Laskunro-kohtaan linkki  laskuun.
+
+<img width="300" height="80" alt="kuva" src="https://github.com/user-attachments/assets/cbe8654e-c3d3-4d91-94ff-e0f321bf74de" />
+
+[8855](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=8855) Link from receipt to invoice
+
+### Tilaushaku hankinnan aloitussivulle
 
 * [34805](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=34805) Add order search form to acquisitions module start page
 
