@@ -49,18 +49,11 @@ Hankinnassa toimittajien ylläpito-sivu on muutettu toimimaan [Vuella](https://f
 
 ### EDIFACT-virheet näkyviin virkailijaliittymään
 
-* [38689](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38689) EDIFACT errors should log to a staff accessible location
-
-Summary:
-Previously, EDIFACT import errors were only visible in server logs, making troubleshooting difficult for staff.
-
-Fix:
-Errors are now logged in a location accessible via the staff interface, allowing easier review and follow-up.
-
-Impact:
-Helps acquisitions staff and sysadmins quickly identify and resolve issues with vendor data.
+EDIFACT-sanomien käsittelyvirheet on lisätty näkymään myös käyttöliittymässä pelkkien lokitiedostojen sijaan.
 
 Koha-Suomen EDItX-versioon lisätään ominaisuus, jolla saa hyödynnettyä tätä uutta ominaisuutta. [Tiketti koha-plugin-editx #7](https://github.com/KohaSuomi/koha-plugin-editx/issues/7)
+
+[38689](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38689) EDIFACT errors should log to a staff accessible location
 
 ## Arkkitehtuuri
 
