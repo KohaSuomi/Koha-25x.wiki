@@ -101,14 +101,15 @@ Jos otetaan vastaan hankinnassa useampi nide kerralla, pakollisia kenttiä ei ta
 Tämä muutos lisää käyttäjille mahdollisuuden lisätä Kohaan OAI-tietovarantoja, joiden metadata haravoideen ajastetulla ajolla. Haravoinnista voidaan lähettää sähköpostiraportti. Osoite, johon raportti lähetetään, määritetään OAI-PMH:HarvestEmailReport-järjestelmäasetukseen.
 
 OAI-tietovarantojen listaus
-<img width="1578" height="420" alt="kuva" src="https://github.com/user-attachments/assets/756ad20e-33f1-4a22-9815-0e1576b8c4ee" />
+
+<img width="1000" height="310" alt="kuva" src="https://github.com/user-attachments/assets/756ad20e-33f1-4a22-9815-0e1576b8c4ee" />
 
 Uuden OAI-tietovarannon lisääminen
-<img width="1161" height="494" alt="kuva" src="https://github.com/user-attachments/assets/604caa30-1a63-4ca7-9543-e40b1b0b2f23" />
+
+<img width="1000" height="380" alt="kuva" src="https://github.com/user-attachments/assets/604caa30-1a63-4ca7-9543-e40b1b0b2f23" />
 
 [35659](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35659) OAI harvester
 
-This change adds the ability for library staff to define OAI repositories in Koha, which are harvested for metadata using a cronjob configured by the system administrator. An email report of the harvest can be shared via using an email address defined in the system preference OAI-PMH:HarvestEmailReport
 
 * [29560](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=29560) Add option to create MARC links when adding items to bundles
 
