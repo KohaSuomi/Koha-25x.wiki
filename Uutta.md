@@ -7,6 +7,7 @@ Tänne kerätään uusia ominaisuuksia ja korjauksia, jotka ovat tulleet Kohaan 
 * [Koha 24.11.04 released](https://koha-community.org/koha-24-11-04-released/)
 * [Koha 24.11.05 released](https://koha-community.org/koha-24-11-05-released/)
 * [Koha 25.05.00 released](https://koha-community.org/koha-25-05-00-released/)
+* [Koha 25.05.01 released](https://koha-community.org/koha-25-05-01-released/)
 
 ## Hankinta
 
