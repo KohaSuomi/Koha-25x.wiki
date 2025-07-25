@@ -13,7 +13,7 @@ Tänne kerätään uusia ominaisuuksia ja korjauksia, jotka ovat tulleet Kohaan 
 
 ### Linkki vastaanotosta laskun tietoihin
 
-Kun tilauksia vastaanottaa, on vastaanottosivulle lisätty Laskunro-kohtaan linkki  laskuun.
+Kun tilauksia vastaanottaa, on vastaanottosivulle lisätty Laskunro-kohtaan linkki laskuun.
 
 <img width="300" height="80" alt="kuva" src="https://github.com/user-attachments/assets/cbe8654e-c3d3-4d91-94ff-e0f321bf74de" />
 
@@ -21,7 +21,11 @@ Kun tilauksia vastaanottaa, on vastaanottosivulle lisätty Laskunro-kohtaan link
 
 ### Tilaushaku hankinnan aloitussivulle
 
-* [34805](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=34805) Add order search form to acquisitions module start page
+Hankinnan aloitussivulle on lisätty tilaushaku
+
+<img width="1808" height="989" alt="kuva" src="https://github.com/user-attachments/assets/de17c769-7c61-47bc-b738-c5d1e02855c8" />
+
+[34805](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=34805) Add order search form to acquisitions module start page
 
 * [37511](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37511) Add option to place the currency symbol before or after the amount
 
