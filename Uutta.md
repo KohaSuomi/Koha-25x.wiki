@@ -89,7 +89,11 @@ misc/devel/auto_rebase.pl – Automatically attempts to rebase your patches.
 
 [38664](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38664) Tidy the whole codebase
 
-* [38411](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38411) When adding multiple items on receive, mandatory fields are not checked (25.05.00)
+### Hankinnan vastaanotossa tarkistetaan pakolliset kentät kun lisätään useampi nide kerralla
+
+Jos otetaan vastaan hankinnassa useampi nide kerralla, pakollisia kenttiä ei tarkistettu. Tämä on nyt korjattu.
+
+[38411](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38411) When adding multiple items on receive, mandatory fields are not checked (25.05.00)
 
 ## Kuvailu
 
