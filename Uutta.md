@@ -27,9 +27,14 @@ Hankinnan aloitussivulle on lisätty tilaushaku
 
 [34805](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=34805) Add order search form to acquisitions module start page
 
-* [37511](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37511) Add option to place the currency symbol before or after the amount
+## Mahdollisuus määrittää, tuleeko rahayksikön symboli ennen vai jälkeen arvon
 
-Adds the option in currencies to define whether the currency symbol should appear before or after the amount in displays.
+<img width="700" height="470" alt="kuva" src="https://github.com/user-attachments/assets/80ff6c4f-27b0-4b13-8ebd-67fce4bceb2f" />
+
+Tämä näkyy tällä hetkellä ilmeisesti lähinnä vain Kohan opacissa, jos käytössä on OPACShowSavings-toiminto.
+
+[37511](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37511) Add option to place the currency symbol before or after the amount
+
 
 * [38204](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38204) Add GET /acquisitions/baskets
 
