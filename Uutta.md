@@ -63,8 +63,10 @@ old_issues-tauluun on lisätty uusi sarake _checkin_library_, johon kirjataan, m
 
 [33641](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33641) We should record return library in old checkouts (oldissues)
 
+### Koodikannan siivousta
 
-* [38664](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38664) Tidy the whole codebase
+Tämä muutos ei näy käyttäjille vaan kyseessä on taustalla olevia muutoksia.
+
 
 This is an improvement to the internals of Koha, which will not cause any changes to library workflows. Release notes for developers:
 
@@ -84,6 +86,8 @@ The QA script will check that your commits contain tidy versions of the files.
 There are two new scripts available for developers:
 misc/devel/tidy.pl – Used to tidy files.
 misc/devel/auto_rebase.pl – Automatically attempts to rebase your patches.
+
+[38664](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38664) Tidy the whole codebase
 
 * [38411](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38411) When adding multiple items on receive, mandatory fields are not checked (25.05.00)
 
