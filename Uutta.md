@@ -27,7 +27,7 @@ Hankinnan aloitussivulle on lisätty tilaushaku
 
 [34805](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=34805) Add order search form to acquisitions module start page
 
-## Mahdollisuus määrittää, tuleeko rahayksikön symboli ennen vai jälkeen arvon
+### Mahdollisuus määrittää, tuleeko rahayksikön symboli ennen vai jälkeen arvon ja lisätäänkö väliin välilyönti
 
 <img width="700" height="470" alt="kuva" src="https://github.com/user-attachments/assets/80ff6c4f-27b0-4b13-8ebd-67fce4bceb2f" />
 
@@ -35,10 +35,12 @@ Tämä näkyy tällä hetkellä ilmeisesti lähinnä vain Kohan opacissa, jos k�
 
 [37511](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37511) Add option to place the currency symbol before or after the amount
 
+### Uusi API endpoint, jolla saa listattua tilauskorit
 
-* [38204](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38204) Add GET /acquisitions/baskets
+Tämä lisää uuden API endpointin, jolla pystyy listaamaan hankinnan tilauskorit.
 
-This enhancement adds a new API endpoint to list baskets for acquisitions.
+[38204](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38204) Add GET /acquisitions/baskets
+
 
 * [38010](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38010) Migrate vendors to Vue
 
