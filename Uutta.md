@@ -57,7 +57,12 @@ Koha-Suomen EDItX-versioon lisätään ominaisuus, jolla saa hyödynnettyä tät
 
 ## Arkkitehtuuri
 
-* [33641](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33641) We should record return library in old checkouts (oldissues)
+### old_issues-tauluun tallentumaan lainan palautuskirjasto
+
+old_issues-tauluun on lisätty uusi sarake _checkin_library_, johon kirjataan, missä kirjastossa palautus tehdään. Tieto ei näy käyttöliittymässä.
+
+[33641](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33641) We should record return library in old checkouts (oldissues)
+
 
 * [38664](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38664) Tidy the whole codebase
 
