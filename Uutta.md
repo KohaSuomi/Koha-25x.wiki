@@ -128,23 +128,23 @@ Tietueen tallennukseen on  tehty muutos, joka tallentaa 005-kenttään nykyisen 
 
 ### Inventaarion tuloksiin mahdollisuus viedä tulokset
 
-Inventaarion tuloksiin on lisätty mahdollisuus viedä tulosta Excel- ja CSV-muotoon sekä kopioida tiedot ja tulostaa ne. Aiemmin se onnistui vai ennen hakutuloksien saamista ehtojen valintasivulta.
+Inventaarion tuloksiin on lisätty mahdollisuus viedä tulosta Excel- ja CSV-muotoon sekä kopioida tiedot ja tulostaa ne. Aiemmin se onnistui vain hakuehtojen valintasivulta.
 
 <img width="900" height="302" alt="kuva" src="https://github.com/user-attachments/assets/e071d60b-3e21-418d-ab23-b94c5b4d164a" />
 
-* [36496](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36496) Inventory results table needs an export option
+[36496](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36496) Inventory results table needs an export option
 
-This enhancement adds the CSV export options to the inventory results screen. Previously the CSV export had to be selected before running inventory.
+### Nideryhmiin mahdollisuus määrittää ryhmien keskinäinen näyttöjärjestys
 
-* [36498](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36498) Allow ability to set display order when adding an item group from item editor
+Nideryhmiin on lisätty mahdollisuus määrittää ryhmein keskinäinen näyttöjärjestys.
 
-This enhancement to item groups allows you to set the order for item groups created when adding a new item. To do this:
-1. Scroll down to the ‘Add to item group section’ at the bottom of the add item form.
-2. For the options field, select ‘Create new item group’.
-3. Add a new group name.
-4. Add a number to the new ‘Display order’ field to set the order.
-Previously, the order of the groups could only be changed from the item groups tab on the record details page.
-(To use the item groups feature, enable the EnableItemGroups system preference.)
+<img width="900" height="300" alt="kuva" src="https://github.com/user-attachments/assets/45c90302-4489-45a5-bf48-94d88abaaf46" />
+
+Näyttöjärjestyksen voi määrittää nideryhmää tehdessä ja muokatessa
+
+<img width="500" height="233" alt="kuva" src="https://github.com/user-attachments/assets/c6283d95-6cf1-4055-bfe7-d86933d368f9" />
+
+[36498](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36498) Allow ability to set display order when adding an item group from item editor
 
 * [36515](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36515) Amend MARC modification templates so control fields can be copied to subfields
 
