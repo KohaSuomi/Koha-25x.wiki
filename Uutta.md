@@ -112,13 +112,18 @@ Uuden OAI-tietovarannon lisääminen
 [35659](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35659) OAI harvester
 
 
-* [29560](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=29560) Add option to create MARC links when adding items to bundles
+### MARC-linkki nidepaketti-tietuesiin emon ja sen osien välille
 
-This enhancement to the bundle functionality adds the option to create 773 MARC field links between the bundle host and its constituent parts.
+Tämä muutos nidepaketti-toiminnallisuuteen lisää mahdollisuuden luoda 773-marc-kentän linkin emon ja nidepaketin osien välille.
 
-* [36054](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36054) Don’t mark MARC21 005 as mandatory in frameworks now that AddBiblio and ModBibilio will set it no matter what
+[29560](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=29560) Add option to create MARC links when adding items to bundles
 
-This change makes the 005 tag in MARC bibliographic frameworks no longer mandatory, because every time a bibliographic record is added or modified, Koha will set the content of 005 to the current time. Existing installations are not affected by this change, but should feel free to make the same change to their installed frameworks.
+### MARCin kiinteämittainen kenttä 005 päivittymään automaattisesti aina tallennettaessa
+
+Tietueen tallennukseen on  tehty muutos, joka tallentaa 005-kenttään nykyisen kellonajan tiedot aina. Tämä muutos tekee sen, että 005-kenttää ei enää tarvitse merkitä pakolliseksi kuvailupohjissa.
+
+[36054](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36054) Don’t mark MARC21 005 as mandatory in frameworks now that AddBiblio and ModBibilio will set it no matter what
+
 
 * [36496](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36496) Inventory results table needs an export option
 
