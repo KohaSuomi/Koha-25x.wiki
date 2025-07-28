@@ -108,7 +108,7 @@ OAI-tietovarantojen listaus
 
 Uuden OAI-tietovarannon lisääminen
 
-<img width="1296" height="462" alt="kuva" src="https://github.com/user-attachments/assets/5918ef72-712f-481c-9cdd-9957037dfde7" />
+<img width="1000" height="400" alt="kuva" src="https://github.com/user-attachments/assets/5918ef72-712f-481c-9cdd-9957037dfde7" />
 
 
 [35659](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35659) OAI harvester
