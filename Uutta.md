@@ -103,12 +103,12 @@ Tämä muutos lisää käyttäjille mahdollisuuden lisätä Kohaan OAI-tietovara
 
 OAI-tietovarantojen listaus
 
-<img width="1000" height="310" alt="kuva" src="https://github.com/user-attachments/assets/9cb5c989-a167-4aec-af09-959145ccff8c" />
+<img width="900" height="300" alt="kuva" src="https://github.com/user-attachments/assets/9cb5c989-a167-4aec-af09-959145ccff8c" />
 
 
 Uuden OAI-tietovarannon lisääminen
 
-<img width="1000" height="400" alt="kuva" src="https://github.com/user-attachments/assets/5918ef72-712f-481c-9cdd-9957037dfde7" />
+<img width="900" height="300" alt="kuva" src="https://github.com/user-attachments/assets/5918ef72-712f-481c-9cdd-9957037dfde7" />
 
 
 [35659](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35659) OAI harvester
@@ -127,6 +127,10 @@ Tietueen tallennukseen on  tehty muutos, joka tallentaa 005-kenttään nykyisen 
 [36054](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36054) Don’t mark MARC21 005 as mandatory in frameworks now that AddBiblio and ModBibilio will set it no matter what
 
 ### Inventaarion tuloksiin mahdollisuus viedä tulokset
+
+Inventaarion tuloksiin on lisätty mahdollisuus viedä tulosta Excel- ja CSV-muotoon sekä kopioida tiedot ja tulostaa ne. Aiemmin se onnistui vai ennen hakutuloksien saamista ehtojen valintasivulta.
+
+<img width="900" height="302" alt="kuva" src="https://github.com/user-attachments/assets/e071d60b-3e21-418d-ab23-b94c5b4d164a" />
 
 * [36496](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36496) Inventory results table needs an export option
 
