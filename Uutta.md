@@ -154,10 +154,15 @@ MARC-muokkauspohjiin on lisätty mahdollisuus kopioida kiinteämittaisesta kent�
 
 [36515](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36515) Amend MARC modification templates so control fields can be copied to subfields
 
+### Niteiden lisääminen mahdolliseksi MARC-muokkauspohjilla
 
-* [26869](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=26869) Enable batch record modification to create items on existing bibs
+MARC-tietueiden muokkaukseen eräajona on lisätty mahdollisuus lisätä olemassa olevalle tietueelle niteitä MARC-muokkauspohjien avulla. Muokkauspohjaan pitää lisätä pakolliset 952-nidekentät (homebranch, holdingbranch, location, itype), jotta niteen lisääminen onnistuu.
 
-This allows to use the MARC modification templates in combination with the batch record modifications to add items to records already in the Koha catalog. In order to add items you have to add a 952 (MARC21) or 995 (UNIMARC) field using the templates.
+<img width="1033" height="321" alt="kuva" src="https://github.com/user-attachments/assets/12a4fae0-9936-4c30-8265-258cc8c1a077" />
+
+<img width="1000" height="350" alt="kuva" src="https://github.com/user-attachments/assets/6098f3a0-e799-43fc-8daa-da63ba782906" />
+
+[26869](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=26869) Enable batch record modification to create items on existing bibs
 
 [Bywater Solutions: Monday Minutes Batch Record Modification to create Items](https://www.youtube.com/watch?v=8NraqqqYWOM)
 
