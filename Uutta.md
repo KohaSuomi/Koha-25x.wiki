@@ -136,7 +136,7 @@ Inventaarion tuloksiin on lisätty mahdollisuus viedä tulosta Excel- ja CSV-muo
 
 ### Nideryhmiin mahdollisuus määrittää ryhmien keskinäinen näyttöjärjestys
 
-Nideryhmiin on lisätty mahdollisuus määrittää ryhmein keskinäinen näyttöjärjestys.
+Nideryhmiin on lisätty mahdollisuus määrittää ryhmien keskinäinen näyttöjärjestys.
 
 <img width="900" height="300" alt="kuva" src="https://github.com/user-attachments/assets/45c90302-4489-45a5-bf48-94d88abaaf46" />
 
@@ -146,9 +146,14 @@ Näyttöjärjestyksen voi määrittää nideryhmää tehdessä ja muokatessa
 
 [36498](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36498) Allow ability to set display order when adding an item group from item editor
 
-* [36515](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36515) Amend MARC modification templates so control fields can be copied to subfields
+### Kiinteämittaisen MARC-kentän kopioiminen mahdolliseksi MARC-osakenttään MARC-muokkauspohjilla
 
-With this enhancement it’s now possible to copy the content of MARC control fields to MARC subfields. Example: copy 001 to 035$a.
+MARC-muokkauspohjiin on lisätty mahdollisuus kopioida kiinteämittaisesta kentästä tieto MARC-osakenttään. Esimerkiksi kopioi 001 kenttään 035$a.
+
+<img width="1000" height="300" alt="kuva" src="https://github.com/user-attachments/assets/4d54b3dc-9c28-400b-b256-ae49917ac212" />
+
+[36515](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36515) Amend MARC modification templates so control fields can be copied to subfields
+
 
 * [26869](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=26869) Enable batch record modification to create items on existing bibs
 
