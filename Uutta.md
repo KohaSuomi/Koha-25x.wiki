@@ -158,9 +158,9 @@ MARC-muokkauspohjiin on lisätty mahdollisuus kopioida kiinteämittaisesta kent�
 
 MARC-tietueiden muokkaukseen eräajona on lisätty mahdollisuus lisätä olemassa olevalle tietueelle niteitä MARC-muokkauspohjien avulla. Muokkauspohjaan pitää lisätä pakolliset 952-nidekentät (homebranch, holdingbranch, location, itype), jotta niteen lisääminen onnistuu.
 
-<img width="1033" height="321" alt="kuva" src="https://github.com/user-attachments/assets/12a4fae0-9936-4c30-8265-258cc8c1a077" />
+<img width="1033" height="290" alt="kuva" src="https://github.com/user-attachments/assets/12a4fae0-9936-4c30-8265-258cc8c1a077" />
 
-<img width="1000" height="350" alt="kuva" src="https://github.com/user-attachments/assets/6098f3a0-e799-43fc-8daa-da63ba782906" />
+<img width="1000" height="380" alt="kuva" src="https://github.com/user-attachments/assets/6098f3a0-e799-43fc-8daa-da63ba782906" />
 
 [26869](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=26869) Enable batch record modification to create items on existing bibs
 
