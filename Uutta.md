@@ -150,7 +150,7 @@ Näyttöjärjestyksen voi määrittää nideryhmää tehdessä ja muokatessa
 
 MARC-muokkauspohjiin on lisätty mahdollisuus kopioida kiinteämittaisesta kentästä tieto MARC-osakenttään. Esimerkiksi kopioi 001 kenttään 035$a.
 
-<img width="1000" height="300" alt="kuva" src="https://github.com/user-attachments/assets/4d54b3dc-9c28-400b-b256-ae49917ac212" />
+<img width="1000" height="350" alt="kuva" src="https://github.com/user-attachments/assets/4d54b3dc-9c28-400b-b256-ae49917ac212" />
 
 [36515](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36515) Amend MARC modification templates so control fields can be copied to subfields
 
