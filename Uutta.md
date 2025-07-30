@@ -189,6 +189,9 @@ Tämä muutos pitäisi tehdä edistyneen editorin makro-modaalin leveämmäksi, 
 
 ## Lainaus ja palautus
 
+
+### Näytä aina lainat heti -asetus järjestelmäasetukseksi
+
 * [14180](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=14180) Make “Always show checkouts immediately” a global setting
 
 This enhancement adds the ability for libraries to have checkouts always show immediately. To turn on this new feature, set the new system preference ‘AlwaysLoadCheckoutsTable’ to ‘do. If you find that checkouts are slow do load, you can add a delay to the table so the rest of the page can load and checkouts can proceed using the new system preference ‘LoadCheckoutsTableDelay’.
