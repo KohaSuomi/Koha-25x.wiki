@@ -180,10 +180,12 @@ Tämä lisää teoksen perustiedot-näytölle näkyviin MARC-kentän 773$d tiedo
 
 [38670](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38670) Display MARC21 773$d in record detail page
 
+### Edistyneen editorin makro-modaali leveämmäksi
 
-* [38943](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38943) Advanced catalog editor’s macro modal isn’t wide enough
+Tämä muutos pitäisi tehdä edistyneen editorin makro-modaalin leveämmäksi, mutta meillä se itse asiassa jostain syystä kapenee entiseen verrattuna.
 
-This increases the size of the advanced MARC editor’s macro modal.
+[38943](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38943) Advanced catalog editor’s macro modal isn’t wide enough
+
 
 ## Lainaus ja palautus
 
