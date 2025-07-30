@@ -172,11 +172,13 @@ Niteiden muokkauksessa on lisätty kalenterivalinta kaikkiin niihin niteen kentt
 
 [37398](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37398) Initialize a datepicker on all date/datetime fields when adding/editing items
 
+### MARC-kenttä 773$d näkyviin perustiedot-näytölle
+
+Tämä lisää teoksen perustiedot-näytölle näkyviin MARC-kentän 773$d tiedot eli "Paikka, kustantaja ja julkaisuaika".
+
+[38670](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38670) Display MARC21 773$d in record detail page
 
 
-* [38670](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38670) Display MARC21 773$d in record detail page
-
-This adds 773$d – Place, publisher, and date of publication to the bibliographic record detail page in staff interface and OPAC.
 
 * [38943](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38943) Advanced catalog editor’s macro modal isn’t wide enough
 
