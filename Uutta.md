@@ -176,8 +176,9 @@ Niteiden muokkauksessa on lisätty kalenterivalinta kaikkiin niihin niteen kentt
 
 Tämä lisää teoksen perustiedot-näytölle näkyviin MARC-kentän 773$d tiedot eli "Paikka, kustantaja ja julkaisuaika".
 
-[38670](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38670) Display MARC21 773$d in record detail page
+<img width="537" height="422" alt="kuva" src="https://github.com/user-attachments/assets/9b16b2fa-519e-4c72-8063-878b0151943c" />
 
+[38670](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38670) Display MARC21 773$d in record detail page
 
 
 * [38943](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38943) Advanced catalog editor’s macro modal isn’t wide enough
