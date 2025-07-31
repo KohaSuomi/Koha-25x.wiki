@@ -200,9 +200,13 @@ Näytä aina lainat reaaliaikaisesti -valinta on piilotettu tällä hetkellä CS
 
 [14180](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=14180) Make “Always show checkouts immediately” a global setting
 
-* [14787](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=14787) Allow confirm/continue option to circulation warnings at checkout
+### Muista valinta -valinta lainauksen varoituksiin/varmistuksiin
 
-This patch adds functionality that will remember whether an action has been confirmed for a particular patron for the session. While carrying out an action on that patron, if the same checkout confirmation message keeps appearing the user can now select to remember their confirmation while they are still working on that patron. When the user moves onto a new patron the confirmations then reset and accumulate again for the new patron.
+Jos lainauksessa tulee varoitus tai pitää varmistaa jokin asia, on nyt mahdollista muistaa valinta kyseiselle asiakkaalle istunnon ajaksi, jolloin ei tarvitse jokaisen lainan kohdalla vahvistaa lainaa. Kun siirrytään toiseen asiakkaaseen, valinta pitää tehdä taas uudelleen.
+
+<img width="543" height="370" alt="kuva" src="https://github.com/user-attachments/assets/da6cb893-9aef-4995-a113-e82b230b706c" />
+
+[14787](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=14787) Allow confirm/continue option to circulation warnings at checkout
 
 * [28924](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=28924) Allow checkout fine limit to be determined by patron category
 
