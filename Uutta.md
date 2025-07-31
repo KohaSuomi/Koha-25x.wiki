@@ -208,16 +208,13 @@ Jos lainauksessa tulee varoitus tai pitää varmistaa jokin asia, on nyt mahdoll
 
 [14787](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=14787) Allow confirm/continue option to circulation warnings at checkout
 
-* [28924](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=28924) Allow checkout fine limit to be determined by patron category
+### Lainauskiellon raja mahdollista määrittää asiakastyyppikohtaisesti
 
-This allows to set charge limits for checkouts by patron category. If the patron category level option is not used, the global system preferences will be used instead.
+Lainauskiellon raja asetetaan järjestelmäasetuksessa _noissuecharge_ ja se koskee kaikkia asiakastyyppejä. Nyt on mahdollista määrittää asiakastyyppikohtaisesti lainauskiellon raja. Se onnistuu asiakastyypin muokkauksessa kohdasta "Lainausmaksun rajoitus" (Muuttuu muotoon "Lainauskiellon raja").
 
-The new options available are:
+Myös Taattavien lainauskiellon raja (NoIssuesChargeGuarantees) ja Takaajien, joilla on taattavia, lainauskiellon rajan (NoIssuesChargeGuarantorsWithGuarantees) pystyy määrittämään asiakastyyppikohtaisesti.
 
-- Checkout charge limit (noissuescharge)
-- Guarantee checkout charge limit (NoIssuesChargeGuarantees preference)
-- Guarantors with guarantees checkout charge limit (NoIssuesChargeGuarantorsWithGuarantees)
-
+[28924](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=28924) Allow checkout fine limit to be determined by patron category
 
 * [34440](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=34440) Add warm-up and cool-down periods to bookings
 
