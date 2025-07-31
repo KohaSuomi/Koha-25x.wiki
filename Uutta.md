@@ -226,10 +226,14 @@ Käsittelyajat määritetään Ylläpidossa Laina- ja maksusäännöissä "Oletu
 
 [34440](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=34440) Add warm-up and cool-down periods to bookings
 
+### Valmiiksi valituksi myös lainat, joissa on tänään eräpäivä
 
-* [35931](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35931) Pre-select items with due date today in the renew column on details page and on checkout page
+Tämä muutos tekee sen, että lainoissa tulee valmiiksi valituiksi myös ne lainat, joissa on tänään eräpäivä. Tämä ominaisuus on tuotu jo meille aiemmin nykyiseen versioon (meiltä lähtenyt kehitysehdotus).
 
-This enhancement selects items that are due today on the patron checkout and details screens, allowing librarians to renew items due today without additional clicks. This mirrors the behavior for overdue items on the same pages.
+<img width="1575" height="629" alt="kuva" src="https://github.com/user-attachments/assets/c3408191-f53b-47cc-8372-ae05c16b49ab" />
+
+[35931](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35931) Pre-select items with due date today in the renew column on details page and on checkout page
+
 
 * [36476](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36476) Add holds priority column to patron summary print
 
