@@ -234,10 +234,12 @@ Tämä muutos tekee sen, että lainoissa tulee valmiiksi valituiksi myös ne lai
 
 [35931](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35931) Pre-select items with due date today in the renew column on details page and on checkout page
 
+### Asiakkaan yhteenveto-tulosteeseen mukaan varauksen sijatieto
 
-* [36476](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36476) Add holds priority column to patron summary print
+Asiakkaan yhteveto-tulosteeseen on lisätty varausten tietoihin uusi sarake, jossa kerrotaan varauksen sija jonossa.
 
-Adds a holds priority column to the “Pending holds” table when printing the patron’s account summary.
+[36476](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36476) Add holds priority column to patron summary print
+
 
 * [36547](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36547) Add ‘Checked out on’ column to overdues table
 
