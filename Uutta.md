@@ -216,11 +216,16 @@ Myös Taattavien lainauskiellon raja (NoIssuesChargeGuarantees) ja Takaajien, jo
 
 [28924](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=28924) Allow checkout fine limit to be determined by patron category
 
-* [34440](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=34440) Add warm-up and cool-down periods to bookings
+### Käyttövarauksiin (bookings) mahdollisuus määrittää käsittelyaika ennen ja jälkeen varsinaisen käyttövarauksen
 
-This enhancement to the recently added bookings functionality allows libraries to define a lead-in and trail-out period to be prepended and appended to bookings.
+Käyttövarauksiin (bookings) on mahdollista määrittää käsittelyaika ennen ja jälkeen varsinaisen käyttövarauksen. Tämä estää sen, ettei käyttövarauksia voida tehdä liian tiheällä aikataululla ja annetaan aikaa esim. kuljetuksella ja muulle aineiston ylläpidolle.
 
-These periods prevent checkouts or bookings from taking place too close to each other and allow for things like transfers and maintenance to be carried out.
+Käsittelyajat määritetään Ylläpidossa Laina- ja maksusäännöissä "Oletussäännöt lainoille, varauksille ja palautuksille" -kohdassa sarakkeissa _Käyttövarauksen esikäsittelyaika (päivinä)_ ja _Käyttövarauksen jälkikäsittelyaika (päivinä)_
+
+<img width="1580" height="198" alt="kuva" src="https://github.com/user-attachments/assets/e0c80405-297c-4bb4-b043-3e4c2cf9c8f4" />
+
+[34440](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=34440) Add warm-up and cool-down periods to bookings
+
 
 * [35931](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35931) Pre-select items with due date today in the renew column on details page and on checkout page
 
