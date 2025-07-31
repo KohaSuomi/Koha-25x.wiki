@@ -190,11 +190,15 @@ Tämä muutos pitäisi tehdä edistyneen editorin makro-modaalin leveämmäksi, 
 ## Lainaus ja palautus
 
 
-### Näytä aina lainat heti -asetus järjestelmäasetukseksi
+### Näytä aina lainat reaaliaikaisesti-valinta myös järjestelmäasetukseksi
 
-* [14180](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=14180) Make “Always show checkouts immediately” a global setting
+Asiakkaan lainojen yhteydessä on valinta "Näytä aina lainat reaaliaikaisesti", jonka käyttäjä on voinut laittaa päälle istunnon ajaksi. Nyt on lisätty myös järjestelmäasetus _AlwaysLoadCheckoutsTable_, jolla lainat saa näkyviin aina automaattisesti kaikilla käyttäjillä.
 
-This enhancement adds the ability for libraries to have checkouts always show immediately. To turn on this new feature, set the new system preference ‘AlwaysLoadCheckoutsTable’ to ‘do. If you find that checkouts are slow do load, you can add a delay to the table so the rest of the page can load and checkouts can proceed using the new system preference ‘LoadCheckoutsTableDelay’.
+Jos järjestelmäasetuksen laittaa päälle, kannattaa harkita myös viiven asettamista _LoadCheckoutsTableDelay_-järjestelmäasetukseen, jolloin lainoja ei ladata lainatessa jokaisen lainan jälkeen, vaan vasta asetuksessa olevan viiven jälkeen. Tämä nopeuttaa lainaustapahtumaa, kun lainoja ei ladata uudelleen jokaisen viivakoodin luennan jälkeen. Viiveellä on merkitystä varsinkin silloin, kun asiakkaalla on paljon lainoja.
+
+Näytä aina lainat reaaliaikaisesti -valinta on piilotettu tällä hetkellä CSS:llä, jotta lainaus olisi nopeampaa.
+
+[14180](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=14180) Make “Always show checkouts immediately” a global setting
 
 * [14787](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=14787) Allow confirm/continue option to circulation warnings at checkout
 
