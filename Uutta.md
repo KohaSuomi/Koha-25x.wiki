@@ -248,11 +248,12 @@ Lainaus ja palautus -osion Myöhässä olevien -raportille on lisätty näkyviin
 
 [36547](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36547) Add ‘Checked out on’ column to overdues table
 
+### Varauksen lainaaminen päivittämään varauksen aikaleiman
 
+Varauksen lainaaminen päivittää jatkossa varauksen aikaleiman eli old_reserves.timestamp-kentän tiedon.
 
-* [37023](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37023) Filling a hold should update the timestamp
+[37023](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37023) Filling a hold should update the timestamp
 
-With this change the timestamp of the hold is updated when it is filled and moved to the old_reserves database table.
 
 * [35906](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35906) Add bookable option on itemtypes
 
