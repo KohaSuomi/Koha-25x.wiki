@@ -312,9 +312,13 @@ Tämä lisää tietokantaan uuden deletedauthorities-taulun, joka säilöö pois
 
 ## Maksut
 
-* [23674](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=23674) Allowing notes on all entries in patron Transactions table
+### Mahdollisus lisätä huomautus kaikentyyppisiin tapahtumiin maksuissa
 
-This enhancement adds the ability to set notes on all actions in the transaction table on the staff interface. Staff can now add notes when applying discounts, paying individual fines, writing off individual fines, issuing a payouts, voiding payments, issuing refunds, and cancelling charges.
+Tämä muutos mahdollistaa huomautusten lisäämisen kaiken tyyppisin tapahtumiin maksuissa, kuten alennuksiin, yksittäisten maksujen maksamiseen, yksittäisten maksujen poistamiseen, takaisinmaksuihin, maksujen palautuksiin ja maksujen perumiseen.
+
+<img width="1575" height="684" alt="kuva" src="https://github.com/user-attachments/assets/7f48c293-e582-4750-af65-4aaab21aae39" />
+
+[23674](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=23674) Allowing notes on all entries in patron Transactions table
 
 * [33473](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33473) Allow to send email receipts for payments/writeoff manually instead of automatically
 
