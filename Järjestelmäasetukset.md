@@ -89,6 +89,8 @@
   * Don't show / Show an alert on staff interface home page when there are patrons in the category defined by [PatronSelfRegistrationDefaultCategory](https://staff-testing.sandboxes.ptfs-europe.co.uk/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=PatronSelfRegistrationDefaultCategory).
 * TransfersLog
   * Don't log / Log  item transfers. 
+* FacetSortingLocale
+  * Järjestä fasettien nimet käyttäen x lokaalia, kun FaceOrder-järjestelmäasetukseen on asetettu "aakkosjärjestyksessä". Tämä mahdollistaa Unicoden mukaisen diakriittisten merkkien oikeanlaisen järjestämisen ja lokaalille ominaisen aakkostusjärjestyksen. 
 
 ## Muuttuneet järjestelmäasetukset
 
