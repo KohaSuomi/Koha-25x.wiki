@@ -304,9 +304,11 @@ Fokus menee edelleen kuitenkin yläreunan pikahakupalkkiin.
 
 [31143](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=31143) We should attempt to fix/identify all cases where ‘0000-00-00’ may still remain in the database
 
-* [30888](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30888) Add a table for deletedauthorities
+### Poistetuille auktoriteeteille deletedauthorities-taulu
 
-This adds a new database table deletedauthorities that will keep the data of deleted authority records, similar to deletedbiblio_metadata and other related tables.
+Tämä lisää tietokantaan uuden deletedauthorities-taulun, joka säilöö poistetut auktoriteettitietueet samaan tapaan kuin deletedbiblio_metadata kuvailutietueet.
+
+[30888](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30888) Add a table for deletedauthorities
 
 ## Maksut
 
