@@ -254,10 +254,14 @@ Varauksen lainaaminen päivittää jatkossa varauksen aikaleiman eli old_reserve
 
 [37023](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37023) Filling a hold should update the timestamp
 
+### Nidetyypin voi määrittää käyttövarattavaksi (booking)
 
-* [35906](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35906) Add bookable option on itemtypes
+Tämä muutos mahdollistaa, että nidetyypin voi määrittää käyttövarattavaksi (booking). Aiemmin niteet piti määrittää nidekohtaisesti, jos ne halusi käyttövarattavaksi.
 
-This allows to configure on item type level if an item is bookable or not. The item type level setting can be overwritten on item level.
+Jos muutoksen tekee jo olemassa olevaan nidetyyppiin, tieto ei päivity jo olemassa oleviin niteisiin. Uudet niteet määrityksen jälkeen noudattavat uutta asetusta. Tämä asetus voidaan myös ohittaa nidekohtaisesti.
+
+[35906](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35906) Add bookable option on itemtypes
+
 
 * [25711](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=25711) Move ExpireReservesMaxPickUpDelayCharge to the circulation rules
 
