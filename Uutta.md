@@ -320,17 +320,16 @@ Tämä muutos mahdollistaa huomautusten lisäämisen kaiken tyyppisin tapahtumii
 
 [23674](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=23674) Allowing notes on all entries in patron Transactions table
 
-* [33473](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33473) Allow to send email receipts for payments/writeoff manually instead of automatically
+### Mahdollisuus lähettää manuaalisesti kuitti sähköpostiin maksusuorituksista/maksujen poistoista
 
-Summary:
-Email receipts were previously either sent automatically for all transactions or not at all, with no manual option.
+Aiemmin pystyi lähettämään asiakkaalle sähköpostiin vain automaattisia maksukuitteja. Nyt on lisätty mahdollisuus manuaalisesti valita lähettää maksu/poistokuitti.
 
-Enhancement:
-Staff can now manually email a receipt from the payment line using the new ‘Receipt’ → ‘Email’ option.
-The system preference UseEmailReceipts has been renamed to AutomaticEmailReceipts for clarity.
+<img width="1544" height="240" alt="kuva" src="https://github.com/user-attachments/assets/1e34b0dd-6e90-4ea0-a27b-20cf7c119c34" />
 
-Impact:
-Provides more flexibility and control over patron communication, and improves clarity in system configuration.
+UseEmailReceipts-järjestelmäasetus on nimetty uudelleen muotoon AutomaticEmailReceipts. Asetus ei tarvitse olla päällä, jotta kuitteja voi lähettää manuaalisesti asiakkaille.
+
+[33473](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33473) Allow to send email receipts for payments/writeoff manually instead of automatically
+
 
 * [37211](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37211) All notes in the patron account transactions table should be editable
 
