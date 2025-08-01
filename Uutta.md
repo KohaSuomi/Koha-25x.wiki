@@ -330,8 +330,13 @@ UseEmailReceipts-järjestelmäasetus on nimetty uudelleen muotoon AutomaticEmail
 
 [33473](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33473) Allow to send email receipts for payments/writeoff manually instead of automatically
 
+### Kaikki maksujen huomautukset muokattavaksi
 
-* [37211](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37211) All notes in the patron account transactions table should be editable
+Tämä muutos muuttaa kaikki maksuihin liittyvät huomautukset muokattavaksi.
+
+<img width="1575" height="684" alt="kuva" src="https://github.com/user-attachments/assets/7f48c293-e582-4750-af65-4aaab21aae39" />
+
+[37211](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37211) All notes in the patron account transactions table should be editable
 
 This enhancement adds the ability to edit notes in the patron transactions table. Staff can now edit notes on lines for discounts, paying individual fines, writing off individual fines, issuing a payouts, voiding payments, issuing refunds, and cancelling charges. There is a new subpermission in updatecharge to ‘edit_notes’.
 
