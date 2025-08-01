@@ -262,10 +262,13 @@ Jos muutoksen tekee jo olemassa olevaan nidetyyppiin, tieto ei päivity jo olema
 
 [35906](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35906) Add bookable option on itemtypes
 
+### ExpireReservesMaxPickUpDelayCharge-asetuksen lisäys myös laina- ja maksusääntöihin
 
-* [25711](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=25711) Move ExpireReservesMaxPickUpDelayCharge to the circulation rules
+Tämä muutos mahdollistaa määrittää lainasääntökohtaisesti noutamattoman varauksen maksun suuruuden. Jos laina- ja maksusäännöissä ei ole määritystä, käytetään ExpireReservesMaxPickUpDelayCharge-järjestelmäasetuksen määritystä.
 
-This adds the option to define the charge for late hold pick-ups in the circulation rules. If no value is defined in the circulation rules, the value set in the ExpireReservesMaxPickUpDelayCharge system preference will be used.
+Miten tämä suhtautuu meidän expire_holds.sh-ajoon, jolla poistetaan tietyiltä asiakastyypeiltä maksun jälkikäteen. Voidaanko siitä luopua?
+
+[25711](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=25711) Move ExpireReservesMaxPickUpDelayCharge to the circulation rules
 
 * [38356](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38356) CheckPrevCheckout should also check current loans
 
