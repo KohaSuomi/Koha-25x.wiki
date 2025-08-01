@@ -368,13 +368,17 @@ Lisäkentän näkyminen maksutyyppien listauksessa
 
 ### Tuki lisäkentille credit-tyyppeihin (credit types)
 
-Sama lisäys kuin yllä maksutyypeille, mutta vain credit-tyypeille.
+Sama lisäys kuin yllä maksutyypeille, mutta credit-tyypeille.
 
 [39177](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39177) Add additional fields support to credit types
 
 ## Varaukset
 
-* [38650](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38650) We should only fill title level or specific item holds when a patron checks out an item
+### Niteen palautus saattoi täyttää väärän nidevarauksen, jos käyttäjällä useampi nidevaraus samaan tietueeseen
+
+Niteen palautuis saattoi täyttää väärän nidevarauksen, jos käyttäjällä oli useampi nidevaraus samaan tietueeseen.
+
+[38650](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38650) We should only fill title level or specific item holds when a patron checks out an item
 
 * [20747](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=20747) Allow LocalHoldsPriority to fill by hierarchical groups system rather than individual library
 
