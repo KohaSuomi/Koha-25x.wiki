@@ -291,18 +291,18 @@ Fokus menee edelleen kuitenkin yläreunan pikahakupalkkiin.
 
 ## Tietokanta
 
-* [31143](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=31143) We should attempt to fix/identify all cases where ‘0000-00-00’ may still remain in the database
+### Lisätty ja päivitetty skriptejä, joilla voi löytää ja korjata kenttiä, joissa on päivämääräarvona ‘0000-00-00’
 
-This enhancement:
-Updates the misc/maintenance/search_for_data_inconsistencies.pl script so that it identifies any date fields that have 0000-00-00 values.
-Adds a new script misc/maintenance/fix_invalid_dates.pl that fixes any date fields that have ‘0000-00-00’ values (for example: dateofbirth) by updating them to ‘NULL’.
+* misc/maintenance/search_for_data_inconsistencies.pl skripti on päivitetty niin, että se etsii kentät, joissa on ‘0000-00-00’-arvoja
+* Lisätty skriptiin misc/maintenance/fix_invalid_dates.pl toiminto, joka muuttaa ‘0000-00-00’-arvot NULL-arvoksi.
 
-Patron, item, and other date fields with a value of ‘000-00-00’ can cause errors. This includes:
-– API errors
-– stopping the patron autocomplete search working
-– generating a 500 internal server error:
-. for normal patron searching
-. when displaying item data in the holdings table
+‘0000-00-00’-arvot voivat aiheuttaa
+* API-virheitä
+* Virhe 500 internal server erroreita
+  * asiakashaussa
+  * perustiedot-näytöllä kokoelmat-taulukossa
+
+[31143](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=31143) We should attempt to fix/identify all cases where ‘0000-00-00’ may still remain in the database
 
 * [30888](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30888) Add a table for deletedauthorities
 
