@@ -266,17 +266,28 @@ Jos muutoksen tekee jo olemassa olevaan nidetyyppiin, tieto ei päivity jo olema
 
 Tämä muutos mahdollistaa määrittää lainasääntökohtaisesti noutamattoman varauksen maksun suuruuden. Jos laina- ja maksusäännöissä ei ole määritystä, käytetään ExpireReservesMaxPickUpDelayCharge-järjestelmäasetuksen määritystä.
 
-Miten tämä suhtautuu meidän expire_holds.sh-ajoon, jolla poistetaan tietyiltä asiakastyypeiltä maksun jälkikäteen. Voidaanko siitä luopua?
+Miten tämä suhtautuu meidän expire_holds.sh-ajoon, jolla poistetaan tietyiltä asiakastyypeiltä maksun jälkikäteen? Voidaanko siitä luopua?
 
 [25711](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=25711) Move ExpireReservesMaxPickUpDelayCharge to the circulation rules
 
-* [38356](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38356) CheckPrevCheckout should also check current loans
+### CheckPrevCheckout -järjestelmäasetus tarkistamaan myös tällä hetkellä lainassa olevat
 
-If AllowMultipleIssuesOnABiblio is enabled patrons can checkout multiple items from same record but these check outs were not checked by Koha. This patch changes CheckPrevCheckout system preference functionality so that it also checks patrons current check outs and displays new confirmation message “Patron has this title currently checked out:…” so that librarians now have to confirm if item will be check out to patron.
+Tämä muutos muuttaa CheckPrevCheckout -järjestelmäasetusta niin, että myös tällä hetkellä asiakkaalla lainassa olevat käydään läpi, kun tarkistetaan, onko tietue ollut aiemmin asiakkaalla lainassa.
 
-* [39141](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39141) Add search box to checkout page
+Tämä muutos on jo meillä nykyisessä versiossa, koska se on meidän tekemä muutos.
 
-When visiting the checkouts page without having selected a patron, the page was empty. Now it shows a patron search box to help in selecting the patron.
+[38356](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38356) CheckPrevCheckout should also check current loans
+
+### Lainaus-sivulle asiakkaan hakuboksi
+
+Lainaus ja palautus -osiossa jos meni Lainaus-osioon, tuli vastaan tyhjä sivu. Nyt sinne on lisätty hakuboksi, jolla voi hakea asiakasta.
+
+<img width="1039" height="315" alt="kuva" src="https://github.com/user-attachments/assets/d6c58584-08e4-494b-808f-59e2617cab2f" />
+
+Fokus menee edelleen kuitenkin yläreunan pikahakupalkkiin.
+
+[39141](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39141) Add search box to checkout page
+
 
 ## Tietokanta
 
