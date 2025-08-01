@@ -366,17 +366,11 @@ Lisäkentän näkyminen maksutyyppien listauksessa
 
 [38457](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38457) Add additional fields support to debit types
 
+### Tuki lisäkentille credit-tyyppeihin (credit types)
 
-* [39177](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39177) Add additional fields support to credit types
+Sama lisäys kuin yllä maksutyypeille, mutta vain credit-tyypeille.
 
-Summary:
-Credit types lacked support for custom data, limiting financial tracking options.
-
-Enhancement:
-Additional fields can now be added to credit type configurations to store extra metadata such as reporting codes.
-
-Impact:
-Enables better integration with external financial systems or internal reporting needs.
+[39177](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39177) Add additional fields support to credit types
 
 ## Varaukset
 
