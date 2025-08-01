@@ -340,7 +340,7 @@ Tämä muutos muuttaa kaikki maksuihin liittyvät huomautukset muokattavaksi. Va
 
 ### Tuki lisäkentille maksutyyppeihin (debit types)
 
-Maksutyypeille on lisätty tuki lisäkentille. Lisäkenttien lisääminen onnistuu ylläpidossa Lisäkentät-osiossa.
+Maksutyypeille on lisätty tuki lisäkentille. Lisäkenttien lisääminen onnistuu ylläpidossa Lisäkentät-osiossa. Lisäkentillä voi liittää maksukenttiin esim. erilaisia arvoja raportointia varten.
 
 Ylläpito -> Lisäkentät
 
@@ -366,14 +366,6 @@ Lisäkentän näkyminen maksutyyppien listauksessa
 
 [38457](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38457) Add additional fields support to debit types
 
-Summary:
-Debit types were previously limited in customization, restricting the ability to store extra metadata.
-
-Enhancement:
-Additional fields can now be configured for debit types, allowing storage of custom financial codes or reporting data.
-
-Impact:
-Improves flexibility for libraries with advanced accounting or reporting requirements.
 
 * [39177](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39177) Add additional fields support to credit types
 
