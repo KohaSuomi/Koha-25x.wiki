@@ -332,15 +332,39 @@ UseEmailReceipts-järjestelmäasetus on nimetty uudelleen muotoon AutomaticEmail
 
 ### Kaikki maksujen huomautukset muokattavaksi
 
-Tämä muutos muuttaa kaikki maksuihin liittyvät huomautukset muokattavaksi.
+Tämä muutos muuttaa kaikki maksuihin liittyvät huomautukset muokattavaksi. Vaatii käyttäjäoikeuden ‘edit_notes’, joka löytyy updatecharge-oikeuden alta.
 
 <img width="1575" height="684" alt="kuva" src="https://github.com/user-attachments/assets/7f48c293-e582-4750-af65-4aaab21aae39" />
 
 [37211](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37211) All notes in the patron account transactions table should be editable
 
-This enhancement adds the ability to edit notes in the patron transactions table. Staff can now edit notes on lines for discounts, paying individual fines, writing off individual fines, issuing a payouts, voiding payments, issuing refunds, and cancelling charges. There is a new subpermission in updatecharge to ‘edit_notes’.
+### Tuki lisäkentille maksutyyppeihin (debit types)
 
-* [38457](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38457) Add additional fields support to debit types
+Maksutyypeille on lisätty tuki lisäkentille. Lisäkenttien lisääminen onnistuu ylläpidossa Lisäkentät-osiossa.
+
+Ylläpito -> Lisäkentät
+
+<img width="468" height="525" alt="kuva" src="https://github.com/user-attachments/assets/acacd51d-f2a0-400b-bcd9-afb887af5d12" />
+
+Uusi lisäkenttä
+
+<img width="525" height="232" alt="kuva" src="https://github.com/user-attachments/assets/e6c13bd0-1a4e-40cf-b724-e2cf04f48c0b" />
+
+Listaus lisäkentistä
+
+<img width="1432" height="191" alt="kuva" src="https://github.com/user-attachments/assets/a31427a3-94fd-4803-8962-f92a72c0fc2a" />
+
+Lisäkentän lisääminen maksutyypille
+
+<img width="945" height="489" alt="kuva" src="https://github.com/user-attachments/assets/e227ccc2-3961-4871-ad9f-61cd0c195ff6" />
+
+Lisäkentän näkyminen maksutyyppien listauksessa
+
+<img width="1050" height="385" alt="kuva" src="https://github.com/user-attachments/assets/75bf5aba-5fb6-4015-b572-230820e4a7bc" />
+
+
+
+[38457](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38457) Add additional fields support to debit types
 
 Summary:
 Debit types were previously limited in customization, restricting the ability to store extra metadata.
