@@ -240,10 +240,15 @@ Asiakkaan yhteveto-tulosteeseen on lisätty varausten tietoihin uusi sarake, jos
 
 [36476](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36476) Add holds priority column to patron summary print
 
+### Myöhässä olevien -raportille mukaan lainauspäivämäärä
 
-* [36547](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36547) Add ‘Checked out on’ column to overdues table
+Lainaus ja palautus -osion Myöhässä olevien -raportille on lisätty näkyviin myös lainauspäivämäärä.
 
-This enhancement adds a “Checked out on” column to the report found at Circulation -> Overdues.
+<img width="1584" height="287" alt="kuva" src="https://github.com/user-attachments/assets/cfe1a44b-7afc-4cd2-8f60-858248dbfb29" />
+
+[36547](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36547) Add ‘Checked out on’ column to overdues table
+
+
 
 * [37023](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37023) Filling a hold should update the timestamp
 
