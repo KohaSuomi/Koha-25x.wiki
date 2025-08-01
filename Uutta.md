@@ -672,6 +672,8 @@ Note: This change only affects new installations, or when resetting mappings. To
 
 * [38694](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38694) Boost exact title matches in Elasticsearch
 
+* [33729](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33729) Add a column for dateaccessioned to item search results
+
 ## Kausijulkaisut
 
 * [35152](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35152) Convert RoutingListNote system preference to additional contents
