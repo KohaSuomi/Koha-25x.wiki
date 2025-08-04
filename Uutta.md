@@ -409,9 +409,12 @@ status:
 
 [30200](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30200) Add customizable tabs to interlibrary loan requests list
 
-* [38669](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38669) Staff interface: Automatic backend screen should provide option to go back to form
+### Kaukolainamoduuliin lisätty puuttuvia murupolkuja
 
-This enhancement adds a “Return to form” link on the confirm backend page, so that the request details can be updated (for example, to fix a failure reason in the backend availability check).
+Kaukolainamoduuliin on lisätty puuttuvia murupolkuja, joilla pääsee aiempaa helpommin siirtymään paikasta toiseen.
+
+[38669](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38669) Staff interface: Automatic backend screen should provide option to go back to form
+
 
 * [38685](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38685) ILL pages have incomplete breadcrumbs
 
