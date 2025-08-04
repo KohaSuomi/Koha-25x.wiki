@@ -417,7 +417,7 @@ Kaukolainamoduuliin on lisätty puuttuvia murupolkuja, joilla pääsee aiempaa h
 
 [38685](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38685) ILL pages have incomplete breadcrumbs
 
-## Listat
+## Listat ja Kori
 
 ### Listat- ja Kori-toiminnoissa nide-termit on muutettu nimeke-termeiksi
 
@@ -435,9 +435,11 @@ Muutoksen jälkeen:
 
 [37177](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37177) “item” should be “record” in list page
 
-* [38302](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38302) Inconsistent delete confirmation dialog for “Delete list” buttons
+### Listan poistosta varmistusilmoitus
 
-This enhancement adds a confirmation step when deleting a list from the “Your lists” and “Public lists” tabs in the staff interface. Previously, you were not asked to confirm the list deletion. This also makes it consistent with deleting a list from its contents page, where you are asked to confirm the list deletion.
+Tämä lisää varmistusilmoituksen, kun listaa poistetaan Listasi- tai Julkiset listat -sivun kautta. Aiemmin varmistusilmoitusta ei ollut. Tämä myös yhtenäistää poistotoiminnon sen kanssa, miten se toimii, kun lista poistetaan ollessa listan tiedoissa.
+
+[38302](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38302) Inconsistent delete confirmation dialog for “Delete list” buttons
 
 * [39238](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39238) Add links toward private lists in bibliographic record detail page in staff interface
 
