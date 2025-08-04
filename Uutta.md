@@ -388,10 +388,11 @@ Kaukolainamoduuliin on lisätty tarkistus, onko pyydettyyn teokseen tehty asiakk
 
 [38441](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38441) Allow for an ILL history check workflow stage
 
-* [30200](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30200) Add customizable tabs to interlibrary loan requests list
+### Kaukolainojen listaukseen räätälöitävät välilehdet
 
-This enhancement adds system preference ILLRequestsTabs. The preference can be configured to show tabs that can optionally group multiple statuses together in the ILL requests table. Additionally, multiple statuses can be filtered on when filtering the ill request table.
-Tab format example:
+Tämä ominaisuus lisää ILLRequestsTabs-järjestelmäasetuksen, jolla voi määrittää näkyville erilaisia välilehtiä kaukolainojen listaukseen. Välilehdet voi määrittää suodattamaan näkyville tietyn tilaiset pyynnöt.
+
+Esimerkkikonfiguraatio:
 – name: New
 status:
 – NEW
@@ -405,6 +406,8 @@ status:
 – name: Empty
 status:
 – NONEXISTENT
+
+[30200](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30200) Add customizable tabs to interlibrary loan requests list
 
 * [38669](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38669) Staff interface: Automatic backend screen should provide option to go back to form
 
