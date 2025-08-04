@@ -419,21 +419,21 @@ Kaukolainamoduuliin on lisätty puuttuvia murupolkuja, joilla pääsee aiempaa h
 
 ## Listat
 
-### Lisää niteitä on muutettu muotoon Lisää nimekkeitä
+### Listat- ja Kori-toiminnoissa nide-termit on muutettu nimeke-termeiksi
 
-Listat-toiminnossa oli aiemmin nappi "Lisää niteitä", vaikka se viittasi tietueeseen. Tämä on nyt muutettu muotoon "Lisää nimekkeitä".
+Listat- ja Kori-toiminnoissa on käytetty terminä "nide", kun esimerkiksi lisätään tai valitaan nimekkeitä. Nämä on nyt korjattu muotoon "nimeke".
+
+Esim. Listat-toiminnossa oli aiemmin nappi "Lisää niteitä", vaikka se viittasi tietueeseen. Tämä on nyt muutettu muotoon "Lisää nimekkeitä".
 
 Ennen muutosta:
 
-<img width="700" height="300" alt="kuva" src="https://github.com/user-attachments/assets/cc919c43-75bf-49d3-881e-4d6ab1922250" />
+<img width="700" height="250" alt="kuva" src="https://github.com/user-attachments/assets/cc919c43-75bf-49d3-881e-4d6ab1922250" />
 
 Muutoksen jälkeen:
 
-<img width="700" height="300" alt="kuva" src="https://github.com/user-attachments/assets/c1ce5d2b-38f1-4f3b-bf8d-7d07a1221724" />
+<img width="700" height="250" alt="kuva" src="https://github.com/user-attachments/assets/c1ce5d2b-38f1-4f3b-bf8d-7d07a1221724" />
 
-* [37177](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37177) “item” should be “record” in list page
-
-This patch corrects some areas in the lists and carts so that the term ‘record’ is used instead of ‘item’ when referring to a bibliographic record.
+[37177](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37177) “item” should be “record” in list page
 
 * [38302](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38302) Inconsistent delete confirmation dialog for “Delete list” buttons
 
