@@ -376,49 +376,17 @@ Sama lisäys kuin yllä maksutyypeille, mutta credit-tyypeille.
 
 ### Niteen palautus saattoi täyttää väärän nidevarauksen, jos käyttäjällä useampi nidevaraus samaan tietueeseen
 
-Niteen palautuis saattoi täyttää väärän nidevarauksen, jos käyttäjällä oli useampi nidevaraus samaan tietueeseen.
+Niteen palautus saattoi täyttää väärän nidevarauksen, jos käyttäjällä oli useampi nidevaraus samaan tietueeseen.
 
 [38650](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38650) We should only fill title level or specific item holds when a patron checks out an item
 
-* [20747](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=20747) Allow LocalHoldsPriority to fill by hierarchical groups system rather than individual library
-
-This enhancement adds the ability to set the “LocalHoldsPriority” system preference to more options:
-–Give Library (current behavior when on)
-–Give Library and Group
-–Give Library Group
-–Don't give (current behavior when off).
-The system preference will be updated in existing installations to match with the new options based on current settings.
-Note: The holds queue needs to be rebuilt after changing the preference to update items that have already been targeted by the queue
-
-* [35560](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35560) Use the REST API for holds history
-
-This enhancement to a patron’s hold history section in the staff interface:
-– Uses the REST API to generate the holds history page.>
-– Separates the holds history into two tables: “Current holds” and “Past holds”.
-– Adds filters for each table, such as Show all, Pending, Waiting, Fulfilled.
-
-* [37860](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37860) Holds awaiting pickup table should include the patron main contact method
-
-This adds the main contact method recorded in the user’s account to the table of holds awaiting pick-up.
-
-## Käännökset
-
-* [38727](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38727) Improve the translatability of the patron categories administration page
-
-This improves the translatability of the hint text for these fields on the patron categories form (Administration > Patrons and administration > Patron categories):
-– Block expired patron OPAC actions
-– Exclude from local holds priority
-– Checkout charge limit
-– Guarantees checkout charge limit
-– Guarantors with guarantees checkout charge limit
-
 ## Kaukolainat
 
-* [38441](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38441) Allow for an ILL history check workflow stage
+### Tarkistus, onko teokseen tehty asiakkaalle jo aiemmin kaukolainapyyntö
 
-    Adds a workflow stage that performs a check on whether an ILL request that is about to be placed has already been placed in the past.
+Kaukolainamoduuliin on lisätty tarkistus, onko pyydettyyn teokseen tehty asiakkaalle jo aiemmin kaukolainapyyntö. Toiminnon saa päälle uudella ILLHistoryCheck-järjestelmäasetuksella.
 
-    This feature is enabled using the new ILLHistoryCheck system preference.
+[38441](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38441) Allow for an ILL history check workflow stage
 
 * [30200](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30200) Add customizable tabs to interlibrary loan requests list
 
