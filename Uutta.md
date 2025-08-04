@@ -415,10 +415,19 @@ Kaukolainamoduuliin on lisätty puuttuvia murupolkuja, joilla pääsee aiempaa h
 
 [38669](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38669) Staff interface: Automatic backend screen should provide option to go back to form
 
-
-* [38685](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38685) ILL pages have incomplete breadcrumbs
+[38685](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38685) ILL pages have incomplete breadcrumbs
 
 ## Listat
+
+### Lisää niteitä on muutettu muotoon Lisää nimekkeitä
+
+Listat-toiminnossa oli aiemmin nappi "Lisää niteitä", vaikka se viittasi tietueeseen. Tämä on nyt muutettu muotoon "Lisää nimekkeitä".
+
+Ennen muutosta:
+<img width="700" height="529" alt="kuva" src="https://github.com/user-attachments/assets/cc919c43-75bf-49d3-881e-4d6ab1922250" />
+
+Muutoksen jälkeen:
+<img width="700" height="494" alt="kuva" src="https://github.com/user-attachments/assets/c1ce5d2b-38f1-4f3b-bf8d-7d07a1221724" />
 
 * [37177](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37177) “item” should be “record” in list page
 
