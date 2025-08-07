@@ -607,10 +607,12 @@ Tili on lukittu -ilmoitusta on parannettu ja Huomio-laatikkoon on lisätty tarke
 
 [25947](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=25947) Improve locked account message in brief patron info in staff interface
 
+### Muutokset asiakasmääreisiin lokittumaan
 
-* [26744](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=26744) Log changes to extended patron attributes
+BorrowersLog -järjestelmäasetus lokittaa jatkossa myös asiakasmääreisiin liittyvät muutokset kuten lisäykset, poistot ja muokkaukset.
 
-The enhancements allows for the logging of patron attribute types when adding, removing, or updating them in a patron record.
+[26744](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=26744) Log changes to extended patron attributes
+
 
 * [35635](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35635) Expand patron attribute type mandatory field to allow different settings for OPAC and staff interface
 
