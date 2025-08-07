@@ -476,12 +476,17 @@ Viestiasetusten järjestys on muutettu niin, että ne ovat suunnilleen aikajärj
 
 [29194](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=29194) Patron messaging preferences should be logically ordered
 
+### Ilmoitukset ja kuitit -osioon mahdollisuus tarkistella ja kopioida oletusviestipohja nykyisen paikalle
 
-* [36815](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36815) Add the option to ‘Reset to default’ in the notices editor
+Ilmoitukset ja kuitit -osioon on lisätty ominaisuus, jolla käyttäjä voi tarkistella viestipohjan oletuspohjaa ja kopioida se halutessaan olemassa olevan pohjan tilalle.
 
-This enhancement adds a new ‘View default’ button to the notices editor for notices that ship in the sample data for Koha.
+View default -nappula
+<img width="500" height="476" alt="kuva" src="https://github.com/user-attachments/assets/1d78a2a2-f22c-4dd5-9249-a214bbd0ab30" />
 
-This button allows you to display the default sample notice in a popup modal and even reset the notice your currently editing to that default.
+Copy to template -nappula
+<img width="500" height="288" alt="kuva" src="https://github.com/user-attachments/assets/5bd7569e-cb48-43d3-b894-8960c5849dcc" />
+
+[36815](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36815) Add the option to ‘Reset to default’ in the notices editor
 
 * [30300](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30300) Add patron expiration email to patron messaging preferences
 
