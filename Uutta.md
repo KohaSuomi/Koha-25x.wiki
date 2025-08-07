@@ -490,15 +490,11 @@ Copy to template -nappula
 
 ### Asiakkaan tilin vanhentumisilmoitus vieistiasetuksiin
 
-Tämä muutos lisää asiakkaan viestiasetuksiin vaihtoehdon "Asiakastili on vanhentunut".
+Tämä muutos lisää asiakkaan viestiasetuksiin vaihtoehdon "Asiakastili on vanhentunut". Jos MembershipExpiryDaysNotice-järjestelmäasetus on käytössä, aktivoidaan viestiasetus automaattisesti kaikille käyttäjille.
 
 <img width="544" height="414" alt="kuva" src="https://github.com/user-attachments/assets/0ed16fb6-aca6-4457-a49f-4966f28bc76e" />
 
 [30300](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30300) Add patron expiration email to patron messaging preferences
-
-This adds the option to set the patron account expiration notice in the patron account’s messaging preference.
-
-If the MembershipExpiryDaysNotice system preference is in use, the patron account expiration notice will be activated automatically on update for all existing patron accounts.
 
 * [30301](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30301) Add an option to specify the patron expiration notices as mandatory by patron category
 
