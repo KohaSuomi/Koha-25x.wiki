@@ -506,11 +506,15 @@ Asiakastyypille on lisätty määritys, voiko asiakas ottaa pois päältä 'Asia
 
 [30301](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30301) Add an option to specify the patron expiration notices as mandatory by patron category
 
-* [32211](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=32211) Update sample (PRE)DUE notices to use Template Toolkit syntax
+### Mahdollisuus lähettää MEMBERSHIP_EXPIRY-viesti printtinä
 
-* [32216](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=32216) Send MEMBERSHIP_EXPIRY notice as print
+Tämä lisää membership_expiry.pl -skriptiin ominaisuuden lähettää MEMBERSHIP_EXPIRY-viesti printtinä lisäämällä siihen ehdollisen ja pakotusmoodin.
+
+[32216](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=32216) Send MEMBERSHIP_EXPIRY notice as print
 
 This enhancement adds print notice functionality to the membership_expiry.pl script, by adding both conditional and and forced modes.When passing only –confirm, the script will check the patron’s record for an email address.If one is found, an email notice is generated. If one is not, a print notice is used instead.By adding a -p flag, print notices will be generated, even if an email address is present.
+
+### Viestipohjia tukemaan Template Toolkitia
 
 * [36109](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36109) Port default ODUE notice to Template Toolkit syntax
 
@@ -525,6 +529,7 @@ This enhancement replaces the default OVERDUES_SLIP syntax, converting it from K
 * [37989](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37989) Allow Template Toolkit for PROBLEM_REPORT notice
 
 This makes it possible to use Template Toolkit syntax for the PROBLEM_REPORT notice linked to cataloguing concerns feature.
+
 
 * [38087](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38087) Ship a default print template for the welcome notice
 
