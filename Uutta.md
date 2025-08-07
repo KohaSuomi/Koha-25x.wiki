@@ -488,7 +488,13 @@ Copy to template -nappula
 
 [36815](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36815) Add the option to ‘Reset to default’ in the notices editor
 
-* [30300](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30300) Add patron expiration email to patron messaging preferences
+### Asiakkaan tilin vanhentumisilmoitus vieistiasetuksiin
+
+Tämä muutos lisää asiakkaan viestiasetuksiin vaihtoehdon "Asiakastili on vanhentunut".
+
+<img width="544" height="414" alt="kuva" src="https://github.com/user-attachments/assets/0ed16fb6-aca6-4457-a49f-4966f28bc76e" />
+
+[30300](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30300) Add patron expiration email to patron messaging preferences
 
 This adds the option to set the patron account expiration notice in the patron account’s messaging preference.
 
