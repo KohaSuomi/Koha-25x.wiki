@@ -471,7 +471,7 @@ Aiemmin viesteihin on saatu asiakkaat maksut items.fine-tägillä, mutta se ei t
 
 Viestiasetusten järjestys on muutettu niin, että ne ovat suunnilleen aikajärjestyksessä.
 
-<img width="500" height="368" alt="kuva" src="https://github.com/user-attachments/assets/d36fd365-0b93-448e-8a75-1b4b886b8b98" />
+<img width="500" height="300" alt="kuva" src="https://github.com/user-attachments/assets/d36fd365-0b93-448e-8a75-1b4b886b8b98" />
 
 
 [29194](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=29194) Patron messaging preferences should be logically ordered
@@ -481,10 +481,12 @@ Viestiasetusten järjestys on muutettu niin, että ne ovat suunnilleen aikajärj
 Ilmoitukset ja kuitit -osioon on lisätty ominaisuus, jolla käyttäjä voi tarkistella viestipohjan oletuspohjaa ja kopioida se halutessaan olemassa olevan pohjan tilalle.
 
 View default -nappula
-<img width="500" height="476" alt="kuva" src="https://github.com/user-attachments/assets/1d78a2a2-f22c-4dd5-9249-a214bbd0ab30" />
+
+<img width="500" height="150" alt="kuva" src="https://github.com/user-attachments/assets/1d78a2a2-f22c-4dd5-9249-a214bbd0ab30" />
 
 Copy to template -nappula
-<img width="500" height="288" alt="kuva" src="https://github.com/user-attachments/assets/5bd7569e-cb48-43d3-b894-8960c5849dcc" />
+
+<img width="500" height="150" alt="kuva" src="https://github.com/user-attachments/assets/5bd7569e-cb48-43d3-b894-8960c5849dcc" />
 
 [36815](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36815) Add the option to ‘Reset to default’ in the notices editor
 
@@ -500,7 +502,7 @@ Tämä muutos lisää asiakkaan viestiasetuksiin vaihtoehdon "Asiakastili on van
 
 Asiakastyypille on lisätty määritys, voiko asiakas ottaa pois päältä 'Asiakastili on vanhentunut' -viestiasetuksen. Jos asetus on on päällä, asiakas ei voi ottaa viestiasetusta kokonaan pois päältä ja voi vain valita eri viestityyppien väliltä.
 
-<img width="700" height="97" alt="kuva" src="https://github.com/user-attachments/assets/c11e1cca-54f1-4930-b862-035915e64034" />
+<img width="700" height="67" alt="kuva" src="https://github.com/user-attachments/assets/c11e1cca-54f1-4930-b862-035915e64034" />
 
 [30301](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30301) Add an option to specify the patron expiration notices as mandatory by patron category
 
