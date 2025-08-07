@@ -496,9 +496,13 @@ Tämä muutos lisää asiakkaan viestiasetuksiin vaihtoehdon "Asiakastili on van
 
 [30300](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30300) Add patron expiration email to patron messaging preferences
 
-* [30301](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30301) Add an option to specify the patron expiration notices as mandatory by patron category
+### Asiakastyypille määritys, voiko asiakas ottaa pois 'Asiakastili on vanhentunut' -viestiasetuksen
 
-This allows to configure by patron category if a user is allowed to opt-out of the patron account expiration notice. If the noticed is enforced, the patron can only pick between the available message transport options, but not deactivate the notice entirely.
+Asiakastyypille on lisätty määritys, voiko asiakas ottaa pois päältä 'Asiakastili on vanhentunut' -viestiasetuksen. Jos asetus on on päällä, asiakas ei voi ottaa viestiasetusta kokonaan pois päältä ja voi vain valita eri viestityyppien väliltä.
+
+<img width="700" height="97" alt="kuva" src="https://github.com/user-attachments/assets/c11e1cca-54f1-4930-b862-035915e64034" />
+
+[30301](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30301) Add an option to specify the patron expiration notices as mandatory by patron category
 
 * [32211](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=32211) Update sample (PRE)DUE notices to use Template Toolkit syntax
 
