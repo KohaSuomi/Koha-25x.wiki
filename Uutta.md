@@ -591,11 +591,15 @@ Testattava Finnan kanssa.
 
 This enhancement adds the option of displaying patron “sort1” and “sort2” statistical fields in the patron module’s main search results, using column visibility controls. The fields are hidden by default in the updated table configuration.
 
-* [36085](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36085) Setting and unsetting the protected flag should be limited to superlibrarian accounts
+### Suojattu-merkinnän lisääminen ja poistaminen mahdolliseksi vain superlibrarian-oikeuksisille
 
-Only patrons with superlibrarian permissions will be able to set or remove the “Protected” flag on patron accounts
+Suojattu-merkinnän lisääminen ja poistaminen tilille on jatkossa mahdollista vain tunnuksilla, joilla on superlibrarian-käyttäjäoikeudet.
 
 Miten suhtautuu meidän JS-rimpsuihin?
+
+[36085](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36085) Setting and unsetting the protected flag should be limited to superlibrarian accounts
+
+
 
 * [36912](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36912) Add more spans/classes to member-display-address-style.inc for additional styling
 
