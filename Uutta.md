@@ -537,14 +537,18 @@ Tämä muutos mahdollistaa sen, että räätälöityihin viesteihin pystyy sisä
 
 [38095](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38095) Custom patron messages should have access to information about the logged-in library they were sent from
 
-This enhancement allows branch information to be included in predefined notices templates for the Patrons (custom message) module, which defines notices that can be sent to patrons by clicking the “Add Message” button on the patron account. These notices can now use the branch tag to access information about the branch the staff member is logged into at the time they send the message. For example: [% branch.branchname %] – the logged-in branch’s name, [% branch.branchaddress1 %] – the logged-in branch’s address, etc.
+### Päivämäärä-kenttien muotoilu viesteissä helpommaksi ja lyhyemmäksi
 
-* [38758](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38758) Make formatting date and datetime fields in notices a bit shorter/easier
+Tämä muutos lisää helpomman tavan muotoilla viestien päivämääriä.
 
-This enhancement adds an easier way to format dates in notices, and minimise potential errors – strftime. It can be used for both date and date time fields, and is locale friendly.Examples:
-– Date field: [% borrower.dateexpiry.strftime(‘%d-%m-%y’) %]
-– Date and time field: [% borrower.lastseen.strftime(“%d-%m-%y %H:%M”) %]
-– Locale: [% borrower.dateexpiry.strftime(“%d %B %Y”, “nl_NL”) %]
+Esim.
+
+– Päivämäärä-kenttä: [% borrower.dateexpiry.strftime(‘%d-%m-%y’) %]
+– Päivämäärä ja aika -kenttä: [% borrower.lastseen.strftime(“%d-%m-%y %H:%M”) %]
+– Lokaali: [% borrower.dateexpiry.strftime(“%d %B %Y”, “nl_NL”) %]
+
+[38758](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38758) Make formatting date and datetime fields in notices a bit shorter/easier
+
 
 ## Asiakkaat
 
