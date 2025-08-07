@@ -562,10 +562,14 @@ Jos viesteihin halutaan käyttää kutsumanimeä, pitää käyttää preferred_n
 
 [28633](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=28633) Add a preferred name field to patrons
 
+### Asiakkaan viimeksi nähty -päivämäärä päivittymään asiakkaan luonnissa
 
-* [23486](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=23486) TrackLastPatronActivityTriggers should have an option for patron creation
+TrackLastPatronActivityTriggers -järjestelmäasetukseen on lisätty vaihtoehto, että asiakkaan viimeksi nähty -päivämäärä päivitetään, kun asiakastieto luodaan.
 
-This enhancement adds ‘Creating a patron’ as an option to the TrackLastPatronActivityTriggers system preference (for updating the last seen date). Previously, creating a patron was not an option for updating the last seen date – this could understate reports about active patrons.
+Tämä ominaisuus on jo meillä ennestään, koska se on meidän lisäämä ominaisuus.
+
+[23486](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=23486) TrackLastPatronActivityTriggers should have an option for patron creation
+
 
 * [27123](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=27123) Add messages to batch patron modification
 
