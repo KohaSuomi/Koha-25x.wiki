@@ -599,13 +599,14 @@ Miten suhtautuu meidän JS-rimpsuihin?
 
 [36085](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36085) Setting and unsetting the protected flag should be limited to superlibrarian accounts
 
+### Lukitun tilin -ilmoitus paremmaksi
 
+Tili on lukittu -ilmoitusta on parannettu ja Huomio-laatikkoon on lisätty tarkempi tieto lukituksen syystä ja ohjeistusta, kuinka ratkaista tilanne.
 
-* [36912](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36912) Add more spans/classes to member-display-address-style.inc for additional styling
+<img width="671" height="102" alt="kuva" src="https://github.com/user-attachments/assets/28c12d06-0c73-4f97-bf83-2097af82981f" />
 
-This enhancement adds spans and classes for customizing the styling of a patron’s main address when using IntranetUserCSS.
+[25947](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=25947) Improve locked account message in brief patron info in staff interface
 
-* [25947](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=25947) Improve locked account message in brief patron info in staff interface
 
 * [26744](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=26744) Log changes to extended patron attributes
 
