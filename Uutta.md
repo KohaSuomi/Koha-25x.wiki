@@ -531,9 +531,11 @@ This enhancement replaces the default OVERDUES_SLIP syntax, converting it from K
 This makes it possible to use Template Toolkit syntax for the PROBLEM_REPORT notice linked to cataloguing concerns feature.
 
 
-* [38087](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38087) Ship a default print template for the welcome notice
+### Räätälöidyille viesteille tieto kirjautumiskirjastosta
 
-* [38095](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38095) Custom patron messages should have access to information about the logged-in library they were sent from
+Tämä muutos mahdollistaa sen, että räätälöityihin viesteihin pystyy sisällyttämään mukaan tiedon kirjautumiskirjastosta. Esim.: [% branch.branchname %] – kirjautumiskirjaston nimi, [% branch.branchaddress1 %] – kirjautumiskirjaston osoite, jne.
+
+[38095](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38095) Custom patron messages should have access to information about the logged-in library they were sent from
 
 This enhancement allows branch information to be included in predefined notices templates for the Patrons (custom message) module, which defines notices that can be sent to patrons by clicking the “Add Message” button on the patron account. These notices can now use the branch tag to access information about the branch the staff member is logged into at the time they send the message. For example: [% branch.branchname %] – the logged-in branch’s name, [% branch.branchaddress1 %] – the logged-in branch’s address, etc.
 
