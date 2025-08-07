@@ -578,11 +578,14 @@ Asiakkaiden erämuokkaukseen on lisätty mahdollisuus lisätä Viesti asiakkalle
 
 [27123](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=27123) Add messages to batch patron modification
 
-* [33462](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33462) Force password change for new patrons entered by staff
+### Pakota uudet virkailijoiden lisäämät asiakkaat vaihtamaan salasanansa
 
-This adds a new option to the patron category administration pages, that allows to enforce a password reset on first login for any patron accounts created manually in the staff interface.
+Tämä lisää asiakastyyppien ylläpitoon vaihtoehdon, jolla virkailijoiden lisäämien uudet asiakkaat pakotetaan vaihtamaan salasanansa ensimmäisen kirjautumisen yhteydessä.
 
-Testattava Finnan kanssa
+Testattava Finnan kanssa.
+
+[33462](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33462) Force password change for new patrons entered by staff
+
 
 [34608](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=34608) Add sort1 and sort2 to patron search results
 
