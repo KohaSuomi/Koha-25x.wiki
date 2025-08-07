@@ -457,19 +457,25 @@ Perustiedot-näytön XSLT-tiedostoon on lisätty ehto, että Huomautus sisällö
 [38180](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38180) Don’t show label if 520 ind1=8 (MARC21)
 
 
-* [38873](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38873) Update MARC21 default framework to Update 39 (December 2024)
-
 ## Viestit
 
-* [17976](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=17976) TT syntax for notices – Add an equivalence for items.fine
+### Template Toolkit -syntaksiin lisätty korvaaja items.fine-tägille
 
-This patch adds an easy accessor method for fetching a checkouts overdue fines. This is of particular interest to notice template authors as you can now use the following snippet in your notices:
+Aiemmin viesteihin on saatu asiakkaat maksut items.fine-tägillä, mutta se ei toimi Template Toolkit -syntaksia käytettäessä. Tätä varten on luotu pätkä
 
 [% overdue.overdue_fines.total_outstanding | $Price %]
 
-* [29194](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=29194) Patron messaging preferences should be logically ordered
+[17976](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=17976) TT syntax for notices – Add an equivalence for items.fine
 
-This changes the sequence of the notices in the messaging preferences table to be more logical and roughly chronological.
+### Viestiasetukset aikajärjestykseen
+
+Viestiasetusten järjestys on muutettu niin, että ne ovat suunnilleen aikajärjestyksessä.
+
+<img width="500" height="368" alt="kuva" src="https://github.com/user-attachments/assets/d36fd365-0b93-448e-8a75-1b4b886b8b98" />
+
+
+[29194](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=29194) Patron messaging preferences should be logically ordered
+
 
 * [36815](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36815) Add the option to ‘Reset to default’ in the notices editor
 
