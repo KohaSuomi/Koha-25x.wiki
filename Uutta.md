@@ -552,17 +552,16 @@ Esim.
 
 ## Asiakkaat
 
-* [28633](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=28633) Add a preferred name field to patrons
+### Kutsumanimi-kenttä asiakastietoihin
 
-This new feature adds a new “Preferred name” field to patron information. This is visible in staff and OPAC patron forms by default.
+Asiakastietoihin on lisätty uusi kutsumanimi-kenttä.
 
-Notes:
+Kutsumanimi näytetään etunimen sijaan, jos kutsumanimi on tallennettu. Jos kutsumanimi-kentässä ei ole sisältöä, näytetään etunimi. Etunimi kopioidaan automaattisesti kutsumanimi-kenttään, jos se on tyhjä (vaikka kenttä olisi piilotettu).
 
-1. The “Preferred name” field takes precedence, and is displayed where patron names are displayed throughout Koha.
-2. If the “Preferred name” field has no value, or it is hidden, the first name is displayed.
-3. Notices: Use of ‘firstname’ in notices and other templates will continue to display the first name. Use ‘preferred_name’ to display the patron’s preferred name.
-4. Hiding fields: When hiding the preferred name field, hide it in all interfaces to avoid any discrepancies or confusion (BorrowerUnwantedField, 5. PatronSelfModificationBorrowerUnwantedField, PatronSelfRegistrationBorrowerUnwantedField, PatronSelfModificationMandatoryField, PatronSelfRegistrationBorrowerMandatoryField).
-5. Patron autocomplete: Add or remove fields to search using the DefaultPatronSearchFields system preference – if your current installation uses firstname, then this should automatically be updated to include preferred_name (and is in the default settings for new installations).
+Jos viesteihin halutaan käyttää kutsumanimeä, pitää käyttää preferred_name-kenttää.
+
+[28633](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=28633) Add a preferred name field to patrons
+
 
 * [23486](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=23486) TrackLastPatronActivityTriggers should have an option for patron creation
 
