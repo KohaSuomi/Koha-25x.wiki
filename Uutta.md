@@ -450,9 +450,12 @@ Perustiedot-näytölle on lisätty linkki käyttäjän yksityiseen listaan, mik�
 
 ## MARC-tietueet
 
-* [38180](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38180) Don’t show label if 520 ind1=8 (MARC21)
+### Huomautus sisällöstä -otsikkoa ei näytetä, jos MARC-kentän 520 indikaattori 1 on 8
 
-This patch fixes the logic in the MARC21 XSLT files to not show a label on the 520 field if the first indicator is set to 8.
+Perustiedot-näytön XSLT-tiedostoon on lisätty ehto, että Huomautus sisällöstä -otsikkoa ei näytetä, jos MARC-kentän 520 indikaattori 1 on 8.
+
+[38180](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38180) Don’t show label if 520 ind1=8 (MARC21)
+
 
 * [38873](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38873) Update MARC21 default framework to Update 39 (December 2024)
 
