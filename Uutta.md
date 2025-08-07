@@ -441,9 +441,12 @@ Tämä lisää varmistusilmoituksen, kun listaa poistetaan Listasi- tai Julkiset
 
 [38302](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38302) Inconsistent delete confirmation dialog for “Delete list” buttons
 
-* [39238](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39238) Add links toward private lists in bibliographic record detail page in staff interface
+### Perustiedot-näytölle linkki käyttäjän yksityisiin listoihin
 
-With this change the users can see links to their own private lists on the bibliographic record detail page in the staff interface.
+Perustiedot-näytölle on lisätty linkki käyttäjän yksityiseen listaan, mikäli tietue on osa hänen listaansa.
+
+[39238](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39238) Add links toward private lists in bibliographic record detail page in staff interface
+
 
 ## MARC-tietueet
 
