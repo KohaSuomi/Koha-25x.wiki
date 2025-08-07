@@ -570,10 +570,13 @@ Tämä ominaisuus on jo meillä ennestään, koska se on meidän lisäämä omin
 
 [23486](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=23486) TrackLastPatronActivityTriggers should have an option for patron creation
 
+### Viesti asiakkaalle -vaihtoehto mukaan asiakkaiden erämuokkaukseen
 
-* [27123](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=27123) Add messages to batch patron modification
+Asiakkaiden erämuokkaukseen on lisätty mahdollisuus lisätä Viesti asiakkalle -toiminnon viesti. Laittamalla rastin kentän kohdalle saa poistettua erässä olevilta asiakkailta kaikki heille tallennetut viestit.
 
-This adds patron messages to the batch patron modification tool form. It allows to add new messages to multiple patron accounts at a time and also to delete all messages on these accounts at once.
+<img width="1023" height="178" alt="kuva" src="https://github.com/user-attachments/assets/3e021f16-8fb1-4862-b4e4-9800ab36a805" />
+
+[27123](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=27123) Add messages to batch patron modification
 
 * [33462](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33462) Force password change for new patrons entered by staff
 
