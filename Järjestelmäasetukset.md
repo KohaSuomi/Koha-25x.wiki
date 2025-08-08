@@ -69,6 +69,7 @@
   * Don't / Do consider the intended use of MARC21 authority records (008/14-16) during cataloging and linking. NOTE: If you enable this preference, 'No attempt to code' in 008/14-16 is excluded from search results too. 
 * ElasticsearchBoostFieldMatch
   * Disable / Enable adding a second 'match' field search to the ES query to boost relevancy. Keyword and title fields will be boosted with title-cover, other fields will boost directly. This will not boost CCL style searches, only standard or advanced searches. 
+  * Toimii vähän samaan tapaan kuin ,ext-haku toimi Zebran aikaan eli jos hakutermi vastaa nimekettä, niin teos nostetaan relevanssissa ylös hakutuloksissa.
 * HoldCancellationRequestSIP
   *  Don't / Do set holds cancelled via SIP as cancellation requests. 
 * ILLHistoryCheck
