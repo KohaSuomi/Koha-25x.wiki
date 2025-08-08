@@ -647,15 +647,15 @@ Tätä ei kannattane aktivoida, koska meillä action_logs-taulut säilytetään 
 [39452](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39452) Log cardnumber changes as distinct action within borrower logs
 
 
-* [39579](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39579) Add ability to restrict patron date of birth on self registration
-
-This new feature adds a new system preference PatronSelfRegistrationAgeRestriction to restrict the maximum age of patrons self registering.
-
 ## REST API
 
-* [28965](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=28965) Add public routes for lists
 
-This enhancement adds new public API endpoint for retrieving lists.
+### Listojen hakemiseen julkinen API endpoint
+
+Tämä muutos lisää uuden julkisen API endpointin listojen hakemiseen.
+
+[28965](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=28965) Add public routes for lists
+
 
 * [30660](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30660) Add cancellation reason to holds delete endpoint
 
