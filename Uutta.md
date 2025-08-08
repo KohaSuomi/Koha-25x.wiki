@@ -611,10 +611,20 @@ Tili on lukittu -ilmoitusta on parannettu ja Huomio-laatikkoon on lisätty tarke
 
 BorrowersLog -järjestelmäasetus lokittaa jatkossa myös asiakasmääreisiin liittyvät muutokset kuten lisäykset, poistot ja muokkaukset.
 
+<img width="700" height="253" alt="kuva" src="https://github.com/user-attachments/assets/ff26acba-77e7-4a26-877f-769df1d8af92" />
+
 [26744](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=26744) Log changes to extended patron attributes
 
+### Asiakasmääreen pakollisuuden voi määrittää erikseen virkailijaliittymälle ja verkkokirjastolle
 
-* [35635](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35635) Expand patron attribute type mandatory field to allow different settings for OPAC and staff interface
+Asiakasmääreen pakollisuuden voi määrittää erikseen virkailijaliittymälle ja verkkokirjastolle asiakasmääreen muokkauksessa.
+
+Testattava toimivuus Finnassa.
+
+<img width="700" height="387" alt="kuva" src="https://github.com/user-attachments/assets/e6847fc7-6552-4bcb-a315-2ead91dee661" />
+
+
+[35635](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35635) Expand patron attribute type mandatory field to allow different settings for OPAC and staff interface
 
 This enhancement expands the patron attribute type “Mandatory” field, allowing for different configurations for the OPAC and the staff interface.
 
