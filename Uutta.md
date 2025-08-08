@@ -654,6 +654,8 @@ Tätä ei kannattane aktivoida, koska meillä action_logs-taulut säilytetään 
 
 Tämä muutos lisää uuden julkisen API endpointin listojen hakemiseen.
 
+Voiko tätä hyödyntää jotenkin Finnassa uutuus- yms. listojen hakemiseen? Onko sille tarvetta?
+
 [28965](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=28965) Add public routes for lists
 
 
