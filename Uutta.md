@@ -626,14 +626,14 @@ Testattava toimivuus Finnassa.
 
 [35635](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35635) Expand patron attribute type mandatory field to allow different settings for OPAC and staff interface
 
-This enhancement expands the patron attribute type “Mandatory” field, allowing for different configurations for the OPAC and the staff interface.
+### Lainaus- ja Tiedot-sivuilla näytetään jatkossa sekä debit- että credit-tyyppiset voimassaolevat maksut
 
-* [38532](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38532) Show both credits and debits on checkouts and details tabs in staff
+Lainaus- ja Tiedot-sivuilla näytetään jatkossa sekä debit- että credit-tyyppisten voimassaolevien maksujen kokonaissumma. Aiemmin näytettiin vain debit-tyyppiset maksut, joka saattoi olla harhaanjohtavaa. Meillä tosin harvemmin on credit-tyyppisiä maksuja.
 
-This fixes the patron check out and details pages. They now show both charges and credits, for example:
-– Charges: Patron has outstanding charges of 10.00.
-– Credits: Patron has outstanding credits of 35.00
-Previously, the pages only listed the charges – which could be misleading.
+<img width="587" height="137" alt="kuva" src="https://github.com/user-attachments/assets/bd956dc9-0892-4c3c-8571-8d29b2ce2e36" />
+
+[38532](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38532) Show both credits and debits on checkouts and details tabs in staff
+
 
 * [39452](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39452) Log cardnumber changes as distinct action within borrower logs
 
