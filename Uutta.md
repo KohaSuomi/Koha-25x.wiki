@@ -634,8 +634,14 @@ Lainaus- ja Tiedot-sivuilla näytetään jatkossa sekä debit- että credit-tyyp
 
 [38532](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38532) Show both credits and debits on checkouts and details tabs in staff
 
+### Kirjastokortin numeron muutokset saa lokittumaan erillisenä muusta asiakastietojen muokkauksista
 
-* [39452](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39452) Log cardnumber changes as distinct action within borrower logs
+Uudella  CardnumberLog-järjestelmäasetuksella saa kirjastokortin numeroon tehtävät muutokset lokittumaan muutoslokille erillisenä toimintona irrallaan muista asiakkaan tietoihin tehtävistä muutoksista. Jos asetus ei ole päällä, tallentuu korttinumeroiden muutokset kuten ennenkin osana muita asiakastietojen muutoksia.
+
+<img width="700" height="298" alt="kuva" src="https://github.com/user-attachments/assets/ad7d5a9c-a584-488d-819d-292767facf6d" />
+
+[39452](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39452) Log cardnumber changes as distinct action within borrower logs
+
 
 * [39579](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39579) Add ability to restrict patron date of birth on self registration
 
