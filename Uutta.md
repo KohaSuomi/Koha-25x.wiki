@@ -324,7 +324,7 @@ Tämä muutos mahdollistaa huomautusten lisäämisen kaiken tyyppisin tapahtumii
 
 Aiemmin pystyi lähettämään asiakkaalle sähköpostiin vain automaattisia maksukuitteja. Nyt on lisätty mahdollisuus manuaalisesti valita lähettää maksu/poistokuitti.
 
-<img width="1544" height="240" alt="kuva" src="https://github.com/user-attachments/assets/1e34b0dd-6e90-4ea0-a27b-20cf7c119c34" />
+<img width="900" height="240" alt="kuva" src="https://github.com/user-attachments/assets/1e34b0dd-6e90-4ea0-a27b-20cf7c119c34" />
 
 UseEmailReceipts-järjestelmäasetus on nimetty uudelleen muotoon AutomaticEmailReceipts. Asetus ei tarvitse olla päällä, jotta kuitteja voi lähettää manuaalisesti asiakkaille.
 
@@ -334,7 +334,7 @@ UseEmailReceipts-järjestelmäasetus on nimetty uudelleen muotoon AutomaticEmail
 
 Tämä muutos muuttaa kaikki maksuihin liittyvät huomautukset muokattavaksi. Vaatii käyttäjäoikeuden ‘edit_notes’, joka löytyy updatecharge-oikeuden alta.
 
-<img width="900" height="300" alt="kuva" src="https://github.com/user-attachments/assets/7f48c293-e582-4750-af65-4aaab21aae39" />
+<img width="900" height="400" alt="kuva" src="https://github.com/user-attachments/assets/7f48c293-e582-4750-af65-4aaab21aae39" />
 
 [37211](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37211) All notes in the patron account transactions table should be editable
 
