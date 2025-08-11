@@ -691,10 +691,11 @@ Tämä lisää uuden /circulation_rules -endpointin, jolla voi hakea laina- ja m
 
 [36641](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36641) Add an endpoint to list circulation rules
 
+### POST /checkouts endpoint hyväksymään viivakoodin tai item_id:n
+
+Tämä lisää mahdollisuuden noutaa lainoista APIn kautta pelkällä viivakoodilla. Jos aiemmin käytössä oli vain itemnumber, piti tehdä kaksi erillistä api-kutsua, jotta haku viivakoodilla onnistui.
 
 * [37253](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37253) Enhance POST /checkouts endpoint to accept barcode or item_id
-
-The enhancement adds the ability to accept the barcode for a checkout via the API. If the origin only had access to the barcode and not the itemnumber a second API call was previously required to perform a checkout with only the barcode.
 
 
 ## Raportit
