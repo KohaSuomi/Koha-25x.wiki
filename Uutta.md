@@ -316,7 +316,7 @@ Tämä lisää tietokantaan uuden deletedauthorities-taulun, joka säilöö pois
 
 Tämä muutos mahdollistaa huomautusten lisäämisen kaiken tyyppisin tapahtumiin maksuissa, kuten alennuksiin, yksittäisten maksujen maksamiseen, yksittäisten maksujen poistamiseen, takaisinmaksuihin, maksujen palautuksiin ja maksujen perumiseen.
 
-<img width="1575" height="684" alt="kuva" src="https://github.com/user-attachments/assets/7f48c293-e582-4750-af65-4aaab21aae39" />
+<img width="900" height="400" alt="kuva" src="https://github.com/user-attachments/assets/7f48c293-e582-4750-af65-4aaab21aae39" />
 
 [23674](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=23674) Allowing notes on all entries in patron Transactions table
 
