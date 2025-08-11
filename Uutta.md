@@ -324,7 +324,7 @@ Tämä muutos mahdollistaa huomautusten lisäämisen kaiken tyyppisin tapahtumii
 
 Aiemmin pystyi lähettämään asiakkaalle sähköpostiin vain automaattisia maksukuitteja. Nyt on lisätty mahdollisuus manuaalisesti valita lähettää maksu/poistokuitti.
 
-<img width="900" height="240" alt="kuva" src="https://github.com/user-attachments/assets/1e34b0dd-6e90-4ea0-a27b-20cf7c119c34" />
+<img width="900" height="200" alt="kuva" src="https://github.com/user-attachments/assets/1e34b0dd-6e90-4ea0-a27b-20cf7c119c34" />
 
 UseEmailReceipts-järjestelmäasetus on nimetty uudelleen muotoon AutomaticEmailReceipts. Asetus ei tarvitse olla päällä, jotta kuitteja voi lähettää manuaalisesti asiakkaille.
 
