@@ -222,7 +222,7 @@ Käyttövarauksiin (bookings) on mahdollista määrittää käsittelyaika ennen 
 
 Käsittelyajat määritetään Ylläpidossa Laina- ja maksusäännöissä "Oletussäännöt lainoille, varauksille ja palautuksille" -kohdassa sarakkeissa _Käyttövarauksen esikäsittelyaika (päivinä)_ ja _Käyttövarauksen jälkikäsittelyaika (päivinä)_
 
-<img width="1580" height="198" alt="kuva" src="https://github.com/user-attachments/assets/e0c80405-297c-4bb4-b043-3e4c2cf9c8f4" />
+<img width="900" height="100" alt="kuva" src="https://github.com/user-attachments/assets/e0c80405-297c-4bb4-b043-3e4c2cf9c8f4" />
 
 [34440](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=34440) Add warm-up and cool-down periods to bookings
 
