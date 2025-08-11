@@ -334,7 +334,7 @@ UseEmailReceipts-järjestelmäasetus on nimetty uudelleen muotoon AutomaticEmail
 
 Tämä muutos muuttaa kaikki maksuihin liittyvät huomautukset muokattavaksi. Vaatii käyttäjäoikeuden ‘edit_notes’, joka löytyy updatecharge-oikeuden alta.
 
-<img width="900" height="684" alt="kuva" src="https://github.com/user-attachments/assets/7f48c293-e582-4750-af65-4aaab21aae39" />
+<img width="900" height="300" alt="kuva" src="https://github.com/user-attachments/assets/7f48c293-e582-4750-af65-4aaab21aae39" />
 
 [37211](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37211) All notes in the patron account transactions table should be editable
 
