@@ -675,8 +675,9 @@ On jo meillä.
 
 [30661](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30661) Able to update more hold parameters via REST API
 
+### Taulujen lisäkenttien määritykset haettavissa REST APIn kautta
 
-* [35197](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35197) Expose additional_field definitions through REST API
+[35197](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35197) Expose additional_field definitions through REST API
 
 This enhancement adds a new REST API endpoint for exposing configured additional fields:
 /api/v1/extended_attribute_types
