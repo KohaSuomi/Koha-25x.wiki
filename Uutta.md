@@ -603,7 +603,7 @@ Miten suhtautuu meidän JS-rimpsuihin?
 
 Tili on lukittu -ilmoitusta on parannettu ja Huomio-laatikkoon on lisätty tarkempi tieto lukituksen syystä ja ohjeistusta, kuinka ratkaista tilanne.
 
-<img width="660" height="90" alt="kuva" src="https://github.com/user-attachments/assets/28c12d06-0c73-4f97-bf83-2097af82981f" />
+<img width="500" height="90" alt="kuva" src="https://github.com/user-attachments/assets/28c12d06-0c73-4f97-bf83-2097af82981f" />
 
 [25947](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=25947) Improve locked account message in brief patron info in staff interface
 
