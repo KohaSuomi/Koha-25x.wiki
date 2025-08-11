@@ -611,7 +611,7 @@ Tili on lukittu -ilmoitusta on parannettu ja Huomio-laatikkoon on lisätty tarke
 
 BorrowersLog -järjestelmäasetus lokittaa jatkossa myös asiakasmääreisiin liittyvät muutokset kuten lisäykset, poistot ja muokkaukset.
 
-<img width="700" height="253" alt="kuva" src="https://github.com/user-attachments/assets/ff26acba-77e7-4a26-877f-769df1d8af92" />
+<img width="750" height="253" alt="kuva" src="https://github.com/user-attachments/assets/ff26acba-77e7-4a26-877f-769df1d8af92" />
 
 [26744](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=26744) Log changes to extended patron attributes
 
