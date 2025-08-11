@@ -658,12 +658,15 @@ Voiko tätä hyödyntää jotenkin Finnassa uutuus- yms. listojen hakemiseen? On
 
 [28965](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=28965) Add public routes for lists
 
+### Varausten poiston endpointiin lisätty mahdollisuus lisätä poiston syy
 
-* [30660](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30660) Add cancellation reason to holds delete endpoint
-
-This enhancement adds the ability to send a hold cancellation reason to the delete hold API endpoint.
+Delete hold API endpointiin on lisätty mahdollisuus lisätä poistolle syy.
 
 On jo meillä
+
+[30660](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30660) Add cancellation reason to holds delete endpoint
+
+
 
 * [30661](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30661) Able to update more hold parameters via REST API
 
