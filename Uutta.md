@@ -621,7 +621,7 @@ Asiakasmääreen pakollisuuden voi määrittää erikseen virkailijaliittymälle
 
 Testattava toimivuus Finnassa.
 
-<img width="700" height="300" alt="kuva" src="https://github.com/user-attachments/assets/e6847fc7-6552-4bcb-a315-2ead91dee661" />
+<img width="750" height="300" alt="kuva" src="https://github.com/user-attachments/assets/e6847fc7-6552-4bcb-a315-2ead91dee661" />
 
 
 [35635](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35635) Expand patron attribute type mandatory field to allow different settings for OPAC and staff interface
