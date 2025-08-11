@@ -230,7 +230,7 @@ Käsittelyajat määritetään Ylläpidossa Laina- ja maksusäännöissä "Oletu
 
 Tämä muutos tekee sen, että lainoissa tulee valmiiksi valituiksi myös ne lainat, joissa on tänään eräpäivä. Tämä ominaisuus on tuotu jo meille aiemmin nykyiseen versioon (meiltä lähtenyt kehitysehdotus).
 
-<img width="900" height="550" alt="kuva" src="https://github.com/user-attachments/assets/c3408191-f53b-47cc-8372-ae05c16b49ab" />
+<img width="900" height="450" alt="kuva" src="https://github.com/user-attachments/assets/c3408191-f53b-47cc-8372-ae05c16b49ab" />
 
 [35931](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35931) Pre-select items with due date today in the renew column on details page and on checkout page
 
