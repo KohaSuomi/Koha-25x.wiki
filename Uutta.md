@@ -667,12 +667,14 @@ On jo meillä
 [30660](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30660) Add cancellation reason to holds delete endpoint
 
 
+### APIn kautta voi muokata hold_date- ja expiration_date-arvoja varauksilta
 
-* [30661](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30661) Able to update more hold parameters via REST API
+Tässä on lisätty API endpointeja, joilla voi muokata varausten hold_date- ja expiration_date-arvoja.
 
-This enhancement adds API endpoints to update the hold_date and expiration_date via the API.
+On jo meillä.
 
-On jo meillä
+[30661](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30661) Able to update more hold parameters via REST API
+
 
 * [35197](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35197) Expose additional_field definitions through REST API
 
