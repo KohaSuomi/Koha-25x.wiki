@@ -638,7 +638,7 @@ Lainaus- ja Tiedot-sivuilla näytetään jatkossa sekä debit- että credit-tyyp
 
 Uudella CardnumberLog-järjestelmäasetuksella saa kirjastokortin numeroon tehtävät muutokset lokittumaan muutoslokille erillisenä toimintona irrallaan muista asiakkaan tietoihin tehtävistä muutoksista. Jos asetus ei ole päällä, tallentuu korttinumeroiden muutokset kuten ennenkin osana muita asiakastietojen muutoksia.
 
-<img width="700" height="298" alt="kuva" src="https://github.com/user-attachments/assets/ad7d5a9c-a584-488d-819d-292767facf6d" />
+<img width="700" height="200" alt="kuva" src="https://github.com/user-attachments/assets/ad7d5a9c-a584-488d-819d-292767facf6d" />
 
 Jos sekä CardnumberLog että BorrowersLog -asetukset ovat päällä, kirjautuu kirjastokortin numeron muutos lokille kahdesti. Tämän järjestelmäasetuksen tarkoituksena on ilmeisesti se, että kirjastokortin numeroon tehtävät muutokset voidaan säilyttää pidempään kuin muut asiakastietoihin tehtävät muutokset.
 
