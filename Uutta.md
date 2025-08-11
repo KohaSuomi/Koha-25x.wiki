@@ -427,11 +427,11 @@ Esim. Listat-toiminnossa oli aiemmin nappi "Lisää niteitä", vaikka se viittas
 
 Ennen muutosta:
 
-<img width="700" height="250" alt="kuva" src="https://github.com/user-attachments/assets/cc919c43-75bf-49d3-881e-4d6ab1922250" />
+<img width="900" height="250" alt="kuva" src="https://github.com/user-attachments/assets/cc919c43-75bf-49d3-881e-4d6ab1922250" />
 
 Muutoksen jälkeen:
 
-<img width="700" height="250" alt="kuva" src="https://github.com/user-attachments/assets/c1ce5d2b-38f1-4f3b-bf8d-7d07a1221724" />
+<img width="900" height="250" alt="kuva" src="https://github.com/user-attachments/assets/c1ce5d2b-38f1-4f3b-bf8d-7d07a1221724" />
 
 [37177](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37177) “item” should be “record” in list page
 
