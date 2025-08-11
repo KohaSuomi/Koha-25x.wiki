@@ -482,7 +482,7 @@ Ilmoitukset ja kuitit -osioon on lisätty ominaisuus, jolla käyttäjä voi tark
 
 View default -nappula
 
-<img width="500" height="150" alt="kuva" src="https://github.com/user-attachments/assets/1d78a2a2-f22c-4dd5-9249-a214bbd0ab30" />
+<img width="900" height="150" alt="kuva" src="https://github.com/user-attachments/assets/1d78a2a2-f22c-4dd5-9249-a214bbd0ab30" />
 
 Copy to template -nappula
 
