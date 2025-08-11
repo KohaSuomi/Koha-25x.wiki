@@ -471,7 +471,7 @@ Aiemmin viesteihin on saatu asiakkaat maksut items.fine-tägillä, mutta se ei t
 
 Viestiasetusten järjestys on muutettu niin, että ne ovat suunnilleen aikajärjestyksessä.
 
-<img width="500" height="300" alt="kuva" src="https://github.com/user-attachments/assets/d36fd365-0b93-448e-8a75-1b4b886b8b98" />
+<img width="500" height="250" alt="kuva" src="https://github.com/user-attachments/assets/d36fd365-0b93-448e-8a75-1b4b886b8b98" />
 
 
 [29194](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=29194) Patron messaging preferences should be logically ordered
