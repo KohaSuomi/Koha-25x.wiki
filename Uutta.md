@@ -685,9 +685,12 @@ This enhancement adds a new REST API endpoint for exposing configured additional
 Configured additional fields for a specific resource are queried as follows e.g. invoice:
 /api/v1/extended_attribute_types?resource_type=invoice
 
-* [36641](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36641) Add an endpoint to list circulation rules
+### Endpoint listaamaan laina- ja maksusäännöt
 
-This enhancement adds a new /circulation_rules endpoint to the API’s to allow fetching of circulation rules.It requires item_type, patron_category and library as parameters and accepts an options ‘rules’ parameter to allow listing only rules that are of interest.
+Tämä lisää uuden /circulation_rules -endpointin, jolla voi hakea laina- ja maksusäännöt. Se vaatii parametreinä item_type, patron_category ja library ja hyväksyy vaihtoehdon 'rules' parametrinä sallien haluttujen sääntöjän listaamisen.
+
+[36641](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36641) Add an endpoint to list circulation rules
+
 
 * [37253](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37253) Enhance POST /checkouts endpoint to accept barcode or item_id
 
