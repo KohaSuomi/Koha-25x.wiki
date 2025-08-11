@@ -244,7 +244,7 @@ Asiakkaan yhteveto-tulosteeseen on lisätty varausten tietoihin uusi sarake, jos
 
 Lainaus ja palautus -osion Myöhässä olevien -raportille on lisätty näkyviin myös lainauspäivämäärä.
 
-<img width="1584" height="287" alt="kuva" src="https://github.com/user-attachments/assets/cfe1a44b-7afc-4cd2-8f60-858248dbfb29" />
+<img width="900" height="200" alt="kuva" src="https://github.com/user-attachments/assets/cfe1a44b-7afc-4cd2-8f60-858248dbfb29" />
 
 [36547](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36547) Add ‘Checked out on’ column to overdues table
 
