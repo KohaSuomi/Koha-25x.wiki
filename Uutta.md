@@ -708,10 +708,14 @@ Tämä on jo meillä, koska tämä on meidän tekemä muutos.
 
 [32413](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=32413) JSON reports shows inaccurate results with repeated parameters
 
+### Asiakkaiden vienti raportilta asiakkaiden erämuokkaukseen borrowernumberin perusteella
 
-* [37188](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37188) Batch patron modification from report results should be an option when borrowernumber is selected
+Raporteilta, joissa on ollut mukana kirjastokortin numero, on voinut viedä asiakkaita erämuokkaukseen. Nyt tämä on mahdollista myös silloin, kun raportin tuloksissa on mukana borrowernumber. Tämä lisäys on tehty, koska kaikilla asiakkailla ei ole kirjastokortin numeroa ja heidänkin tietoja halutaan muokata raporttien kautta.
 
-Some libraries do not use card numbers for their patrons, but would still like to be able to batch modify patrons from reports. This will makes it so that adding the borrowernumber to a report will also allow to trigger batch patron modifications.
+<img width="427" height="334" alt="kuva" src="https://github.com/user-attachments/assets/999246a1-ba5b-42be-8c76-da67cd37d9f2" />
+
+[37188](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37188) Batch patron modification from report results should be an option when borrowernumber is selected
+
 
 * [32034](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=32034) Library branch transfers should be in the action logs
 
