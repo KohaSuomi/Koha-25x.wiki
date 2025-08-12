@@ -700,13 +700,14 @@ Tämä lisää mahdollisuuden noutaa lainoista APIn kautta pelkällä viivakoodi
 
 ## Raportit
 
-* [32413](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=32413) JSON reports shows inaccurate results with repeated parameters
+### JSON-raportit näyttävät vääriä tuloksia, jos käytössä on toistettuja parametrejä
 
-When creating a reports with runtime parameters that use the same description, the form in Koha would present only one input field for them, but the JSON API required to send the value multiple times for each occurrence of the runtime parameter. This makes the behavior in Koha and the JSON API match in that the parameter needs to be only sent once.
+Jos luotiin raportteja, joissa käytetään toistettuna ajonaikaisia parametrejä, otti JSON-muotoiset raportit huomioon vain ensimmäisen parametrin.
 
-Important: Scripts using the JSON feature with repeatable parameters before this change will need to be adapted.
+Tämä on jo meillä, koska tämä on meidän tekemä muutos.
 
-Sponsored by Koha-Suomi Oy
+[32413](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=32413) JSON reports shows inaccurate results with repeated parameters
+
 
 * [37188](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37188) Batch patron modification from report results should be an option when borrowernumber is selected
 
