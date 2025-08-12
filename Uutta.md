@@ -716,8 +716,15 @@ Raporteilta, joissa on ollut mukana kirjastokortin numero, on voinut viedä asia
 
 [37188](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37188) Batch patron modification from report results should be an option when borrowernumber is selected
 
+### Kuljetuksille mahdollisuus lokitukseen
 
-* [32034](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=32034) Library branch transfers should be in the action logs
+Tämä lisää uuden järjestelmäasetuksen TransfersLog, jolla voi laittaa niteiden kuljetukset lokittumaan action_logs-tauluun. Lokin avulla pystyy näkemään tarkemmin kuljetuksen eri vaiheet.
+
+<img width="900" height="291" alt="kuva" src="https://github.com/user-attachments/assets/5fce0476-51a8-4712-9640-b8c10567fc5d" />
+
+Pohdittava, onko tälle tarvetta muuten kuin ongelmatapauksissa, koska lisää action_logs-tauluun tallentuvan tiedon määrää huomattavasti.
+
+[32034](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=32034) Library branch transfers should be in the action logs
 
 * [37050](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37050) Add select2 to SQL report multi select
 
