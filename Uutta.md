@@ -695,7 +695,7 @@ Tämä lisää uuden /circulation_rules -endpointin, jolla voi hakea laina- ja m
 
 Tämä lisää mahdollisuuden noutaa lainoista APIn kautta pelkällä viivakoodilla. Jos aiemmin käytössä oli vain itemnumber, piti tehdä kaksi erillistä api-kutsua, jotta haku viivakoodilla onnistui.
 
-* [37253](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37253) Enhance POST /checkouts endpoint to accept barcode or item_id
+[37253](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37253) Enhance POST /checkouts endpoint to accept barcode or item_id
 
 
 ## Raportit
@@ -726,9 +726,14 @@ Pohdittava, onko tälle tarvetta muuten kuin ongelmatapauksissa, koska lisää a
 
 [32034](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=32034) Library branch transfers should be in the action logs
 
-* [37050](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37050) Add select2 to SQL report multi select
+### Raporttien parametrien valintaan lisätty "monivalinta"
 
-When writing SQL reports with SQL runtime parameters for selecting multiple items from a list, this is now easier with a Select2-style pull-down that allows for searching and displays choices as a list with ‘x’ for easy removal of previous selections.
+Jos raportissa käyttää parametriä, jolla valitaan useampi vaihtoehto, on valikko nyt helpompi käyttää, koska se sallii vaihtoehtojen haun ja valitsemisen. Valitut pystyy poistamaan x-nappia painamalla.
+
+<img width="593" height="299" alt="kuva" src="https://github.com/user-attachments/assets/c4735cfd-ff9b-4b42-8e2b-3af5bdc0780c" />
+
+[37050](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37050) Add select2 to SQL report multi select
+
 
 ## SIP2
 
