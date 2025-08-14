@@ -751,13 +751,18 @@ This change adds 3 new configuration options to the SIPconfig.xml. These are cus
 
 [37087](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37087) Add support for TCP keepalive to SIP server
 
-
-
 ## Tiedonhaku
 
-* [14322](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=14322) Add option to create a shareable link for item searches
+### Nidehakuun mahdollisuus luoda jaettava linkki hakutulokseen
 
-This enhancement adds a ‘Copy shareable link’ button to item search results in the staff interface. Previously, the only way to share a search with colleagues was by detailing all the search parameters – and they would then need to manually add these to the item search form.
+Tämä lisää nidehaun tulostaulukon yläpuolelle uuden "Kopioi jaettava linkki" -napin. Kun linkin jakaa työkaverille, saa hän nähtävilleen saman hakutuloksen kuin linkin kopioja/lähettäjä. Linkki pitää sisällään hakua varten valitut parametrit.
+
+<img width="900" height="280" alt="kuva" src="https://github.com/user-attachments/assets/3b17c3b1-dedb-421c-bd02-510d3bfa170c" />
+
+
+[14322](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=14322) Add option to create a shareable link for item searches
+
+
 
 * [34481](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=34481) Add IncludeSeeAlsoFromInSearches like IncludeSeeFromInSearches
 
