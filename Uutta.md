@@ -737,11 +737,13 @@ Jos raportissa käyttää parametriä, jolla valitaan useampi vaihtoehto, on val
 
 ## SIP2
 
-* [18317](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=18317) Allow check out of already checked out items through SIP
+### Lainassa olevan niteen lainaaminen mahdolliseksi automaateilla
 
-This enhancement allows checkouts of items already checked out to someone else when using SIP2. This is enabled using the new system preference AllowItemsOnLoanCheckoutSIP.
+Tämä lisää uuden järjestelmäasetuksen AllowItemsOnLoanCheckoutSIP, jolla voi mahdollistaa lainassa olevan niteen lainaamisen toiselle asiakkaalle automaateilla. Käyttötarkoituksena esim. asiakas pystyy lainaamaan omatoimiaikana vahingossa lainassa olevana hyllyyn päätyneen niteen.
 
-Example use case: Patron A has checked out a book and tried to return it, but for some reason it hasn’t been properly checked in – but it was re-shelved anyway. Patron B wants to borrow this book from an unstaffed library, but the self-checkout blocks them because the book is still checked out to Patron A.
+Tämä ominaisuus on tuotu jo meille nykyiseen versioon.
+
+[18317](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=18317) Allow check out of already checked out items through SIP
 
 * [37087](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37087) Add support for TCP keepalive to SIP server
 
