@@ -320,6 +320,8 @@ Tämä muutos mahdollistaa huomautusten lisäämisen kaiken tyyppisin tapahtumii
 
 [23674](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=23674) Allowing notes on all entries in patron Transactions table
 
+[Monday Minutes: Add notes to fines and fees](https://www.youtube.com/watch?v=phBDkaiyS7c)
+
 ### Mahdollisuus lähettää manuaalisesti kuitti sähköpostiin maksusuorituksista/maksujen poistoista
 
 Aiemmin pystyi lähettämään asiakkaalle sähköpostiin vain automaattisia maksukuitteja. Nyt on lisätty mahdollisuus manuaalisesti valita lähettää maksu/poistokuitti.
