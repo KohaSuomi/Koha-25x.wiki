@@ -841,6 +841,8 @@ Note: This change only affects new installations, or when resetting mappings. To
 
 * [38694](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38694) Boost exact title matches in Elasticsearch
 
+[Monday Minutes: Elasticsearch updates](https://www.youtube.com/watch?v=chl-hK7XwgY)
+
 * [33729](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33729) Add a column for dateaccessioned to item search results
 
 ## Kausijulkaisut
