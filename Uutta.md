@@ -809,11 +809,15 @@ Taulujen asetuksissa sarakkeita voi piilottaa ja määrittää sellaisiksi, ett�
 
 [37238](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37238) Add table settings to itemsearch results
 
-The item search results table is now configurable via the table settings.
+### Lisätään puuttuva kielikoodi nor
 
-* [37969](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37969) Add missing language code nor (Norwegian/inclusive)
+Kohasta puuttui norjan kielikoodi nor ja se on nyt lisätty.
 
-This enhancement adds the language code nor for the Norwegian inclusive language ISO 639-2 to Koha.
+Tämä oli meillä jo ennestään lisättynä.
+
+[37969](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37969) Add missing language code nor (Norwegian/inclusive)
+
+
 
 * [36725](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36725) Add “current publication frequency” to Elasticsearch index mappings (MARC21 310$a)
 
