@@ -374,6 +374,24 @@ Sama lisäys kuin yllä maksutyypeille, mutta credit-tyypeille.
 
 ## Varaukset
 
+### LocalHoldsPriority-järjestelmäasetukseen mahdollisuus määrittää kirjastoryhmä
+
+LocalHoldsPriority-järjestelmäasetukseen on lisätty vaihtoehtoja, joilla varauksen voi määrittää jäämään kiinni varausryhmän mukaan. Tällöin samaan kirjastoryhmään kuuluvan kirjaston varaus täyttyy ennemmin kuin toiseen ryhmään kuuluvan, korkeammalla prioriteetilla oleva varaus.
+
+Toiminto koskee sekä niteiden palautusta että Varausjono-raporttia.
+
+[Monday Minutes: LocalHolds Priority Updates](https://www.youtube.com/watch?v=h0FpWTWT_QU)
+
+[20747](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=20747) Allow LocalHoldsPriority to fill by hierarchical groups system rather than individual library
+
+    This enhancement adds the ability to set the “LocalHoldsPriority” system preference to more options:
+    –Give Library (current behavior when on)
+    –Give Library and Group
+    –Give Library Group
+    –Don't give (current behavior when off).
+    The system preference will be updated in existing installations to match with the new options based on current settings.
+    Note: The holds queue needs to be rebuilt after changing the preference to update items that have already been targeted by the queue.
+
 ### Niteen palautus saattoi täyttää väärän nidevarauksen, jos käyttäjällä useampi nidevaraus samaan tietueeseen
 
 Niteen palautus saattoi täyttää väärän nidevarauksen, jos käyttäjällä oli useampi nidevaraus samaan tietueeseen.
