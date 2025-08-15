@@ -796,8 +796,18 @@ Tämä lisää Hae indekseistä -hakuun mukaan mahdollisuuden hakea myös signum
 [36991](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36991) Add ability to scan call numbers index/search field
 
 
+### Nidehaun tulostaulukon sarakkeet konfiguroitavaksi
 
-* [37238](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37238) Add table settings to itemsearch results
+Nidehaun tulostaulukko on muutettu sellaiseksi, että siinä näytettävät sarakkeet voi määrittää taulujen asetukset -sivulla ylläpidossa.
+
+Määrittele-napista pääsee taulujen asetuksiin suoraan nidehaun taulun kohdalle.
+<img width="1898" height="426" alt="kuva" src="https://github.com/user-attachments/assets/8e58daf6-9c15-4421-ab11-4dae49289246" />
+
+Taulujen asetuksissa sarakkeita voi piilottaa ja määrittää sellaisiksi, että käyttäjä ei pysty muuttamaan valintaa:
+
+<img width="530" height="738" alt="kuva" src="https://github.com/user-attachments/assets/9165aadc-50c1-41e7-ab3a-1830433c640e" />
+
+[37238](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37238) Add table settings to itemsearch results
 
 The item search results table is now configurable via the table settings.
 
