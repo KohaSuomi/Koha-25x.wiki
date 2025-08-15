@@ -817,11 +817,13 @@ Tämä oli meillä jo ennestään lisättynä.
 
 [37969](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37969) Add missing language code nor (Norwegian/inclusive)
 
+### Uusi Elasticsearchin indeksi Current-publication-frequency
 
+Yhteisön Elasticsearhcin mäppäyksiin on lisätty uusi indeksi Current-publication-frequency, johon kytketään kenttä 310a eli Nykyinen ilmestymistiheys.
 
-* [36725](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36725) Add “current publication frequency” to Elasticsearch index mappings (MARC21 310$a)
+Tutkittava, onko tarvetta lisätä tämä myös meille.
 
-This updates the default Elasticsearch mappings to include MARC 310$a – current publication frequency. Please note that this will only affect new installations. If mappings are reset to default on existing installations a full reindex is required.
+[36725](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36725) Add “current publication frequency” to Elasticsearch index mappings (MARC21 310$a)
 
 * [36727](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36727) Add incorrect ISSN to Elasticsearch index mappings
 
