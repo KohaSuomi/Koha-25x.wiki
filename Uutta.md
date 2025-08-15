@@ -268,6 +268,8 @@ Tämä muutos mahdollistaa määrittää lainasääntökohtaisesti noutamattoman
 
 Miten tämä suhtautuu meidän expire_holds.sh-ajoon, jolla poistetaan tietyiltä asiakastyypeiltä maksun jälkikäteen? Voidaanko siitä luopua?
 
+[Monday Minutes: Define Charge for Late Hold](https://www.youtube.com/watch?v=rDYt7gBiwlI)
+
 [25711](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=25711) Move ExpireReservesMaxPickUpDelayCharge to the circulation rules
 
 ### CheckPrevCheckout -järjestelmäasetus tarkistamaan myös tällä hetkellä lainassa olevat
