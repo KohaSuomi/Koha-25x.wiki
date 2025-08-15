@@ -789,14 +789,13 @@ Tämä lisää nidehaun tulostaulukon yläpuolelle uuden "Kopioi jaettava linkki
 [14322](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=14322) Add option to create a shareable link for item searches
 
 
+### Hae indekseistä -hakuun mukaan signum
 
-* [34481](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=34481) Add IncludeSeeAlsoFromInSearches like IncludeSeeFromInSearches
+Tämä lisää Hae indekseistä -hakuun mukaan mahdollisuuden hakea myös signumeista. Toiminto löytyy tarkasta hausta.
 
-This enhancement adds ‘see also from’ authority record headings (5XX) to bibliographic searches. This is enabled by using the new IncludeSeeAlsoFromInSearches system preference, and requires a reindex.
+[36991](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36991) Add ability to scan call numbers index/search field
 
-* [36991](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36991) Add ability to scan call numbers index/search field
 
-This adds ‘call number’ to the available search options when using the ‘scan indexes’ feature from the advanced search page in the staff interface.
 
 * [37238](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37238) Add table settings to itemsearch results
 
