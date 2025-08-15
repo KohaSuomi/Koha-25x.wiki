@@ -288,6 +288,8 @@ Lainaus ja palautus -osiossa jos meni Lainaus-osioon, tuli vastaan tyhjä sivu. 
 
 Fokus menee edelleen kuitenkin yläreunan pikahakupalkkiin.
 
+[Monday Minutes: Updated Checkout Page](https://www.youtube.com/watch?v=fM3lUCYdogs)
+
 [39141](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39141) Add search box to checkout page
 
 
