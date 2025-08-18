@@ -871,11 +871,15 @@ Kausijulkaisujen reklamointisivua on muokattu ja pyritty parantamaan toiminnalli
 
 ## Virkailijaliittymä
 
-### Käyttäjän asettamat taulujen asetukset muistiin
+### Käyttäjän asettamat taulujen asetukset muistiin ja jaettavaksi
 
 Taulujen asetukset -sivulla voi määrittää, että käyttäjän asettamat taulujen asetukset jäävät muistiin sivua vaihdettaessa sekä sen, että haun ja suodatuksen tila säilyy sivua vaihettaessa.
 
 <img width="471" height="558" alt="kuva" src="https://github.com/user-attachments/assets/8b608eff-fd4f-47df-9d6f-2cb88fc90f0f" />
+
+Lisäksi käyttäjä voi kopioida jaettavan linkin, jolla saa joko itse tai toinen käyttäjä saman asettelun käyttöön.
+
+<img width="1166" height="643" alt="kuva" src="https://github.com/user-attachments/assets/1b4ff6da-ef13-4a18-bb3c-702045f8db5c" />
 
 [33484](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33484) Ability to remember user’s selected table configuration and search filters for tables
 
