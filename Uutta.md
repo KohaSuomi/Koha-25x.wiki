@@ -865,7 +865,7 @@ RoutingListNote-järjestelmäasetus on muutettu html-muokkaukseksi, jolla pystyy
 
 Kausijulkaisujen reklamointisivua on muokattu ja pyritty parantamaan toiminnallisuutta.
 
-<img width="900" height="619" alt="kuva" src="https://github.com/user-attachments/assets/4a45cb4c-7491-4d8b-a635-363aa4d41a98" />
+<img width="900" height="519" alt="kuva" src="https://github.com/user-attachments/assets/4a45cb4c-7491-4d8b-a635-363aa4d41a98" />
 
 [37094](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37094) Improve layout of serial claims page
 
