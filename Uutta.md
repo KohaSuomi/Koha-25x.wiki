@@ -855,11 +855,11 @@ Nidehaun tulostaulukkoon on lisätty hankintapäivämäärä eli dateaccessioned
 
 ## Kausijulkaisut
 
-* [35152](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35152) Convert RoutingListNote system preference to additional contents
+### RoutingListNote-järjestelmäasetus html-muokkaukseksi
 
-This enhancement converts the RoutingListNote system preference to an HTML customization, making it possible to have language- and library-specific content.
+RoutingListNote-järjestelmäasetus on muutettu html-muokkaukseksi, jolla pystyy luomaan myös kieli- ja kirjastokohtaisia huomautuksia.
 
-NOTE: This removes the default content that was previously used in the RoutingListNote system preference. The RoutingSerials system preference was updated to mention the RoutingListNote HTML customization option.
+[35152](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35152) Convert RoutingListNote system preference to additional contents
 
 * [37094](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37094) Improve layout of serial claims page
 
