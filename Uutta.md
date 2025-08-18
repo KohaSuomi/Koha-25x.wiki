@@ -861,7 +861,13 @@ RoutingListNote-järjestelmäasetus on muutettu html-muokkaukseksi, jolla pystyy
 
 [35152](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35152) Convert RoutingListNote system preference to additional contents
 
-* [37094](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37094) Improve layout of serial claims page
+### Kausijulkaisujen reklamointisivulle parannuksia
+
+Kausijulkaisujen reklamointisivua on muokattu ja pyritty parantamaan toiminnallisuutta.
+
+<img width="1920" height="919" alt="kuva" src="https://github.com/user-attachments/assets/4a45cb4c-7491-4d8b-a635-363aa4d41a98" />
+
+[37094](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37094) Improve layout of serial claims page
 
 ## Virkailijaliittymä
 
