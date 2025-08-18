@@ -865,13 +865,19 @@ RoutingListNote-järjestelmäasetus on muutettu html-muokkaukseksi, jolla pystyy
 
 Kausijulkaisujen reklamointisivua on muokattu ja pyritty parantamaan toiminnallisuutta.
 
-<img width="900" height="519" alt="kuva" src="https://github.com/user-attachments/assets/4a45cb4c-7491-4d8b-a635-363aa4d41a98" />
+<img width="900" height="450" alt="kuva" src="https://github.com/user-attachments/assets/4a45cb4c-7491-4d8b-a635-363aa4d41a98" />
 
 [37094](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37094) Improve layout of serial claims page
 
 ## Virkailijaliittymä
 
-* [33484](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33484) Ability to remember user’s selected table configuration and search filters for tables
+### Käyttäjän asettamat taulujen asetukset muistiin
+
+Taulujen asetukset -sivulla voi määrittää, että käyttäjän asettamat taulujen asetukset jäävät muistiin sivua vaihdettaessa sekä sen, että haun ja suodatuksen tila säilyy sivua vaihettaessa.
+
+<img width="471" height="558" alt="kuva" src="https://github.com/user-attachments/assets/8b608eff-fd4f-47df-9d6f-2cb88fc90f0f" />
+
+[33484](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33484) Ability to remember user’s selected table configuration and search filters for tables
 
 This new feature adds two new options to the table settings.
 When enabled the state of the table, meaning the column selection and search filters, will be restored to what as formerly set by the user.
