@@ -844,8 +844,14 @@ Esim. haetaan termillä "Suomen laulu", nostetaan ne nimekkeet hakutuloslistan k
 [38694](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38694) Boost exact title matches in Elasticsearch
 
 
+### Nidehaun tulostaulukkoon mukaan hankintapäivämäärä
 
-* [33729](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33729) Add a column for dateaccessioned to item search results
+Nidehaun tulostaulukkoon on lisätty hankintapäivämäärä eli dateaccessioned.
+
+<img width="493" height="303" alt="kuva" src="https://github.com/user-attachments/assets/d404b5f5-5c00-4cd7-b3e9-873e83a0ae3d" />
+
+
+[33729](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33729) Add a column for dateaccessioned to item search results
 
 ## Kausijulkaisut
 
