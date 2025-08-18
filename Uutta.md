@@ -833,9 +833,17 @@ Onko tarpeen lisätä meillekin?
 
 [36729](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36729) Add publisher/distributor number (MARC21 028$a) to standard identifier search index
 
-* [38694](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38694) Boost exact title matches in Elasticsearch
+### Nimekkeen nosto korkeammalle hakutuloksissa, jos title-cover vastaa hakutermiä
+
+Tässä on lisätty uusi järjestelmäasetus  ElasticsearchBoostFieldMatch, jolla saa nostettua sellaisten hakutulosten sijaa hakutuloksissa, joiden title-cover-tieto täsmää hakutermiä. Asetus ei vaadi uudelleenindeksointia, joten sitä voi helposti testailla vaikka kesken päivän.
+
+Esim. haetaan termillä "Suomen laulu", nostetaan ne nimekkeet hakutuloslistan kärkeen, joissa löytyy title-cover-indeksistä (245a) täsmällinen vastaavuus.
 
 [Monday Minutes: Elasticsearch updates](https://www.youtube.com/watch?v=chl-hK7XwgY)
+
+[38694](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38694) Boost exact title matches in Elasticsearch
+
+
 
 * [33729](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33729) Add a column for dateaccessioned to item search results
 
