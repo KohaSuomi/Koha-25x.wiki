@@ -825,38 +825,13 @@ Tutkittava, onko tarvetta lisätä tämä myös meille.
 
 [36725](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36725) Add “current publication frequency” to Elasticsearch index mappings (MARC21 310$a)
 
-* [36727](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36727) Add incorrect ISSN to Elasticsearch index mappings
+### identifier-standard -indeksiin 028$a eli julkaisijan tunnus
 
-This enhancement makes changes to International Standard Serial Number (ISSN) related index mapping when using Elasticsearch or Open Search.
+Tämä lisää yhteisön Elasticsearch-mäppäyksiin identifier-standard-indeksiin mukaan 028$a-kentän eli julkaisijan tunnuksen.
 
-A new issn-all search field enables finding all records with any ISSN related to that content. For example, you are able to find the online and paper version of a serial with one search.
+Onko tarpeen lisätä meillekin?
 
-The issn search field remains a precise search – you get the exact record with the ISSN in 022$a (MARC21) or 011$a (UNIMARC).
-
-MARC21:
-
- Adds these subfields to the new issn-all search field:
- . 022$a (International Standard Serial Number)
- . 022$y (Incorrect ISSN)
- . 022$z (Canceled ISSN)
- . 023$a (Cluster ISSN)
- . 023$y (Incorrect Cluster ISSN)
- . 023$z (Canceled Cluster ISSN)
- Adds 022$y, 022$z, 023$a, 023$y, and 023$z to the identifier-standard search field
-
-These changes will only take effect for existing installations if the index mappings are reset (caution: existing customizations are lost) and records are re-indexed.
-
-On jo meillä.
-
-* [36798](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36798) Add ability to search across all ISBNs using the ISBN-search
-
-The new system preference SearchCancelledAndInvalidISBNandISSN allows to include invalid and cancelled ISBNs (MARC21 020/022 $z) in searches for ISBN and ISSN.
-
-* [36729](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36729) Add publisher/distributor number (MARC21 028$a) to standard identifier search index
-
-This enhancement adds 028$a (MARC21 – Publisher or distributor number) to the standard number (standard-identifier) search index, searchable using the Advanced search > Standard number (in the staff interface and OPAC).
-
-Note: This change only affects new installations, or when resetting mappings. To update existing installations, either manually make the change and reindex, or reset the mappings and reindex. It may also require updating your bibliographic frameworks.
+[36729](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36729) Add publisher/distributor number (MARC21 028$a) to standard identifier search index
 
 * [38694](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38694) Boost exact title matches in Elasticsearch
 
