@@ -569,9 +569,9 @@ Tämä muutos lisää helpomman tavan muotoilla viestien päivämääriä.
 
 Esim.
 
-– Päivämäärä-kenttä: [% borrower.dateexpiry.strftime(‘%d-%m-%y’) %]
-– Päivämäärä ja aika -kenttä: [% borrower.lastseen.strftime(“%d-%m-%y %H:%M”) %]
-– Lokaali: [% borrower.dateexpiry.strftime(“%d %B %Y”, “nl_NL”) %]
+* Päivämäärä-kenttä: [% borrower.dateexpiry.strftime(‘%d-%m-%y’) %]
+* Päivämäärä ja aika -kenttä: [% borrower.lastseen.strftime(“%d-%m-%y %H:%M”) %]
+* Lokaali: [% borrower.dateexpiry.strftime(“%d %B %Y”, “nl_NL”) %]
 
 [38758](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38758) Make formatting date and datetime fields in notices a bit shorter/easier
 
@@ -892,9 +892,11 @@ Please note: When you hide columns permanently using the settings on the table c
 
 Additionally a new button “Copy shareable link” is added to the tables. It will copy a link with the current state of the table into the clipboard, so you can save it as a bookmark or share it with someone else.
 
-* [20411](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=20411) Remove StaffDetailItemSelection system preference and make the feature always on
+### StaffDetailItemSelection-järjestelmäasetus poistettu
 
-Removes the system preference StaffDetailItemSelection which is no longer needed. The item selection column in the holdings table is now configurable via Table settings configuration.
+StaffDetailItemSelection-järjestelmäasetus on poistettu, koska niteen valintasarake voidaan määrittää näkyviin ja pois näkyvistä Taulujen asetukset -sivulla.
+
+[20411](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=20411) Remove StaffDetailItemSelection system preference and make the feature always on
 
 * [30623](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30623) Copy permissions from one user to another
 
