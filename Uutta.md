@@ -908,7 +908,7 @@ Käyttäjäoikeuksien ylläpito-sivulle on lisätty nappi, jolla saa kopioitua a
 
 Käyttäjäoikeuksien kopiointi:
 
-<img width="900" height="254" alt="kuva" src="https://github.com/user-attachments/assets/ae05f48e-60cc-42b9-ba77-829434f558bf" />
+<img width="900" height="200" alt="kuva" src="https://github.com/user-attachments/assets/ae05f48e-60cc-42b9-ba77-829434f558bf" />
 
 Käyttäjäoikeuksien liittäminen:
 
@@ -920,10 +920,13 @@ Kun käyttäjäoikeudet on tallennettu, tulee valikkoon näkyville myös mahdoll
 
 [30623](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30623) Copy permissions from one user to another
 
+### IntranetmainUserblock-järjestelmäasetus HTML-muokkaukseksi
 
-* [35153](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35153) Convert IntranetmainUserblock system preference to additional contents
+IntranetmainUserblock-järjestelmäasetus on muutettu HTML-muokkaukseksi, joka mahdollistaa mm. eri kieliversioiden tekemisen teksteille sekä kirjastokohtaiset tekstit. Asetuksella saa lisättyä tekstiä Kohan etusivulle alareunaan linkkiboksien alapuolelle.
 
-This enhancement converts the IntranetmainUserblock system preference to an entry in Tools -> Additional contents. This allows the user to create content to be shown on the staff client home page in multiple languages or with custom content for each library.
+<img width="900" height="500" alt="kuva" src="https://github.com/user-attachments/assets/5b93db81-fea3-4543-bd2c-bc2d1b23ae2f" />
+
+[35153](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35153) Convert IntranetmainUserblock system preference to additional contents
 
 * [35191](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35191) Make entries per page configurable for items table on staff detail page
 
