@@ -928,9 +928,13 @@ IntranetmainUserblock-järjestelmäasetus on muutettu HTML-muokkaukseksi, joka m
 
 [35153](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35153) Convert IntranetmainUserblock system preference to additional contents
 
-* [35191](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35191) Make entries per page configurable for items table on staff detail page
+### Perustiedot-näytöllä määritettäväksi Kokoelmat-välilehdellä näkyvien niteiden määrä per sivu
 
-Add an option, in the Tables page of the Administration module, to adjust how many items per page will display by default in the item holdings table on a bibliographic record.
+Taulujen asetuksissa voi määrittää, kuinka monta nidettä per sivu näytetään perustiedot-näytöllä Kokoelmat-välilehdellä.
+
+Tämä on jo meillä.
+
+[35191](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35191) Make entries per page configurable for items table on staff detail page
 
 * [35402](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35402) Update the OPAC and staff interface to Bootstrap 5
 
