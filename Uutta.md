@@ -896,11 +896,30 @@ Additionally a new button “Copy shareable link” is added to the tables. It w
 
 StaffDetailItemSelection-järjestelmäasetus on poistettu, koska niteen valintasarake voidaan määrittää näkyviin ja pois näkyvistä Taulujen asetukset -sivulla.
 
+Taulujen sarake-asetukset
+<img width="427" height="841" alt="kuva" src="https://github.com/user-attachments/assets/204ae581-6b88-4750-8f09-4bbf37c7e536" />
+
+
 [20411](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=20411) Remove StaffDetailItemSelection system preference and make the feature always on
 
-* [30623](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30623) Copy permissions from one user to another
+### Käyttäjäoikeuksien kopiointi käyttäjältä toiselle
 
-This enhancement makes it a lot easier to create staff users with similar or identical permission profiles by allowing it to copy the permission settings from one user to another.
+Käyttäjäoikeuksien ylläpito-sivulle on lisätty nappi, jolla saa kopioitua avoinna olevan käyttäjän käyttäjäoikeudet ja liittää ne sitten toiselle käyttäjälle, kun muokataan sen toisen käyttäjän käyttäjäoikeuksiaan.
+
+Käyttäjäoikeuksien kopiointi:
+
+<img width="900" height="254" alt="kuva" src="https://github.com/user-attachments/assets/ae05f48e-60cc-42b9-ba77-829434f558bf" />
+
+Käyttäjäoikeuksien liittäminen:
+
+<img width="978" height="250" alt="kuva" src="https://github.com/user-attachments/assets/c46f4d11-3e82-4b99-8d34-d8759ea7130c" />
+
+Kun käyttäjäoikeudet on tallennettu, tulee valikkoon näkyville myös mahdollisuus unohtaa kopioidut käyttäjäoikeusvalinnat:
+
+<img width="398" height="117" alt="kuva" src="https://github.com/user-attachments/assets/2d579fd4-f4e6-481c-a636-e910418c972d" />
+
+[30623](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30623) Copy permissions from one user to another
+
 
 * [35153](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35153) Convert IntranetmainUserblock system preference to additional contents
 
