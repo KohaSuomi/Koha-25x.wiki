@@ -960,11 +960,15 @@ Tiedonhaun tuloslistassa Sijainti-sarakkeen kirjastoille on lisätty HTML-luokat
 
 [37004](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37004) Staff search results: Add a HTML class ( branchcode ) to each item entryin the results list
 
-* [37309](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37309) Improve delete and modify items links on the bibliographic detail page
+### Hyllypaikka omaksi sarakkeekseen Kokoelmat-taulukossa
 
-This enhancement improves the way batch operation controls are dynamically generated when the user checks one or more checkboxes under the holdings tab on the bibliographic detail page. The markup has also been updated in order to improve consistency in the way the controls are styled.
+Hyllypaikka on siirretty omaan sarakkeeseen tietueen perustiedot-näytöllä Kokoelmat-taulukossa. Aiemmin se oli kotikirjasto-sarakkeessa sulkeissa kirjaston nimen alapuolella.
 
-* [15461](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=15461) Add shelving location to holdings table as a separate column
+Muutos mahdollistaa mm. niteiden järjestämisen hyllypaikan mukaan.
+
+<img width="778" height="427" alt="kuva" src="https://github.com/user-attachments/assets/eeb77c0a-d47b-478d-8781-2f47fd1264f4" />
+
+[15461](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=15461) Add shelving location to holdings table as a separate column
 
 * [35154](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35154) Convert StaffLoginInstructions system preference to additional contents
 
