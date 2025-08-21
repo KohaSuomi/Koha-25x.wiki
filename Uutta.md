@@ -992,19 +992,21 @@ Asiakashaun tuloksiin on lisätty näkyviin tieto käytetyistä hakutermeistä j
 
 [38116](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38116) Patrons search description should be built from DT’s search settings
 
+### Raportti-osion aloitussivulle lisätty CSS-luokat pääosiolle
+
+Tämä lisää CSS-luokat kaikkiin pääosiohin raporttien aloitussivulle
+* Reports dictionary: rep_dictionary
+* Statistics wizards: rep_wizards
+* Report plugins: rep_plugins
+* Top lists: rep_top
+* Inactive: rep_inactive
+* Other: rep_other
+
+Tässä myös korjataan otsikkotasot H5->H2.
+
+[38521](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38521) Add classes to reports homepage
 
 
-* [38521](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38521) Add classes to reports homepage
-
-This enhancement adds CSS classes to each of the main sections on the reports home page:
-– Reports dictionary: rep_dictionary *
-– Statistics wizards: rep_wizards
-– Report plugins: rep_plugins
-– Top lists: rep_top
-– Inactive: rep_inactive
-– Other: rep_other
-
-This change also corrects the heading level for reports dictionary to an H2 (from an H5), to correctly reflect the page structure.
 
 * [38662](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38662) Additional fields admin page hard to read
 
