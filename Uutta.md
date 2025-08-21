@@ -986,7 +986,7 @@ API-avainten ylläpitoon on lisätty "Kopioi leikepöydälle" -nappulat Client I
 
 ### Asiakashaun tuloksiin näkyviin tieto käytetyistä hakutermeistä ja valinnoista
 
-Asiakashaun tuloksiin on lisätty näkyviin tieto käytetyistä hakutermeistä ja mitä valintoja on tehty.
+Asiakashaun tuloksiin on lisätty näkyviin tieto käytetyistä hakutermeistä ja mitä valintoja on tehty. Myöskin taulukon suodatuksiin kirjoitetut hakutermit päivittyvät reaaliaikaisesti taulukon yläpuolella olevaan koontiin käytetyistä hakutermeistä.
 
 <img width="529" height="265" alt="kuva" src="https://github.com/user-attachments/assets/8c979c45-09a9-4632-8aa7-7ef5a18caea3" />
 
