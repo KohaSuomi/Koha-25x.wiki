@@ -990,6 +990,8 @@ Asiakashaun tuloksiin on lisätty näkyviin tieto käytetyistä hakutermeistä j
 
 <img width="529" height="265" alt="kuva" src="https://github.com/user-attachments/assets/8c979c45-09a9-4632-8aa7-7ef5a18caea3" />
 
+Tässä näkymässä on nextillä jotain häikkää, koska hakutermit pitäisi näkyä selkokielisenä. Testattava uudelleen vielä.
+
 [38116](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38116) Patrons search description should be built from DT’s search settings
 
 ### Raportti-osion aloitussivulle lisätty CSS-luokat pääosiolle
@@ -1006,11 +1008,14 @@ Tässä myös korjataan otsikkotasot H5->H2.
 
 [38521](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38521) Add classes to reports homepage
 
+### Lisäkentät-sivu ylläpidossa järjestetty uusiksi
 
+Lisäkentät-sivu ylläpidossa on järjestetty uusiksi niin, että taulut on ryhmitelty ja listattu aakkosiin moduulin ja taulun nimen mukaan.
 
-* [38662](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38662) Additional fields admin page hard to read
+<img width="352" height="532" alt="kuva" src="https://github.com/user-attachments/assets/74d86092-ff8d-4048-be6d-f18c52c09f9e" />
 
-This enhancement to the Administration > Additional parameters > Additional fields page makes it easier to read. The tables are now grouped and listed alphabetically by module and table name, instead of alphabetically by database table name.
+[38662](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38662) Additional fields admin page hard to read
+
 
 * [38663](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38663) Add additional fields to libraries
 
