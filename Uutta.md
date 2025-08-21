@@ -946,9 +946,15 @@ Bootstrap 5 on suosittu työkalu HTML-, CSS- ja JavaScript-sivustojen kehittämi
 
 [35402](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35402) Update the OPAC and staff interface to Bootstrap 5
 
-* [36777](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36777) Create a new section for system preferences related to lost item handling
+### Kadonneiden niteiden käsittelyn säännöille oma osio järjestelmäasetusten Lainaus ja palautus -osioon
 
-This enhancement moves lost item circulation system preferences from ‘Checkout policy’ to a new ‘Lost item policy’ section.
+Kadonneiden nitedien käsittelyn säännöille on tehty oma osio järjestelmäasetusten Lainaus ja palautus -osioon.
+
+<img width="900" height="500" alt="kuva" src="https://github.com/user-attachments/assets/3d98ea76-3e59-4bf5-b35e-758ec5573496" />
+
+[36777](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36777) Create a new section for system preferences related to lost item handling
+
+
 
 * [37004](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37004) Staff search results: Add a HTML class ( branchcode ) to each item entry in the results list
 
