@@ -936,9 +936,15 @@ Tämä on jo meillä.
 
 [35191](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35191) Make entries per page configurable for items table on staff detail page
 
-* [35402](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35402) Update the OPAC and staff interface to Bootstrap 5
+### Bootstrap 5 päivitys
 
-This enhancement updates the version of the Bootstrap library that Koha uses from Bootstrap 4 to Bootstrap 5 (Bootstrap 4 is end of life and is no longer updated).We use [bootstrap](https://getbootstrap.com/) for both the OPAC and staff interface to help keep our styling consistent and responsive.
+Kohassa siirrytään Bootstrapin versiosta 4 versioon 5, mikä tarkoittaa, että kaikki meidän omat paikalliset piilotukset ym. ulkonäkösäädöt pitää testata huolella. Osa ei välttämättä toimi sellaisenaan enää ja niitä joudutaan säätämään.
+
+Bootstrap 5 on uusin versio avoimen lähdekoodin CSS-kehyksestä, joka on suunniteltu helpottamaan responsiivisten ja mobiiliystävällisten verkkosivustojen kehittämistä. Se tarjoaa valmiita komponentteja, responsiivisen ruudukkojärjestelmän ja JavaScript-pohjaisia lisäosia. 
+
+Bootstrap 5 on suosittu työkalu HTML-, CSS- ja JavaScript-sivustojen kehittämiseen. Se sisältää valmiita käyttöliittymäkomponentteja, kuten lomakkeita, painikkeita ja navigointia. Bootstrap 5 on ilmainen ja avoimen lähdekoodin, ja sen tavoitteena on yhtenäistää sivustojen ulkoasua ja helpottaa ylläpitoa.
+
+[35402](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35402) Update the OPAC and staff interface to Bootstrap 5
 
 * [36777](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36777) Create a new section for system preferences related to lost item handling
 
