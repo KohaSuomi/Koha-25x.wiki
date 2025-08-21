@@ -970,7 +970,11 @@ Muutos mahdollistaa mm. niteiden järjestämisen hyllypaikan mukaan.
 
 [15461](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=15461) Add shelving location to holdings table as a separate column
 
-* [35154](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35154) Convert StaffLoginInstructions system preference to additional contents
+### StaffLoginInstructions-järjestelmäasetus HTML-muokkaukseksi
+
+StaffLoginInstructions-järjestelmäasetus on muutettu HTML-muokkaukseksi. Asetukseen voi lisätä ohjeita, jotka näkyvät kirjautumissivulla.
+
+[35154](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35154) Convert StaffLoginInstructions system preference to additional contents
 
 This enhancement moves the StaffLoginInstructions system preference into HTML customizations, making it possible to have language-specific content.
 
