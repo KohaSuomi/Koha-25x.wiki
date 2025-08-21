@@ -972,15 +972,19 @@ Muutos mahdollistaa mm. niteiden järjestämisen hyllypaikan mukaan.
 
 ### StaffLoginInstructions-järjestelmäasetus HTML-muokkaukseksi
 
-StaffLoginInstructions-järjestelmäasetus on muutettu HTML-muokkaukseksi. Asetukseen voi lisätä ohjeita, jotka näkyvät kirjautumissivulla.
+StaffLoginInstructions-järjestelmäasetus on muutettu HTML-muokkaukseksi. Asetukseen voi lisätä ohjeita, jotka näkyvät kirjautumissivulla. Muutos mahdollistaa eri kieliversioiden lisäämisen ohjeista.
 
 [35154](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35154) Convert StaffLoginInstructions system preference to additional contents
 
-This enhancement moves the StaffLoginInstructions system preference into HTML customizations, making it possible to have language-specific content.
+### API-avainten ylläpitoon "Kopioi leikepöydälle" -nappulat
 
-* [36275](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36275) The displayed values for ‘client ID’ and ‘secret’ need copy to clipboard buttons when managing API keys in patron accounts
+API-avainten ylläpitoon on lisätty "Kopioi leikepöydälle" -nappulat Client ID:n ja Secretin perään. Tämä helpottaa tietojen kopiointia.
 
-This enhancement adds copy buttons to the API keys in patron accounts to make it clear and easy to copy the values correctly. There is now a tooltip to indicate a successful copy.
+<img width="832" height="431" alt="kuva" src="https://github.com/user-attachments/assets/444007c6-ba89-4ce2-bf91-b1d2640eed6e" />
+
+[36275](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36275) The displayed values for ‘client ID’ and ‘secret’ need copy to clipboard buttons when managing API keys in patron accounts
+
+
 
 * [38116](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38116) Patrons search description should be built from DT’s search settings
 
