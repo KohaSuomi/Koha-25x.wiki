@@ -984,11 +984,15 @@ API-avainten ylläpitoon on lisätty "Kopioi leikepöydälle" -nappulat Client I
 
 [36275](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36275) The displayed values for ‘client ID’ and ‘secret’ need copy to clipboard buttons when managing API keys in patron accounts
 
+### Asiakashaun tuloksiin näkyviin tieto käytetyistä hakutermeistä ja valinnoista
+
+Asiakashaun tuloksiin on lisätty näkyviin tieto käytetyistä hakutermeistä ja mitä valintoja on tehty.
+
+<img width="529" height="265" alt="kuva" src="https://github.com/user-attachments/assets/8c979c45-09a9-4632-8aa7-7ef5a18caea3" />
+
+[38116](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38116) Patrons search description should be built from DT’s search settings
 
 
-* [38116](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38116) Patrons search description should be built from DT’s search settings
-
-This enhancement improves the search description (or criteria) shown above the patrons page search results table.It now displays the additional search criteria entered in the global search filter and column filters, for example:Patrons found for: Anywhere: eStandard starting with ‘a’Library=Franklin
 
 * [38521](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38521) Add classes to reports homepage
 
