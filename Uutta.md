@@ -954,11 +954,11 @@ Kadonneiden nitedien käsittelyn säännöille on tehty oma osio järjestelmäas
 
 [36777](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36777) Create a new section for system preferences related to lost item handling
 
+### Tiedonhaun tuloslistassa kirjastoille HTML-luokat
 
+Tiedonhaun tuloslistassa Sijainti-sarakkeen kirjastoille on lisätty HTML-luokat, mikä mahdollistaa niiden yksilöllisen muokkaamisen CSS:llä/JS:llä.
 
-* [37004](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37004) Staff search results: Add a HTML class ( branchcode ) to each item entry in the results list
-
-This enhancement to staff interface search results adds the library code as an HTML class to each item entry in the location column. This makes it easier to add custom CSS/JavaScript for libraries to the search results.
+[37004](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37004) Staff search results: Add a HTML class ( branchcode ) to each item entryin the results list
 
 * [37309](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37309) Improve delete and modify items links on the bibliographic detail page
 
