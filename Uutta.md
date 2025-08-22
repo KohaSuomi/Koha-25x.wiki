@@ -1016,10 +1016,19 @@ Lisäkentät-sivu ylläpidossa on järjestetty uusiksi niin, että taulut on ryh
 
 [38662](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38662) Additional fields admin page hard to read
 
+### Kirjastoille lisäkenttiä
 
-* [38663](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38663) Add additional fields to libraries
+Lisäkentät-osioon ylläpidossa on tullut mahdollisuus lisätä kirjastoille lisäkenttiä.
 
-This enhancement lets you add additional fields to libraries (Koha administration > Additional parameters > Additional fields ).
+Lisäkentät taululle branches eli kirjastoille
+<img width="900" height="200" alt="kuva" src="https://github.com/user-attachments/assets/565f79ad-b72f-4d12-9226-84151b0eaf3b" />
+
+Lisäkenttä kirjaston muokkauksessa
+<img width="516" height="295" alt="kuva" src="https://github.com/user-attachments/assets/65ffc7b0-0ca5-42bc-87a4-18c9ff4b9bc7" />
+
+[38663](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38663) Add additional fields to libraries
+
+
 
 * [38790](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38790) Add HTML classes to item information fields for a record – item page (moredetail.pl)
 
