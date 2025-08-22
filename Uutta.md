@@ -1029,10 +1029,12 @@ Lisäkenttä kirjaston muokkauksessa
 [38663](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38663) Add additional fields to libraries
 
 
+### CSS-luokat Niteet-sivulle
 
-* [38790](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38790) Add HTML classes to item information fields for a record – item page (moredetail.pl)
+Tietueen Niteet-sivulle on lisätty CSS-luokat kaikille kentille, jolloin niiden piilottaminen tai muunlainen säätäminen on helpompaa.
 
-This enhancement adds CSS classes to each field on the record’s item page. This makes it easier to customize the page, for example, hiding the “Paid for?” field.
+Pitää käydä läpi meidän nykyiset piilotukset.
+
 Field name: class name
 Record information:
 – Biblionumber: biblionumber
@@ -1076,6 +1078,8 @@ History:
 – Serial enumeration: enumchron
 – Public note: itemnotes
 – Non-public note: itemnotes_nonpublic
+
+[38790](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38790) Add HTML classes to item information fields for a record – item page (moredetail.pl)
 
 * [38994](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38994) Add class attributes to the circulation homepage to ease customization
 
