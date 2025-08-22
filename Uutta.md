@@ -1081,7 +1081,13 @@ History:
 
 [38790](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38790) Add HTML classes to item information fields for a record – item page (moredetail.pl)
 
-* [38994](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38994) Add class attributes to the circulation homepage to ease customization
+### Lainaus ja palautus -sivulle lisätty HTML-luokat eri osiolle
+
+Lainaus ja palautus -sivulle on lisätty HTML-luokat eri osiolle, jolloin esim. niiden piilottaminen on helpompaa.
+
+Tarkistettava meidän nykyiset piilotukset.
+
+[38994](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38994) Add class attributes to the circulation homepage to ease customization
 
 * [39099](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39099) Use select2 to select library limitations in item types, patron categories, and authorized values
 
