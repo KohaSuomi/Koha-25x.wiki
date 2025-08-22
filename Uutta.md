@@ -46,6 +46,8 @@ Tämä lisää uuden API endpointin, jolla pystyy listaamaan hankinnan tilauskor
 
 Hankinnassa toimittajien ylläpito-sivu on muutettu toimimaan [Vuella](https://fi.wikipedia.org/wiki/Vue.js). Tämä on ns. pellin alla oleva muutos, joten käytännössä muutos ei näy juurikaan käyttäjille.
 
+[Monday Minutes: Vendors](https://www.youtube.com/watch?v=ZkORsNYKgfU)
+
 [38010](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38010) Migrate vendors to Vue
 
 ### EDIFACT-virheet näkyviin virkailijaliittymään
