@@ -1186,7 +1186,13 @@ Tietoja Kohasta -sivulle on lisätty varoitus, mikäli Plack ei ole käynnissä.
 
 ## Työkalut
 
-* [37103](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37103) Link log viewer options to corresponding system preference
+### Lokien katselu -sivulle epäaktiivisille osiolle linkki sitä vastaavaan järjestelmäasetukseen
+
+Lokien katselu -sivulle on lisätty pois käytöstä olevien osioiden kohdalle huutomerkki ja siihen linkki järjestelmäasetukseen, jolla kyseisen lokituksen saa päälle. Jos käyttäjällä on tarvittavat käyttäjäoikeudet, pääsee hän siitä siirtymään huutomerkkiä klikkaamalla suoraan kyseiseen järjestelmäasetukseen.
+
+<img width="710" height="188" alt="kuva" src="https://github.com/user-attachments/assets/cc814657-2b05-4a4d-ace8-fd83c13966c6" />
+
+[37103](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37103) Link log viewer options to corresponding system preference
 
 This patch updates the log viewer interface to show a warning icon next to each module for which logging is disabled. If the user has the correct permissions, the warning icon links directly to the corresponding system preference for enabling the log.
 
