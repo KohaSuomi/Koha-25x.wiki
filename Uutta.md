@@ -938,7 +938,7 @@ Tämä on jo meillä.
 
 [35191](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35191) Make entries per page configurable for items table on staff detail page
 
-### Bootstrap 5 päivitys
+### Bootstrap 5 -päivitys
 
 Kohassa siirrytään Bootstrapin versiosta 4 versioon 5, mikä tarkoittaa, että kaikki meidän omat paikalliset piilotukset ym. ulkonäkösäädöt pitää testata huolella. Osa ei välttämättä toimi sellaisenaan enää ja niitä joudutaan säätämään.
 
@@ -1091,15 +1091,14 @@ Tarkistettava meidän nykyiset piilotukset.
 
 [38994](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38994) Add class attributes to the circulation homepage to ease customization
 
-* [39099](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39099) Use select2 to select library limitations in item types, patron categories, and authorized values
+### Kirjastorajoitus-valintaan parannuksia nidetyypeissä, asiakastyypeissä ja auktorisoiduissa arvoissa
 
-This improves the selection of the values for the ‘Libraries limitation’ field when adding and editing:
+Kirjastorajoitus-valintaan on tehty parannuksia nidetyypeissä, asiakastyypeissä ja auktorisoiduissa arvoissa. Valikosta on nyt helpompi valita useampi kirjasto. Useamman kirjaston voi valita joko yksitellen tai pitämällä ctrl-näppäintä alhaalla kirjastoja valitessa.
 
-- item types
-- patron categories
-- authorized value categories
+<img width="648" height="141" alt="kuva" src="https://github.com/user-attachments/assets/40ed89e3-615a-4fed-9cb4-b8ee9813cfeb" />
 
-Instead of selecting multiple values from a drop-down list using the Ctrl key, you can either select or start typing the value, select or press enter, then repeat to select additional values.
+[39099](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39099) Use select2 to select library limitations in item types, patron categories, and authorized values
+
 
 ## Ylläpito
 
