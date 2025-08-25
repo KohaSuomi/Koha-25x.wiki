@@ -1194,7 +1194,6 @@ Lokien katselu -sivulle on lisätty pois käytöstä olevien osioiden kohdalle h
 
 [37103](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37103) Link log viewer options to corresponding system preference
 
-This patch updates the log viewer interface to show a warning icon next to each module for which logging is disabled. If the user has the correct permissions, the warning icon links directly to the corresponding system preference for enabling the log.
 
 * [37943](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37943) Object creation should be logged with a JSON diff of changes, implement for items
 
