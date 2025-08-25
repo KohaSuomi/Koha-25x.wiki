@@ -544,19 +544,17 @@ This enhancement adds print notice functionality to the membership_expiry.pl scr
 
 ### Viestipohjia tukemaan Template Toolkitia
 
+Seuraavat viestipohjat on muutettu tukemaan Template Toolkit syntaxia.
+
 * [36109](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36109) Port default ODUE notice to Template Toolkit syntax
 
 * [36110](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36110) Port default OVERDUES_SLIP to Template Toolkit syntax
-
-This enhancement replaces the default OVERDUES_SLIP syntax, converting it from Koha’s bespoke syntax to the more standard Template Toolkit syntax.
 
 * [36112](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36112) Port default CHECKOUT_NOTE notice to Template Toolkit syntax
 
 * [36256](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36256) Port default MEMBERSHIP_EXPIRY notice to Template Toolkit syntax
 
 * [37989](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37989) Allow Template Toolkit for PROBLEM_REPORT notice
-
-This makes it possible to use Template Toolkit syntax for the PROBLEM_REPORT notice linked to cataloguing concerns feature.
 
 
 ### Räätälöidyille viesteille tieto kirjautumiskirjastosta
@@ -614,10 +612,12 @@ Testattava Finnan kanssa.
 
 [33462](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33462) Force password change for new patrons entered by staff
 
+### Lajittelu 1 ja Lajittelu 2 asiakashaun tulostaulukkoon
+
+Tämä lisää asiakashaun tulostaulukkoon sarakkeet Lajittelu 2 ja Lajittelu 2. Ne ovat oletuksena piilossa. Näitä asiakastietokenttiä ei käytetä meillä, joten ne voinee ollakin piilossa.
 
 [34608](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=34608) Add sort1 and sort2 to patron search results
 
-This enhancement adds the option of displaying patron “sort1” and “sort2” statistical fields in the patron module’s main search results, using column visibility controls. The fields are hidden by default in the updated table configuration.
 
 ### Suojattu-merkinnän lisääminen ja poistaminen mahdolliseksi vain superlibrarian-oikeuksisille
 
