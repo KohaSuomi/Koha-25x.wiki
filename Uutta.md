@@ -1119,15 +1119,19 @@ language-järjestelmäasetus on nimetty uudelleen muotoon StaffInterfaceLanguage
 Tämä tekee mahdolliseksi määrittää taulun lisäkentän toistettavaksi.
 
 Tältä se näyttää aqorders-taululle eli tilauksille:
+
 <img width="550" height="321" alt="kuva" src="https://github.com/user-attachments/assets/6b4140d5-0f9e-44a2-945c-5290a048a659" />
 
 Kirjastoille lisätessä se näyttää tältä:
+
 <img width="513" height="229" alt="kuva" src="https://github.com/user-attachments/assets/61e56547-4545-48e7-a7c2-3eb5076f653a" />
 
 Kirjastoa muokatessa se näyttää tältä, kun lisäkenttää oli valittu auktorisoitu arvo kielikoodit (valintabokseina):
+
 <img width="900" height="500" alt="kuva" src="https://github.com/user-attachments/assets/02cc3c37-ea5e-4b8e-bc47-0c0c6e48f4d8" />
 
 Tältä se sitten näyttää kirjaston tiedoissa, kun auktorisoituja arvoja on valittu kirjastolle toistuvaan lisäkenttään:
+
 <img width="422" height="102" alt="kuva" src="https://github.com/user-attachments/assets/8ccb8b80-ca80-4590-bda3-fe65745c5c5d" />
 
 
