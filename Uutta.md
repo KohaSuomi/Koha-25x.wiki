@@ -1145,11 +1145,12 @@ EmailPatronWhenHoldIsPlaced -järjestelmäasetus on siirretty Lainaus ja palautu
 
 [37436](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37436) Move EmailPatronWhenHoldIsPlaced to holds policy system preferences
 
+### Taustatyöt-sivun näkymän suodatusta muutettu
 
-* [37888](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37888) Default filtering of background jobs could be improved
+Taustatyöt-sivun taulukko näyttää nyt oletuksena viimeisimmät työt sen tilasta riippumatta. Töistä voi suodattaa näkyviin nykyiset (odottavat ja tällä hetkellä työn alla olevat) taustatyöt laittamalla rastin ruutuun "Vain nykyiset taustatyöt". Sivulta poistuu siis nykyinen mahdollisuus tehdä valinta "Vain nykyiset taustatyöt
+Sisällytä vain taustatyöt, jotka on aloitettu viimeisen tunnin aikana".
 
-This updates the display and filter option for background jobs. By default the background jobs page now shows the most recently queued jobs, whatever their status is, and allows to filter on the current pending and running jobs.
-
+[37888](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37888) Default filtering of background jobs could be improved
 
 ## Sivupohjat
 
