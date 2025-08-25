@@ -1161,19 +1161,21 @@ Asiakkaan Tiedot- ja Lainaus -sivuilta poistetaan Maksut-välilehti, joka näytt
 
 [37578](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37578) Remove the Charges tab from checkout and patron details
 
-* [7508](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=7508) Collapsable items on items tab
+### Tietueen Niteet-sivulle muutoksia
 
-This enhancement to the staff interface bibliographic record items detail tab:
+Tietueen Niteet-sivulle on lisätty vasemman reunan valikkoon Niteet-otsikon alle teoksen niteiden viivakoodit ja niihin linkki kyseisen niteen kohdalle.
 
-Adds a sidebar sub-menu showing barcodes (or item numbers) so that staff can jump directly to an item. (The sub-menu uses a scrollbar if the record has around 15 or more items.)
-Makes each item on the page collapsible, so item details are hidden when clicking the item header.
+Jos niteellä ei ole viivakoodia, näytetään itemnumber.
 
-Note: The heading for each item is “Barcode …”. For an item without a barcode, the heading is “Item number …”.
+Mikäli niteitä on paljon (noin 15 tai yli), muodostuu vasempaan reunaan niteiden kohdalle rullattava osio/sivupalkki.
 
-Technical changes:
+Niteiden tiedot keskiosassa ovat avattavissa ja supistettavissa.
 
-JavaScript code moved from the authority and MARC editors into the global JavaScript file. This is the code that helps you jump to a specific part of a page.
-staff-global.scss modified to improve the readability of the sidebar sub-menu and removes CSS which was specific to the system preferences page. This makes the sub-menus on the item details and system preferences pages consistent with each other.
+<img width="871" height="699" alt="kuva" src="https://github.com/user-attachments/assets/08a73e06-f530-4436-ae5d-b477202729db" />
+
+
+[7508](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=7508) Collapsable items on items tab
+
 
 * [39305](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39305) About page must warn if Plack is not running (25.05.00)
 
