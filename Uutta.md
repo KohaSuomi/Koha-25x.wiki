@@ -1147,20 +1147,19 @@ EmailPatronWhenHoldIsPlaced -järjestelmäasetus on siirretty Lainaus ja palautu
 
 ### Taustatyöt-sivun näkymän suodatusta muutettu
 
-Taustatyöt-sivun taulukko näyttää nyt oletuksena viimeisimmät työt sen tilasta riippumatta. Töistä voi suodattaa näkyviin nykyiset (odottavat ja tällä hetkellä työn alla olevat) taustatyöt laittamalla rastin ruutuun "Vain nykyiset taustatyöt". Sivulta poistuu siis nykyinen mahdollisuus tehdä valinta "Vain nykyiset taustatyöt
-Sisällytä vain taustatyöt, jotka on aloitettu viimeisen tunnin aikana".
+Taustatyöt-sivun taulukko näyttää nyt oletuksena viimeisimmät työt sen tilasta riippumatta. Töistä voi suodattaa näkyviin nykyiset (odottavat ja tällä hetkellä työn alla olevat) taustatyöt laittamalla rastin ruutuun "Vain nykyiset taustatyöt". Sivulta poistuu siis nykyinen mahdollisuus tehdä valinta "Sisällytä vain taustatyöt, jotka on aloitettu viimeisen tunnin aikana".
 
 [37888](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37888) Default filtering of background jobs could be improved
 
 ## Sivupohjat
 
-* [36911](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36911) Reindent circ-menu.inc
+### Asiakkaan Tiedot- ja Lainaus -sivuilta poistettu Maksut-välilehti taulukosta
 
-This updates the circ-menu.inc include file used for the left-hand sidebar menu on circulation pages (when the CircSidebar system preference). It reindents the file so that it has consistent indentation, and adds comments to highlight the markup structure. These changes have no visible effect on the pages.
+Asiakkaan Tiedot- ja Lainaus -sivuilta poistetaan Maksut-välilehti, joka näytti asiakkaan maksujen määrän summana. Välilehdellä ei ollut käyttöä, koska maksujen määrän näkee myös yläreunan huomautus-osiosta ja vasemman reunan Maksut-osiosta tarkemmin.
 
-* [37578](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37578) Remove the Charges tab from checkout and patron details
+<img width="604" height="206" alt="kuva" src="https://github.com/user-attachments/assets/4e3f0a3e-cba2-4826-bff2-120a7e0fa04b" />
 
-    This patch removes the unused ‘Charges’ tab from the include file for patron accounts in the circulation and patron details templates. Information about charges and credits is already shown as a warning message at the top of these pages as well as in the left side menu in the ‘Accounting’ tab.
+[37578](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37578) Remove the Charges tab from checkout and patron details
 
 * [7508](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=7508) Collapsable items on items tab
 
