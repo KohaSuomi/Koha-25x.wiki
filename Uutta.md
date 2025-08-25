@@ -1176,8 +1176,13 @@ Niteiden tiedot keskiosassa ovat avattavissa ja supistettavissa.
 
 [7508](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=7508) Collapsable items on items tab
 
+### Tietoja Kohasta -sivu varoittamaan, jos Plack ei ole käynnissä
 
-* [39305](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39305) About page must warn if Plack is not running (25.05.00)
+Tietoja Kohasta -sivulle on lisätty varoitus, mikäli Plack ei ole käynnissä. CRFS ei toimi ilman Plackia.
+
+<img width="319" height="491" alt="kuva" src="https://github.com/user-attachments/assets/7da5e497-7614-4927-8aca-86c4b84f41ad" />
+
+[39305](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39305) About page must warn if Plack is not running (25.05.00)
 
 ## Työkalut
 
