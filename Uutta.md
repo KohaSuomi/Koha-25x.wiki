@@ -1102,9 +1102,11 @@ Kirjastorajoitus-valintaan on tehty parannuksia nidetyypeissä, asiakastyypeiss�
 
 ## Ylläpito
 
-* [27490](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=27490) Rename system preference language to StaffInterfaceLanguages
+### language-järjestelmäasetus nimetty uudelleen muotoon StaffInterfaceLanguages
 
-This enhancement renames the ‘language’ system preference to ‘StaffInterfaceLanguages’, to make the name clearer and more meaningful.
+language-järjestelmäasetus on nimetty uudelleen muotoon StaffInterfaceLanguages, jotta se olisi selkeämpi.
+
+[27490](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=27490) Rename system preference language to StaffInterfaceLanguages
 
 * [33731](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33731) Allow audio alerts to be used on SCO pages
 
