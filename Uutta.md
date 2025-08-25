@@ -1108,9 +1108,12 @@ language-järjestelmäasetus on nimetty uudelleen muotoon StaffInterfaceLanguage
 
 [27490](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=27490) Rename system preference language to StaffInterfaceLanguages
 
-* [33731](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33731) Allow audio alerts to be used on SCO pages
+### Äänihälytysten asettaminen itsepalvelulainaukseen (SCO) helpommaksi
 
-Makes audio alerts accessible in the self checkout module by default. Staff can now pick sounds from the list in the Audio alerts configuration and no longer need a full path URL to make sounds available in the self checkout module.
+Äänihälytysten asettaminen itsepalvelulainaukseen (sco) on tehyt helpommaksi. Ne on määritettävissä ylläpidossa Äänihälytykset-osiossa ja itsepalvelua varten ei tarvitse enää määrittää koko URL-osoitetta, vaan voi käyttää virkailijaliittymän tapaan CSS-luokkia.
+
+[33731](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33731) Allow audio alerts to be used on SCO pages
+
 
 * [35044](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35044) Additional fields: Allow for repeatable fields
 
