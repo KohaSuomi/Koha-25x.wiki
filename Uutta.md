@@ -1137,11 +1137,14 @@ Tältä se sitten näyttää kirjaston tiedoissa, kun auktorisoituja arvoja on v
 
 [35044](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35044) Additional fields: Allow for repeatable fields
 
-This enhancement adds the “repeatable” option for additional fields.For repeatable text fields there is now:- an “Add new” button for adding a new text field- a “Remove” button for the removal of a repeatable text field.For repeatable fields using authorized values, the options are now shown as checkboxes instead of a dropdown list, and allows multiple selections.
+### EmailPatronWhenHoldIsPlaced-järjestelmäasetus siirretty Varausasetukset-osioon järjestelmäasetuksissa
 
-* [37436](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37436) Move EmailPatronWhenHoldIsPlaced to holds policy system preferences
+EmailPatronWhenHoldIsPlaced -järjestelmäasetus on siirretty Lainaus ja palautus- osion Varausasetuksiin.
 
-This patch moves the EmailPatronWhenHoldIsPlaced system preference from Circulation > Patron restrictions to Circulation > Holds policy.
+<img width="538" height="586" alt="kuva" src="https://github.com/user-attachments/assets/22bf8d72-0386-47fc-931d-e660f687af5e" />
+
+[37436](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37436) Move EmailPatronWhenHoldIsPlaced to holds policy system preferences
+
 
 * [37888](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37888) Default filtering of background jobs could be improved
 
