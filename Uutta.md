@@ -886,6 +886,21 @@ Kausijulkaisujen reklamointisivua on muokattu ja pyritty parantamaan toiminnalli
 
 [37094](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37094) Improve layout of serial claims page
 
+### Niteiden poistoon mahdollisuus poistaa samalla niteisiin liittyvät kausijulkaisunumerot
+
+Niteiden poistoon on lisätty mahdollisuus poistaa samalla niteisiin liittyvät kausijulkaisunumerot.
+
+Poistetaan niteiden eräpoistossa nro 1 ja valitaan, että poistetaan myös kausijulkaisunumero:
+<img width="586" height="673" alt="kuva" src="https://github.com/user-attachments/assets/2b2b1296-3394-40a1-a870-81bb1ed2cc72" />
+
+Tai Toiminnot-napin kautta yksittäinen nide ja valitaan, että poistetaan myös kausijulkaisunumero:
+<img width="602" height="237" alt="kuva" src="https://github.com/user-attachments/assets/35417229-0822-4687-8c54-2d34bb4e308a" />
+
+Poistettua nidettä vastaava kausijulkaisunumero on poistunut kausijulkaisutilauksesta:
+<img width="1599" height="558" alt="kuva" src="https://github.com/user-attachments/assets/a1f3d383-0321-4af7-93de-e1387c2c0abb" />
+
+[37115](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37115) Add the option to delete linked serials when deleting items
+
 ## Virkailijaliittymä
 
 ### Käyttäjän asettamat taulujen asetukset muistiin ja jaettavaksi
