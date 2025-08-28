@@ -444,6 +444,12 @@ Kaukolainamoduuliin on lisätty puuttuvia murupolkuja, joilla pääsee aiempaa h
 
 [38685](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38685) ILL pages have incomplete breadcrumbs
 
+### Standard-lomake näyttää vain kirjastot, jotka on määritetty noutokirjastoksi
+
+Standard-lomake näyttää valittavaksi vain ne kirjastot, jotka on määritetty kirjaston asetuksissa noutokirjastoksi.
+
+[40075](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40075) ILL Standard form should only show libraries that are pickup_locations
+
 ## Listat ja Kori
 
 ### Listat- ja Kori-toiminnoissa nide-termit on muutettu nimeke-termeiksi
