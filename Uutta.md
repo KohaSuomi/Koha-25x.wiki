@@ -563,6 +563,7 @@ Seuraavat viestipohjat on muutettu tukemaan Template Toolkit syntaxia.
 
 * [37989](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37989) Allow Template Toolkit for PROBLEM_REPORT notice
 
+* [36127](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36127) Port default HOLDPLACED and HOLD_CHANGED notices to Template Toolkit syntax
 
 ### Räätälöidyille viesteille tieto kirjautumiskirjastosta
 
