@@ -682,6 +682,13 @@ Tätä ei kannattane aktivoida, koska meillä action_logs-taulut säilytetään 
 
 [39452](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39452) Log cardnumber changes as distinct action within borrower logs
 
+### Asiakkaalle lisättyjen viestien tietoja parannettu
+
+Asiakkaalle lisättyjen viestien tietoja ja ryhmittelyä on parannettu. Viesteihin on lisätty näkyville, missä liittymässä (virkailija/verkkokirjsto) se näytetään ja saman liittymän viestit ryhmitellään peräkkäin.
+
+<img width="768" height="265" alt="kuva" src="https://github.com/user-attachments/assets/5d66af0a-0b30-4fc9-a92d-ee2b1b00367c" />
+
+[40367](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40367) Improve display of messages on patron account
 
 ## REST API
 
