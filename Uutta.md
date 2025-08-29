@@ -1226,15 +1226,15 @@ Lokien katselu -sivulle on lisätty pois käytöstä olevien osioiden kohdalle h
 
 ### Nidettä luodessa tallentuu luotavat tiedot diffinä muutoslokille
 
-Kun luodaan nidettä tallentuu myös luotavat tiedot diffinä muutoslokille.
+Kun luodaan nidettä tallentuu myös luotavat tiedot diffinä muutoslokille, jos action on ADD tai CREATE.
 
 [37943](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37943) Object creation should be logged with a JSON diff of changes, implement for items
 
-This enhancement will store modification diffs, if the action is set to ADD or CREATE and an “original” object is passed in.
+### Niteen poistotiedot tallennetaan muutoslokille diffinä
 
-* [37944](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37944) Object deletion should be logged with a JSON diff of changes, implement for items
+Niteen poistotiedot tallennetaan muutoslokille diffinä, jos action on DELETE.
 
-This enhancement will store modification diffs, if the action is set to DELETE, and an “original” object is passed in.
+[37944](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37944) Object deletion should be logged with a JSON diff of changes, implement for items
 
 * [18657](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=18657) Inventory tool should display more statuses/problems
 
