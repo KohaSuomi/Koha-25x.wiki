@@ -1224,8 +1224,11 @@ Lokien katselu -sivulle on lisätty pois käytöstä olevien osioiden kohdalle h
 
 [37103](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37103) Link log viewer options to corresponding system preference
 
+### Nidettä luodessa tallentuu luotavat tiedot diffinä muutoslokille
 
-* [37943](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37943) Object creation should be logged with a JSON diff of changes, implement for items
+Kun luodaan nidettä tallentuu myös luotavat tiedot diffinä muutoslokille.
+
+[37943](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37943) Object creation should be logged with a JSON diff of changes, implement for items
 
 This enhancement will store modification diffs, if the action is set to ADD or CREATE and an “original” object is passed in.
 
