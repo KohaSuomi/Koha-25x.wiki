@@ -1236,7 +1236,15 @@ Niteen poistotiedot tallennetaan muutoslokille diffinä, jos action on DELETE.
 
 [37944](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37944) Object deletion should be logged with a JSON diff of changes, implement for items
 
-* [18657](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=18657) Inventory tool should display more statuses/problems
+### Inventaario-työkaluun Lisävalinnat-kohtaan kaksi uutta vaihtoehtoa
+
+Inventaario-työkaluun on lisätty Lisävalinnat-kohtaan kaksi uutta vaihtoehtoa 
+* Lisää kadonneet niteet raporttiin:
+* Lisää ongelmattomat niteet raporttiin:
+
+<img width="295" height="175" alt="kuva" src="https://github.com/user-attachments/assets/8a8f480b-ce32-4621-9ba6-179067cd0df5" />
+
+[18657](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=18657) Inventory tool should display more statuses/problems
 
 This enhancement adds two new checkboxes to the inventory tool. One will show lost items and the other will show items without a problem when barcodes aren’t compared.
 
