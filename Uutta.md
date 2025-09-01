@@ -1248,9 +1248,13 @@ Inventaario-työkaluun on lisätty Lisävalinnat-kohtaan kaksi uutta vaihtoehtoa
 
 This enhancement adds two new checkboxes to the inventory tool. One will show lost items and the other will show items without a problem when barcodes aren’t compared.
 
-* [37360](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37360) Add ‘protected status’ as one of the things that can be updated via batch patron modification
+### Suojattu-merkintä muokattavaksi asiakkaiden erämuokkauksen kautta
 
-This enhancement to the batch patron modification tool allows superlibrarians to batch update the protected status setting for patrons, instead of having to change each patron individually. The edit patrons form now includes the “Protected” field. (The protected status option for patrons was added in Koha 23.11.
+Suojattu-merkintä on mahdollista muokata asiakkaiden erämuokkauksen kautta.
+
+<img width="536" height="214" alt="suojattu" src="https://github.com/user-attachments/assets/642b14d7-465e-405e-8043-9e1c7a09aa2b" />
+
+[37360](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37360) Add ‘protected status’ as one of the things that can be updated via batch patron modification
 
 * [39628](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39628) Display ‘diff’ in action logs
 
