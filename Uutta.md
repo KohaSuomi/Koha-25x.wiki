@@ -796,6 +796,13 @@ This change adds 3 new configuration options to the SIPconfig.xml. These are cus
 
 ## Tiedonhaku
 
+### Perustiedot-näytölle takaisin mahdollisuus suodattaa niteitä tilan mukaan
+
+Versiossa 24.05 katosi mahdollisuus suodattaa perustiedot-näytöllä kokoelmat-taulukkoa tilan mukaan. Tämä toiminnallisuus on nyt saatu taas toimimaan.
+
+[37334](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37334) Cannot filter holdings table by status (25.05.00)
+
+
 ### Nidehakuun mahdollisuus luoda jaettava linkki hakutulokseen
 
 Tämä lisää nidehaun tulostaulukon yläpuolelle uuden "Kopioi jaettava linkki" -napin. Kun linkin jakaa työkaverille, saa hän nähtävilleen saman hakutuloksen kuin linkin kopioja/lähettäjä. Linkki pitää sisällään hakua varten valitut parametrit.
