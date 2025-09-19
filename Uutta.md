@@ -1286,12 +1286,3 @@ OAI-PMH:n koodi on muutettu noudattamaan OpacHiddenItems ja OpacHiddenItemsHides
 Tätä pitää testata Finnan kanssa.
 
 [31161](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=31161) OAI-PMH – Honour OpacHiddenItems system preferences
-
-
-## Z39.50 / SRU / OpenSearch Servers
-
-* [36996](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36996) Add a system preference to mark items unavailable in Z39.50 responder
-
-This adds a new system preference z3950Status which takes a YAML block and marks any items matching the conditions as unavailable in Z39.50 results
-It obeys the existing AdditionalFieldsInZ3950ResultSearch system preference settings, adding item status to field 952 $k.
-
