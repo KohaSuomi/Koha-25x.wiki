@@ -1253,8 +1253,6 @@ Inventaario-työkaluun on lisätty Lisävalinnat-kohtaan kaksi uutta vaihtoehtoa
 
 [18657](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=18657) Inventory tool should display more statuses/problems
 
-This enhancement adds two new checkboxes to the inventory tool. One will show lost items and the other will show items without a problem when barcodes aren’t compared.
-
 ### Suojattu-merkintä muokattavaksi asiakkaiden erämuokkauksen kautta
 
 Suojattu-merkintä on mahdollista muokata asiakkaiden erämuokkauksen kautta.
@@ -1263,9 +1261,13 @@ Suojattu-merkintä on mahdollista muokata asiakkaiden erämuokkauksen kautta.
 
 [37360](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37360) Add ‘protected status’ as one of the things that can be updated via batch patron modification
 
-* [39628](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39628) Display ‘diff’ in action logs
+### Diff-sarake Muutosloki-työkaluun
 
-Adds a “diff” column to the action logs viewer. This column will display the old (O) and new (N) values of the fields that were changed, for modules that store that information.
+Muutosloki-työkaluun on lisätty uusi Diff-sarake, joka näyttää action_logs-taulun diff-sarakkeen sisällön. Sarakkeessa näkyy aikaisempi tieto (O) ja uusi tieto (N) arvoista, jotka muuttuivat. Kaikki toiminnot eivät vielä tallenna diff-tietoa, joten tämä näytetään vain silloin, kun arvo on tallennettu.
+
+[39628](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39628) Display ‘diff’ in action logs
+
+
 
 * [39848](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39848) Users without edit_catalogue permission can delete the record if no items remain from the batch item deletion tool (25.05.00)
 
