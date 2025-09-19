@@ -1279,9 +1279,14 @@ Tätä toimintoa on käytetty Koha-Suomen kirjastoissa kiertämään tarve antaa
 
 ## Verkkopalvelut
 
+### OAI-PMH noudattamaan OpacHiddenItems ja OpacHiddenItemsHidesRecord -järjestelmäasetuksia
+
+OAI-PMH:n koodi on muutettu noudattamaan OpacHiddenItems ja OpacHiddenItemsHidesRecord -järjestelmäasetuksia, kun kaikki niteet on piilotettu. Tässä tapauksessa palvelin palauttaa tietueen "poistettuna", jolloin jos viimeinen/ainoa nide piilotetaan kyseisillä asetuksilla, seuraava harvesterointi huomioi muutoksen ja "poistaa" tietueen.
+
+Tätä pitää testata Finnan kanssa.
+
 [31161](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=31161) OAI-PMH – Honour OpacHiddenItems system preferences
 
-This patch alters the OAI-PMH code to respect the OpacHiddenItems and OpacHiddenItemsHidesRecord system preferences when all items on a record are hidden. In this case, the server will now return the record as ‘deleted’ – this way if an item is changed in a way that marks it hidden, and it is the last item on the record, the next harvest will pickup this change and remove the record
 
 ## Z39.50 / SRU / OpenSearch Servers
 
