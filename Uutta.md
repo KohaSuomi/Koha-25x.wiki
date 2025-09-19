@@ -1261,15 +1261,21 @@ Suojattu-merkintä on mahdollista muokata asiakkaiden erämuokkauksen kautta.
 
 [37360](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=37360) Add ‘protected status’ as one of the things that can be updated via batch patron modification
 
-### Diff-sarake Muutosloki-työkaluun
+### Diff/Erot-sarake Muutosloki-työkaluun
 
-Muutosloki-työkaluun on lisätty uusi Diff-sarake, joka näyttää action_logs-taulun diff-sarakkeen sisällön. Sarakkeessa näkyy aikaisempi tieto (O) ja uusi tieto (N) arvoista, jotka muuttuivat. Kaikki toiminnot eivät vielä tallenna diff-tietoa, joten tämä näytetään vain silloin, kun arvo on tallennettu.
+Muutosloki-työkaluun on lisätty uusi Diff/Erot-sarake, joka näyttää action_logs-taulun diff-sarakkeen sisällön. Sarakkeessa näkyy aikaisempi tieto (O) ja uusi tieto (N) arvoista, jotka muuttuivat. Kaikki toiminnot eivät vielä tallenna diff-tietoa, joten tämä näytetään vain silloin, kun arvo on tallennettu.
+
+<img width="900" height="545" alt="Diff/Erot-sarake varausten muutoslokilla" src="https://github.com/user-attachments/assets/fa93cffc-55a0-446b-9de5-322c16281b04" />
 
 [39628](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39628) Display ‘diff’ in action logs
 
+### Käyttäjät ilman edit_catalogue -oikeutta eivät voi poistaa tietuetta niteiden poistossa eräajossa
 
+Käyttäjät ilman edit_catalogue -oikeutta ovat voineet aiemmin poistaa kuvailutietueen niteiden poistossa eräajossa, jos on valituna "Poista tietueet, jos kaikki niteet poistettu.". Tämä on nyt muutettu niin, että poistaminen ei onnistu ilman edit_catalogue-oikeutta.
 
-* [39848](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39848) Users without edit_catalogue permission can delete the record if no items remain from the batch item deletion tool (25.05.00)
+Tätä toimintoa on käytetty Koha-Suomen kirjastoissa kiertämään tarve antaa pelkkiä poistoja tekevilleä edit_catalogue-oikeus. Pohdittava kimpoissa, kuinka toimitaan jatkossa. Uudesta delete_biblio_records (tai vastaavan) lisäyksestä on [bugi](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35953), mutta se on Failed QA -tilassa.
+
+[39848](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39848) Users without edit_catalogue permission can delete the record if no items remain from the batch item deletion tool (25.05.00)
 
 ## Verkkopalvelut
 
