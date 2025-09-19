@@ -45,7 +45,7 @@ Tämä lisää uuden API endpointin, jolla pystyy listaamaan hankinnan tilauskor
 
 ### Toimittajien ylläpito-sivu toimimaan Vuella
 
-Hankinnassa toimittajien ylläpito-sivu on muutettu toimimaan [Vuella](https://fi.wikipedia.org/wiki/Vue.js). Tämä on ns. pellin alla oleva muutos, joten käytännössä muutos ei näy juurikaan käyttäjille.
+Hankinnassa toimittajien ylläpito-sivu on muutettu toimimaan [Vuella](https://fi.wikipedia.org/wiki/Vue.js). Toimittajat listataan nyt taulukkona, jossa on mukana kaikki Kohassa normaalit suodatus- ja järjestämisvaihtoehdot. Toimitajan tilauskoreihin pääsee klikkaamalla Tilauskori-sarakkeessa olevaa linkkiä.
 
 [Monday Minutes: Vendors](https://www.youtube.com/watch?v=ZkORsNYKgfU)
 
