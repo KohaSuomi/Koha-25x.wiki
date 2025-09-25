@@ -1,3 +1,7 @@
+# Tehdään seuraavat muutokset ennen versionvaihtoa:
+
+* Redusoidaan nextit tuotannosta (näin jatkossa, tällä kertaa nextit luotiin testien pohjalta)
+
 # Tehdään seuraavat muutokset versionvaihdon yhteydessä:
 
 Osa hankinta-moduulin toiminnallisuudesta on siirtynyt käyttämään Vue:ta. Tämän vuoksi toimittajat-sivun näkymään saaminen vaatii muutoksia Apachen asetuksiin. Tiedostoon koha-httpd.conf on lisättävä seuraavat rivit:
