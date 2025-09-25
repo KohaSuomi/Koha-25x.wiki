@@ -15,6 +15,8 @@ Osa hankinta-moduulin toiminnallisuudesta on siirtynyt käyttämään Vue:ta. T�
 
 # Työjärjestys
 
+* Työjärjestys on kirjattu ylös [tänne](https://github.com/KohaSuomi/koha-suomi-utility/blob/master/docs/principio.md#versiop%C3%A4ivitykset).
+
 # Cronit
 
 # Nexteiltä kopioitavat tiedot
