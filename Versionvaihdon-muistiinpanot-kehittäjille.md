@@ -21,3 +21,7 @@ Osa hankinta-moduulin toiminnallisuudesta on siirtynyt käyttämään Vue:ta. T�
 
 # Nexteiltä kopioitavat tiedot
 
+* next-kannoista kopioidaan tuotantoon:
+  * järjestelmäasetukset
+  * intranetJS-liitännäisten asetukset/määritykset
+
