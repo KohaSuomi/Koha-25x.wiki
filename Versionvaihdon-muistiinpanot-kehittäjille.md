@@ -12,6 +12,7 @@ Osa hankinta-moduulin toiminnallisuudesta on siirtynyt käyttämään Vue:ta. T�
 
 `RewriteRule ^/cgi-bin/koha/acquisition/vendors(.*)?$ /cgi-bin/koha/acqui/vendors.pl [PT]`
 
+Aja tämän jälkeen Apachen restart ja korefresh.
 
 # Työjärjestys
 
