@@ -98,6 +98,7 @@
 * language > StaffInterfaceLanguages
 * UseEmailReceipts > AutomaticEmailReceipts
 * BlockExpiredPatronOpacActions > asetuksessa oli aiemmin valittavana vain vaihtoehdot "Estä/Älä estä". Uudessa versiossa on valittava erikseen mitkä toiminnot estetään. Asetusta käytetään Finna-liitännäisessä. 
+* LocalHoldsPriority > asetuksessa oli aiemmin valittavana vain vaihtoehdot "Älä priorisoi/Priorisoi". Uudessa versiossa valittavan on vaihtoehdot "Älä priorisoi/Anna kirjastolle/Anna kirjastolle ja kirjastoryhmälle/Anna kirjastoryhmälle". 
 
 ## Poistuneet järjestelmäasetukset
 
