@@ -97,6 +97,7 @@
 
 * language > StaffInterfaceLanguages
 * UseEmailReceipts > AutomaticEmailReceipts
+* BlockExpiredPatronOpacActions > asetuksessa oli aiemmin valittavana vain vaihtoehdot "Estä/Älä estä". Uudessa versiossa on valittava erikseen mitkä toiminnot estetään. Asetusta käytetään Finna-liitännäisessä. 
 
 ## Poistuneet järjestelmäasetukset
 
