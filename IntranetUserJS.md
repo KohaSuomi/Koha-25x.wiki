@@ -8,6 +8,7 @@ Tämä on tullut osaksi Kohan omia toiminnallisuuksia. Jos useampi kuin yksi asi
 
 This improves adding a guarantee for a patron (+ Add guarantee). Where there is more than one patron category that can be a guarantee, the add guarantee button now includes a dropdown list of the categories. This removes the need to manually select the patron category on the patron add form – previously, if not changed, the first patron category in the list was selected by default.
 
+```
 /// ALKU ///
 /* Lisää huollettava monivalintanappi. Asiakastyyppien tunnisteet pitää tarkistaa ja muuttaa tarvittaessa kimpassa käytettäviin. */
 $(document).ready(function() {
@@ -37,3 +38,4 @@ $(document).ready(function() {
   }    
 });
 /// LOPPU ///
+```
