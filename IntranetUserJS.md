@@ -1,8 +1,8 @@
 ## Ei enää tarvita
 
-### Lisää huollettava -monivalintanappi
+### Lisää taattava -monivalintanappi
 
-Tämä on tullut osaksi Kohan omia toiminnallisuuksia. Jos useampi kuin yksi asiakastyyppi on määritetty "taattavaksi", tulee Lisää huollettava -nappiin alasvetovalikko, josta voi valita, minkä asiakastyypin huollettavaa halutaan lisätä.
+Tämä on tullut osaksi Kohan omia toiminnallisuuksia. Jos useampi kuin yksi asiakastyyppi on määritetty "taattavaksi", tulee Lisää taattava -nappiin alasvetovalikko, josta voi valita, minkä asiakastyypin huollettavaa halutaan lisätä.
 
 [38429](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38429) Ambiguous patron category when adding a new guarantee
 
