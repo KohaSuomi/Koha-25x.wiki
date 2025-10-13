@@ -588,9 +588,9 @@ Esim.
 
 ### Kutsumanimi-kenttä asiakastietoihin
 
-Asiakastietoihin on lisätty uusi kutsumanimi-kenttä.
+Asiakastietoihin on lisätty uusi kutsumanimi-kenttä - preferred_name.
 
-Kutsumanimi näytetään etunimen sijaan, jos kutsumanimi on tallennettu. Jos kutsumanimi-kentässä ei ole sisältöä, näytetään etunimi. Etunimi kopioidaan automaattisesti kutsumanimi-kenttään, jos se on tyhjä (vaikka kenttä olisi piilotettu).
+Kutsumanimi näytetään etunimen sijaan, jos kutsumanimi on tallennettu. Etunimi kopioidaan automaattisesti kutsumanimi-kenttään, jos se on tallennettaessa jätetty tyhjäksi (vaikka kenttä olisi piilotettu). Kohan eri näytöillä näytetään kutsumanimi-kentän tieto eli sitä ei voi käytännössä jättää tyhjäksi, jotta asiakkaan nimi näkyy oikein Kohan eri näytöillä.
 
 Jos viesteihin halutaan käyttää kutsumanimeä, pitää käyttää preferred_name-kenttää.
 
