@@ -586,6 +586,12 @@ Esim.
 
 ## Asiakkaat
 
+### Lisää taattava -nappiin valikko eri asiakastyypeistä
+
+Tämä muutos parantaa taattavan lisäämistä asiakkaalle (+ Lisää taattava). Jos taattavana voi olla useampi kuin yksi asiakastyyppi, Lisää taattava -painike sisältää nyt alasvetovalikon mahdollisista asiakastyypeistä. Tämä poistaa tarpeen valita asiakastyypin manuaalisesti asiakkaan lisäyslomakkeella – aiemmin, jos sitä ei muutettu, asiakastyyppi-alasvetovalikon ensimmäinen asiakastyyppi valittiin oletusarvoisesti.
+
+[38429](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38429) Ambiguous patron category when adding a new guarantee
+
 ### Kutsumanimi-kenttä asiakastietoihin
 
 Asiakastietoihin on lisätty uusi kutsumanimi-kenttä - preferred_name.
