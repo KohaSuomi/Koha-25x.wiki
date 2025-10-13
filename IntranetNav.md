@@ -1,7 +1,7 @@
 Bootstrap 5 -päivityksen myötä IntranetNav-järjestelmäasetuksen linkit eivät toimi oikein. Tässä on yksi toimiva esimerkki:
 
 ```
-<li class="nav-link"><a class="nav-item" href="https://siilinjarvenkirjasto.finna.fi" target="_finna">Siili-Finna</a></li>
+<li class="nav-item"><a class="nav-link" href="https://siilinjarvenkirjasto.finna.fi" target="_finna">Siili-Finna</a></li>
 
 <div class="dropdown">
   <button
