@@ -527,7 +527,7 @@ Copy to template -nappula
 
 ### Asiakkaan tilin vanhentumisilmoitus vieistiasetuksiin
 
-Tämä muutos lisää asiakkaan viestiasetuksiin vaihtoehdon "Asiakastili on vanhentunut". Jos MembershipExpiryDaysNotice-järjestelmäasetus on käytössä, aktivoidaan viestiasetus automaattisesti kaikille käyttäjille.
+Tämä muutos lisää asiakkaan viestiasetuksiin vaihtoehdon "Asiakastili on vanhentunut". Jos MembershipExpiryDaysNotice-järjestelmäasetus on käytössä, aktivoidaan viestiasetus automaattisesti kaikille vanhoille käyttäjille. Uutta asiakasta tehdessä valinta ei tule automaattisesti ellei sitä lisätä asiakastyypin oletusasetuksiin.
 
 <img width="544" height="414" alt="kuva" src="https://github.com/user-attachments/assets/0ed16fb6-aca6-4457-a49f-4966f28bc76e" />
 
