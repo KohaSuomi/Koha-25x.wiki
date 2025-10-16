@@ -43,6 +43,13 @@ background:  url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAfQAAAD6CAYAAABX
 #messages.circmessage span.circ-hlt { color:#cc0000; }
 ```
 
+#### Piilota Näkyy kuljetuskuitissa -vihjeet asiakkaan muokkauksessa
+
+```
+/* Piilota asiakkaan muokkauksessa Yhteystiedot-boksista Näkyy kuljetuskuitissa -vihjeet näkyvistä */ 
+fieldset#memberentry_contact.rows div.hint { display: none; }
+```
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
