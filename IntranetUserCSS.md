@@ -144,6 +144,14 @@ body#pat_statistics.pat ul.dropdown-menu li:nth-child(1) a.printslip { display: 
 #patron-privacyguarantor { display: none; }
 ```
 
+#### Piilota Ensisijainen yhteydenottotapa -valinta asiakkaan muokkauksesta
+
+```
+/* Piilota Ensisijainen yhteydenottotapa -valinta asiakkaan muokkauksesta */
+body#pat_memberentrygen.pat select#primary_contact_method.noEnterSubmit { display: none; }
+body#pat_memberentrygen.pat label[for="primary_contact_method"] { display: none; }
+```
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
