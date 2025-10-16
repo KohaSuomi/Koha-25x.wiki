@@ -50,6 +50,13 @@ background:  url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAfQAAAD6CAYAAABX
 fieldset#memberentry_contact.rows div.hint { display: none; }
 ```
 
+#### Piilota Tiedot-sivulta eri osioista Muokkaa-napit
+
+```
+/* Piilota asiakkaan tiedot -näytöltä osioiden muokkaa-napit. Jatkossa muokkaus onnistuu vain yläreunan Muokkaa-napista */
+body#pat_moremember a[href*="&step="] { display: none; }
+```
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
