@@ -37,9 +37,11 @@ background:  url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAfQAAAD6CAYAAABX
 
 #### Säädä Viesti asiakkaalle -viestin väriä
 
+```
 /* Säädä Viesti asiakkaalle -viestin väriä */
 #messages.circmessage span { color:#009900; font-weight: bold;}
 #messages.circmessage span.circ-hlt { color:#cc0000; }
+```
 
 ## Ei enää tarvita
 
