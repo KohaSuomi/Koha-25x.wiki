@@ -181,6 +181,13 @@ Muuttunut versioon 25. Aiempi versio piilotti vain Tiedot-sivulta.
 a#updatechild.dropdown-item { display: none; }
 ```
 
+#### Piilota Sähköposti-vaihtoehto Viestin lisäys-popupista
+
+```
+/* Piilota Sähköposti-vaihtoehto Viestin lisäys-popupista */
+div#add_message_form #message_type option[value='E'] { display:none; }
+```
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
