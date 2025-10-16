@@ -152,6 +152,14 @@ body#pat_memberentrygen.pat select#primary_contact_method.noEnterSubmit { displa
 body#pat_memberentrygen.pat label[for="primary_contact_method"] { display: none; }
 ```
 
+#### Noutomuistutuksen piilotus asiakkaan viestiasetuksista muokkauksessa ja tiedot-sivulla
+
+**Muuttunut versioon 25**, viestiasetustaulukon rivit ovat saaneet kaikki oman tunnisteen.
+
+```
+/* Noutomuistutuksen piilotus asiakkaan viestiasetuksista muokkauksessa ja tiedot-sivulla */
+tr#hold_reminder_message { display:none; }
+```
 ## Ei enää tarvita
 
 ### Asiakastiedot
