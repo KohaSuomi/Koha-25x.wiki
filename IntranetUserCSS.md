@@ -124,6 +124,18 @@ body#circ_circulation.circ a[href*="&step="] { display: none; }
 body#pat_moremember.pat ul.dropdown-menu li:nth-child(4) a#print_overdues { display: none; }
 body#circ_circulation.circ ul.dropdown-menu li:nth-child(4) a#print_overdues { display: none; }
 ```
+
+#### Piilota asiakastietojen tulosta-valikosta Asiakastietojen yhteenveto
+
+```
+/* Piilota asiakastietojen tulosta-valikosta Asiakastietojen yhteenveto */ 
+body#pat_moremember.pat ul.dropdown-menu li:nth-child(1) a.printslip {display: none}
+body#circ_circulation.circ ul.dropdown-menu li:nth-child(1) a.printslip { display: none; }
+body#pat_pay.pat ul.dropdown-menu li:nth-child(1) a.printslip { display: none; }
+body#pat_notices.pat ul.dropdown-menu li:nth-child(1) a.printslip { display: none; }
+body#pat_statistics.pat ul.dropdown-menu li:nth-child(1) a.printslip { display: none; }
+```
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
