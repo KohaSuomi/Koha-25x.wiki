@@ -218,6 +218,15 @@ body#pat_moremember.pat li#patron-flags-gonenoaddress { display:none; }
 body#pat_moremember.pat li#patron-flags-lostcard { display:none; }
 ```
 
+#### Lihavoi 'Tili on lukittu' huomautus asiakkaan tiedoissa
+
+Ilmoitukseen aiemmin liitetty lisäohje "Vaihda PIN-koodi" ei ole enää tarpeen. Katso Ei enää tarpeen -osio.
+
+```
+/* Lihavoi 'Tili on lukittu' huomautus asiakkaan tiedoissa */
+li.blocker.account_locked { font-weight: 700; }
+```
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
