@@ -94,6 +94,20 @@ div#patron-messaging-prefs td:nth-child(5) {
 }
 ```
 
+#### Piilota Poista myöhästymismaksut palautettaessa -täppä
+
+```
+/* Asiakkaan tiedot -sivulla lainat-taulu */
+/* Piilota Poista myöhästymismaksut palautettaessa -täppä */
+#pat_moremember #issues-table label[for="exemptfine"] { display:none; }
+#pat_moremember #issues-table input#exemptfine { display:none; }
+
+/* Lainaus-sivulla Asiakkaan lainat-taulu */
+/* Piilota Poista myöhästymismaksut palautettaessa -täppä */
+#circ_circulation #issues-table label[for="exemptfine"] { display:none; }
+#circ_circulation #issues-table input#exemptfine { display:none; }
+```
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
