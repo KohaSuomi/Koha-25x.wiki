@@ -210,6 +210,14 @@ body#pat_memberentrygen.modal-open form fieldset.brief ol li:nth-child(4),
 body#pat_memberentrygen.modal-open form fieldset.brief ol li:nth-child(5) { display: none; }
 ```
 
+#### Piilota Väärä osoite ja Kortti kadonnut -rivit asiakkaan Tiedot-sivulta oikealta Kirjastotiedot-laatikosta
+
+```
+/* Piilota Väärä osoite ja Kortti kadonnut -rivit asiakkaan Tiedot-sivulta oikealta Kirjastotiedot-laatikosta */
+body#pat_moremember.pat li#patron-flags-gonenoaddress { display:none; }
+body#pat_moremember.pat li#patron-flags-lostcard { display:none; }
+```
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
