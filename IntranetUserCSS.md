@@ -172,6 +172,15 @@ body#pat_memberentrygen.pat label[for="primary_contact_method"] { display: none;
 /* Noutomuistutuksen piilotus asiakkaan viestiasetuksista muokkauksessa ja tiedot-sivulla */
 tr#hold_reminder_message { display:none; }
 ```
+#### Piilota asiakastietojen Muita toimintoja -valikosta Päivitä lapsi aikuiseksi
+
+Muuttunut versioon 25. Aiempi versio piilotti vain Tiedot-sivulta.
+
+```
+/* Piilota asiakastietojen Muita toimintoja -valikosta Päivitä lapsi aikuiseksi */ 
+a#updatechild.dropdown-item { display: none; }
+```
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
