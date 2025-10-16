@@ -525,7 +525,7 @@ Copy to template -nappula
 
 [36815](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36815) Add the option to ‘Reset to default’ in the notices editor
 
-### Asiakkaan tilin vanhentumisilmoitus vieistiasetuksiin
+### Asiakkaan tilin vanhentumisilmoitus viestiasetuksiin
 
 Tämä muutos lisää asiakkaan viestiasetuksiin vaihtoehdon "Asiakastili on vanhentunut". Jos MembershipExpiryDaysNotice-järjestelmäasetus on käytössä, aktivoidaan viestiasetus automaattisesti kaikille vanhoille käyttäjille. Uutta asiakasta tehdessä valinta ei tule automaattisesti ellei sitä lisätä asiakastyypin oletusasetuksiin.
 
