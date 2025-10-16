@@ -244,6 +244,13 @@ li.blocker.account_locked { font-weight: 700; }
 body#pat_moremember.pat span.age_years { display: none; }
 ```
 
+#### Piilota Bookings/Käyttövaraukset -välilehti lainauksessa/tiedot-sivulla
+
+```
+/* Piilota Bookings/Käyttövaraukset -välilehti lainauksessa/tiedot-sivulla */
+a#bookings-tab { display: none; }
+```
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
