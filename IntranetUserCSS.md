@@ -127,6 +127,16 @@ div#patron-messaging-prefs td:nth-child(5) {
 body#circ_circulation.circ a[href*="&step="] { display: none; }
 ```
 
+#### Piilota Näytä aina lainat reaaliaikaisesti -täppä
+
+```
+/* Piilota Näytä aina lainat reaaliaikaisesti / Always show checkouts immediately -täppä. Piilottaa sekä lainaus- että tiedot-näytöltä. */
+body#circ_circulation.circ input#issues-table-load-immediately { display: none; }
+body#circ_circulation.circ label[for="issues-table-load-immediately"] { display: none; }
+body#pat_moremember.pat input#issues-table-load-immediately { display: none; }
+body#pat_moremember.pat label[for="issues-table-load-immediately"] { display: none; }
+```
+
 ### Asiakastiedot, vapaaehtoiset
 
 #### Piilota asiakastietojen tulosta-valikosta Tulosta erääntyneet
