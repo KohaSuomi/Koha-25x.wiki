@@ -5,7 +5,6 @@
 Kimpan logo näkyville kirjautumissivulle ja vasempaan yläreunaan. Näissä esimerkeissä on Siilinjärven logo.
 
 ```
-
 /*LOGOT*/
 
 /* Lisää kimpan logo kirjautumis-sivulle */
@@ -33,4 +32,27 @@ background:  url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAfQAAAD6CAYAAABX
     display:none;
 }
 ```
+
+### Asiakastiedot
+
+#### Säädä Viesti asiakkaalle -viestin väriä
+
+/* Säädä Viesti asiakkaalle -viestin väriä */
+#messages.circmessage span { color:#009900; font-weight: bold;}
+#messages.circmessage span.circ-hlt { color:#cc0000; }
+
 ## Ei enää tarvita
+
+### Asiakastiedot
+
+#### Piilota Alternative contact / Vaihtoehtoinen yhteys -osio ja Alternate address/ Vaihtoehtoinen osoite -osio
+
+Näitä ei tarvita, kunhan merkitsee BorrowerUnwantedField-järjestelmäasetukseen Vaihtoehtoinen yhteys ja Vaihtoehtoinen osoite -alkuiset tiedot piilotetuksi.
+
+/* Piilota Tiedot-sivulla Alternative contact / Vaihtoehtoinen yhteys -osio */ 
+#patron-alternative-contact,
+#patron-alternative-contact + div { display:none; }
+
+/* Piilota asiakkaan tiedot -sivulta Alternate address/ Vaihtoehtoinen osoite -osio */
+#patron-alternate-address,
+#patron-alternate-address + div { display:none; }
