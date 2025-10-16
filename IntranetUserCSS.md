@@ -63,6 +63,15 @@ body#pat_moremember a[href*="&step="] { display: none; }
 body#pat_memberentrygen.pat fieldset#non_patron_guarantor.rows { display:none; }
 ```
 
+#### Piilota ennakkoilmoituksen valinnasta 0 päivän keston
+
+Jos ennakkoilmoituksen lähetysajankohdaksi on valittu 0 päivää, niin viesti ei lähde ollenkaan.
+
+```
+/* Piilota ennakkoilmoituksen valinnasta 0 päivän keston. Käy lisäksi valitsemassa asiakastyyppien ylläpidossa asiakastyyppien viestiasetuksiin jotain muuta kuin 0 oletukseksi. Valinta tehtävä kaikille asiakastyypeille erikseen. */
+body#pat_memberentrygen.pat fieldset#memberentry_messaging_prefs.rows option[value='0'] { display:none; }
+```
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
