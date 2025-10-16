@@ -63,9 +63,21 @@ body#pat_moremember a[href*="&step="] { display: none; }
 body#pat_memberentrygen.pat fieldset#non_patron_guarantor.rows { display:none; }
 ```
 
-#### Piilota ennakkoilmoituksen valinnasta 0 päivän keston
+#### Piilota asiakkaan viestiasetuksista ennakkoilmoituksen viive-arvoista arvot 0 ja 8-30
 
 Jos ennakkoilmoituksen lähetysajankohdaksi on valittu 0 päivää, niin viesti ei lähde ollenkaan.
+
+```
+/* Asiakkaan viestiasetukset, ennakkoilmoituksen viive-vaihtoehdoista arvot 0 ja 8-30 piiloon */
+body#pat_memberentrygen.pat [name="2-DAYS"] :is([value='0'], [value='8'], [value='9'], [value='10'],
+ [value='11'], [value='12'], [value='13'], [value='14'], [value='15'], [value='16'], [value='17'], [value='18'], [value='19'], [value='20'],
+ [value='21'], [value='22'], [value='23'], [value='24'], [value='25'], [value='26'], [value='27'], [value='28'], [value='29'], [value='30']) { display:none; }
+```
+
+
+#### Piilota ennakkoilmoituksen valinnasta 0 päivän keston
+
+Tätä ei tarvita, jos edellinen rimpsu on käytössä. Jos ennakkoilmoituksen lähetysajankohdaksi on valittu 0 päivää, niin viesti ei lähde ollenkaan.
 
 ```
 /* Piilota ennakkoilmoituksen valinnasta 0 päivän keston. Käy lisäksi valitsemassa asiakastyyppien ylläpidossa asiakastyyppien viestiasetuksiin jotain muuta kuin 0 oletukseksi. Valinta tehtävä kaikille asiakastyypeille erikseen. */
