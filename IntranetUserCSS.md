@@ -159,3 +159,10 @@ Näitä ei tarvita, kunhan merkitsee BorrowerUnwantedField-järjestelmäasetukse
 /* Piilota asiakkaan tiedot -sivulta Alternate address/ Vaihtoehtoinen osoite -osio */
 #patron-alternate-address,
 #patron-alternate-address + div { display:none; }
+
+#### Piilota kirjautumistunnusosio asiakaslomakkeelta
+
+Salasana vanhenee -kenttä menee piiloon superlibrarian-oikeuksia vähäisemmillä käyttäjäoikeuksilla, kun se on määritetty BorrowerUnwantedFields-asetuksella piiloon. Tätä css-piilotusta ei enää tarvita, koska kentän näkyminen superlibrarian-oikeuksilla oleville ei haittaa.
+
+/* Piilota kirjautumistunnusosio asiakaslomakkeelta */ /* Toimii 16.5.2022 MLI */ /* BorrowerUnwantedFields-asetuksella saa userid:n ja passwordin piiloon, mutta ei Salasana vanhenee -kenttää. */
+body#pat_memberentrygen.pat #memberentry_userid.rows { display:none; }
