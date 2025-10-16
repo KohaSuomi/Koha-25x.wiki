@@ -195,6 +195,13 @@ div#add_message_form #message_type option[value='E'] { display:none; }
 #guarantees_finesandcharges-tab { display: none; }
 ```
 
+#### Piilota taattavien maksut Tiedot-sivun Taattavat-osiosta
+
+```
+/* Piilota taattavien maksut Tiedot-sivun Taattavat-osiosta */
+#pat_moremember li.guarantees-fines { display: none; }
+```
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
