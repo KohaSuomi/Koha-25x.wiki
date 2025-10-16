@@ -202,6 +202,14 @@ div#add_message_form #message_type option[value='E'] { display:none; }
 #pat_moremember li.guarantees-fines { display: none; }
 ```
 
+#### Piilota Lajittelu 1 & 2 -laatikot Takaajan haku -modaalissa
+
+```
+/* Piilota Lajittelu 1 & 2 -laatikot Takaajan haku -modaalissa. */
+body#pat_memberentrygen.modal-open form fieldset.brief ol li:nth-child(4),
+body#pat_memberentrygen.modal-open form fieldset.brief ol li:nth-child(5) { display: none; }
+```
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
