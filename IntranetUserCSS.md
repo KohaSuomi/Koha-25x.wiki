@@ -240,3 +240,31 @@ Salasana vanhenee -kenttä menee piiloon superlibrarian-oikeuksia vähäisemmill
 
 /* Piilota kirjautumistunnusosio asiakaslomakkeelta */ /* Toimii 16.5.2022 MLI */ /* BorrowerUnwantedFields-asetuksella saa userid:n ja passwordin piiloon, mutta ei Salasana vanhenee -kenttää. */
 body#pat_memberentrygen.pat #memberentry_userid.rows { display:none; }
+
+#### Lisää Tili on lukittu -tekstin perään ohjeistusta
+
+Näitä ei enää tarvita, koska versioon 25.05 on lisätty Huomio-laatikkoon tieto lukituksen syystä ja ohje, mitä pitää tehdä. Esim. "Lukittu: Tili on lukittu (johtuen x epäonnistuneesta kirjautumisyrityksestä) Vaihda salasana"
+
+/* Lisää käyttäjille ohjeeksi Asiakkaan infoboksiin Tili on lukittu ja Tili on lukittu hallinnollisesti-tekstin perään ": Vaihda PIN-koodi" */
+html[lang='fi-FI'] >
+body li.blocker.account_locked:after, html[lang="fi-FI"] >
+body li.blocker.account_admin_locked:after {
+  content: ": Vaihda PIN-koodi";
+  color:#990000;
+  }
+
+/* Lisää käyttäjille ohjeeksi Asiakkaan infoboksiin Ditt konto är låst -tekstin perään ": Ändra PIN-koden" */
+html[lang='sv-SE'] >
+body li.blocker.account_locked:after, html[lang="fi-FI"] >
+body li.blocker.account_admin_locked:after {
+  content: ": Ändra PIN-koden";
+  color:#990000;
+  }
+
+/* Lisää käyttäjille ohjeeksi Asiakkaan infoboksiin Account has been locked -tekstin perään ": Change PIN code" */
+html[lang='en'] >
+body li.blocker.account_locked:after, html[lang="fi-FI"] >
+body li.blocker.account_admin_locked:after {
+  content: ": Change PIN code";
+  color:#990000;
+  }
