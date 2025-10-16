@@ -108,6 +108,13 @@ div#patron-messaging-prefs td:nth-child(5) {
 #circ_circulation #issues-table input#exemptfine { display:none; }
 ```
 
+#### Piilota asiakkaan Lainaus-sivulla Muokkaa-nappi Kortti kadonnut -ilmoituksen perästä
+
+```
+/* Piilota asiakkaan Lainaus-sivulla Muokkaa-nappi Kortti kadonnut -ilmoituksen perästä, koska tietoja ei voi sitä kautta tallentaa sotu-avaimen tarkistuksen vuoksi */
+body#circ_circulation.circ a[href*="&step="] { display: none; }
+```
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
