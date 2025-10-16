@@ -136,6 +136,14 @@ body#pat_notices.pat ul.dropdown-menu li:nth-child(1) a.printslip { display: non
 body#pat_statistics.pat ul.dropdown-menu li:nth-child(1) a.printslip { display: none; }
 ```
 
+#### Piilota Näytä takaajalle lainat ja Näytä takaajalle maksut -tiedot asiakkaan Tiedot-sivulta
+
+```
+/* Piilota Näytä takaajalle lainat ja Näytä takaajalle maksut -tiedot asiakkaan Tiedot-sivulta */
+#patron-privacyguarantor + li { display: none; }
+#patron-privacyguarantor { display: none; }
+```
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
