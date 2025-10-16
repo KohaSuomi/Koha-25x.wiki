@@ -82,6 +82,18 @@ form[action="/cgi-bin/koha/members/member-password.pl"] ol li:nth-child(1) {
 }
 ```
 
+#### Piilota Kooste-sarake Kohan viestiasetustaulusta Tiedot-sivulla ja asiakkaan muokkauksessa
+
+```
+/* Piilota Kooste-sarake Kohan viestiasetustaulusta Tiedot-sivulla ja asiakkaan muokkauksessa. */
+fieldset#memberentry_messaging_prefs th:nth-child(5),
+fieldset#memberentry_messaging_prefs td:nth-child(5),
+div#patron-messaging-prefs th:nth-child(5),
+div#patron-messaging-prefs td:nth-child(5) {
+  display:none;
+}
+```
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
