@@ -227,6 +227,13 @@ Ilmoitukseen aiemmin liitetty lisäohje "Vaihda PIN-koodi" ei ole enää tarpeen
 li.blocker.account_locked { font-weight: 700; }
 ```
 
+#### Piilota asiakkaan ikä tiedot-näytöllä
+
+```
+/* Piilota asiakkaan ikä tiedot-näytöllä */
+body#pat_moremember.pat span.age_years { display: none; }
+```
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
