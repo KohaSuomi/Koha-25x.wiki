@@ -33,7 +33,7 @@ background:  url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAfQAAAD6CAYAAABX
 }
 ```
 
-### Asiakastiedot
+### Asiakastiedot, suositeltavat
 
 #### Säädä Viesti asiakkaalle -viestin väriä
 
@@ -115,6 +115,15 @@ div#patron-messaging-prefs td:nth-child(5) {
 body#circ_circulation.circ a[href*="&step="] { display: none; }
 ```
 
+### Asiakastiedot, vapaaehtoiset
+
+#### Piilota asiakastietojen tulosta-valikosta Tulosta erääntyneet
+
+```
+/* Piilota asiakastietojen tulosta-valikosta Tulosta erääntyneet */ 
+body#pat_moremember.pat ul.dropdown-menu li:nth-child(4) a#print_overdues { display: none; }
+body#circ_circulation.circ ul.dropdown-menu li:nth-child(4) a#print_overdues { display: none; }
+```
 ## Ei enää tarvita
 
 ### Asiakastiedot
