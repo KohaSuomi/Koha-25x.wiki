@@ -251,6 +251,16 @@ body#pat_moremember.pat span.age_years { display: none; }
 a#bookings-tab { display: none; }
 ```
 
+#### Piilota Tarkasta edelliset lainat -kohta asiakkaan muokkauksesta
+
+BorrowerUnwantedFields-asetus ei piilota tätä, vaikka siellä on siihen vaihtoehto.
+
+```
+/* Piilota Tarkasta edelliset lainat -kohta asiakkaan muokkauksesta */
+body#pat_memberentrygen.pat label[for="checkprevcheckout"] { display:none; }
+body#pat_memberentrygen.pat select#checkprevcheckout { display:none; }
+```
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
