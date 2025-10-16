@@ -188,6 +188,13 @@ a#updatechild.dropdown-item { display: none; }
 div#add_message_form #message_type option[value='E'] { display:none; }
 ```
 
+#### Piilota Taattavien maksut -välilehti asiakkaan Tiedot-välilehdellä
+
+```
+/* Piilota Taattavien maksut -välilehti asiakkaan Tiedot-välilehdellä. */
+#guarantees_finesandcharges-tab { display: none; }
+```
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
