@@ -56,6 +56,12 @@ fieldset#memberentry_contact.rows div.hint { display: none; }
 /* Piilota asiakkaan tiedot -näytöltä osioiden muokkaa-napit. Jatkossa muokkaus onnistuu vain yläreunan Muokkaa-napista */
 body#pat_moremember a[href*="&step="] { display: none; }
 ```
+#### Piilota Ei asiakas -takaaja -osio asiakkaan muokkauksesta
+
+```
+/* Piilota Ei asiakas -takaaja -kohta asiakkaan muokkauksesta */
+body#pat_memberentrygen.pat fieldset#non_patron_guarantor.rows { display:none; }
+```
 
 ## Ei enää tarvita
 
