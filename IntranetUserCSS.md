@@ -72,6 +72,16 @@ Jos ennakkoilmoituksen lähetysajankohdaksi on valittu 0 päivää, niin viesti 
 body#pat_memberentrygen.pat fieldset#memberentry_messaging_prefs.rows option[value='0'] { display:none; }
 ```
 
+#### Käyttäjänimi-kentän piilotus salasananvaihto-sivulla
+
+```
+/*Käyttäjänimi-kentän piilotus salasananvaihto-sivulla*/
+/* /cgi-bin/koha/members/member-password.pl?member=?????? */
+form[action="/cgi-bin/koha/members/member-password.pl"] ol li:nth-child(1) {
+  display: none;
+}
+```
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
