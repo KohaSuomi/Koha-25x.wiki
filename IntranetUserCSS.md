@@ -409,6 +409,8 @@ div#header_search div#patron_search_panel div.form-extra-content select#searchfi
 
 Piilota Lainaus ja palautus -osion etusivulta Uusinta-nappi. Toiminto ei noudata laina- ja maksusääntöjä, eikä ota huomioon varauksia, joten sitä ei kannata käyttää.
 
+Huomaa, että tästä on myös vapaaehtoisissa versio, joka piilottaa Uusinta-linkin vasemman reunan navigaatiopalkista, joka on käytössä osalla kimpoista.
+
 ```
 /* Piilota uusinta-nappi lainaus- ja palautus -näkymässä */
 body#circ_circulation-home a[href="/cgi-bin/koha/circ/renew.pl"] {
@@ -458,6 +460,14 @@ a.circ-button[href="/cgi-bin/koha/circ/view_holdsqueue.pl"] { display: none;}
 
 /* Piilota Varausjono-linkki Lainaus ja palautus -sivupalkista, jos valikko on käytössä */
 div.circ-nav-menu a[href="/cgi-bin/koha/circ/view_holdsqueue.pl"] {display: none;}
+```
+#### Piilota Uusinta-linkki Lainaus ja palautus -sivun vasemman reunan valikosta
+
+Muuttunut versioon 25.
+
+```
+/* Uusinta-linkin piilotus Lainaus ja palautus -osion vasemman reunan valikosta */
+div.circ-nav-menu a[href*="/cgi-bin/koha/circ/renew.pl"] { display: none; }
 ```
 
 ## Ei enää tarvita
