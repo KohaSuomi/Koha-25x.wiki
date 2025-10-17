@@ -416,6 +416,19 @@ display: none;
 }
 ```
 
+### Lainaus ja palautus, vapaaehtoiset
+
+#### Piilota Myöhässä olevat -raportti Lainaus ja palautus -sivulta
+
+Piilottaa Lainaus ja palautus -sivulta Myöhässä olevat -raportin. Huom! Raportti on tarpeellinen, mikäli käytössä on Kohan kaukolaina-moduuli. Toinen huom! Raportin ajaminen vaatii erillisen käyttäjäoikeuden, joten se ei näy kaikille, vaikka sitä ei piilotettaisi.
+
+```
+/* Piilota Myöhässä olevat -raportti Lainaus ja palautus -sivulta */
+body#circ_circulation-home.circ a[href*="/cgi-bin/koha/circ/overdue.pl"] {
+display: none;
+}
+```
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
