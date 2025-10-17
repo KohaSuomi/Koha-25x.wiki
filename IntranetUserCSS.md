@@ -358,6 +358,16 @@ body#pat_member.pat div.browse a {
 }
 ```
 
+#### Säädä Selaa sukunimen mukaan -kohdan kirjaimien taustaväri toiseksi, kun hiiri viedään kirjaimen kohdalle
+
+```
+/* Säädä Selaa sukunimen mukaan -kohdan kirjaimien taustaväri toiseksi, kun hiiri viedään kirjaimen kohdalle */
+#pcard_members_search .browse a:hover,
+#pat_member .browse a:hover {
+  background-color: #f3f4f4;
+}
+```
+
 ### Asiakkaat-sivu, vapaaehtoiset
 
 
