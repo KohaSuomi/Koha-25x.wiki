@@ -418,6 +418,16 @@ display: none;
 }
 ```
 
+#### Piilota Noudettavissa olevat varaukset -raportilta Varaukset, joiden noutoaika on umpeutunut -välilehti
+
+Välilehdelle ei käytännössä tule mitään, koska meillä on käytössä ajastettu ajo, joka poistaa vanhentuneet varaukset öisin.
+
+```
+/* Piilota Noudettavissa olevat varaukset -raportilta Varaukset, joiden noutoaika on umpeutunut -välilehti */
+body#circ_waitingreserves.circ a#holdsover-tab { display: none; }
+```
+
+
 ### Lainaus ja palautus, vapaaehtoiset
 
 #### Piilota Myöhässä olevat -raportti Lainaus ja palautus -sivulta
