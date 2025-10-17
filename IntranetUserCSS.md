@@ -368,6 +368,15 @@ body#pat_member.pat div.browse a {
 }
 ```
 
+#### Piilota asiakashaun "Kaikki"-vaihtoehto
+
+Muuttunut versioon 25.
+
+```
+/* Piilota asiakashaun "Kaikki"-vaihtoehto*/
+[name="memberresultst_length"] option[value="-1"] { display: none; }
+```
+
 ### Asiakkaat-sivu, vapaaehtoiset
 
 
