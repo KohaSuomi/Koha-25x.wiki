@@ -1,5 +1,7 @@
 ## Toimivaksi testatut
 
+Muuttuneisiin rimpsuihin on lisätty huomautus "Muuttunut versioon 25".
+
 ### Kimpan logo
 
 Kimpan logo näkyville kirjautumissivulle ja vasempaan yläreunaan. Näissä esimerkeissä on Siilinjärven logo.
