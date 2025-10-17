@@ -438,6 +438,16 @@ display: none;
 }
 ```
 
+#### Piilota Myöhässä-osio Lainaus ja palautus -sivuvalikosta
+
+Muuttunut versioon 25.
+
+```
+/* Piilota Myöhässä-osio Lainaus ja palautus -sivuvalikosta */
+div.circ-nav-menu h5:nth-of-type(4),
+div.circ-nav-menu a[href="/cgi-bin/koha/circ/overdue.pl"],
+div.circ-nav-menu a[href="/cgi-bin/koha/circ/branchoverdues.pl"] { display: none; }
+```
 
 ## Ei enää tarvita
 
