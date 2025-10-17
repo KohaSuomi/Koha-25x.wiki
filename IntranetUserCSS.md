@@ -141,21 +141,20 @@ body#pat_moremember.pat label[for="issues-table-load-immediately"] { display: no
 
 #### Piilota asiakastietojen tulosta-valikosta Tulosta erääntyneet
 
+Muuttunut vähän versioon 25. Vanhakin toimii, mutta tämä on lyhyempi.
 ```
 /* Piilota asiakastietojen tulosta-valikosta Tulosta erääntyneet */ 
-body#pat_moremember.pat ul.dropdown-menu li:nth-child(4) a#print_overdues { display: none; }
-body#circ_circulation.circ ul.dropdown-menu li:nth-child(4) a#print_overdues { display: none; }
+body#pat_moremember.pat ul.dropdown-menu a#print_overdues { display: none; }
+body#circ_circulation.circ ul.dropdown-menu a#print_overdues { display: none; }
 ```
 
 #### Piilota asiakastietojen tulosta-valikosta Asiakastietojen yhteenveto
 
+Muuttunut versioon 25. Vanhakin toimii, mutta tämä on tarkempi ja lyhyempi.
 ```
 /* Piilota asiakastietojen tulosta-valikosta Asiakastietojen yhteenveto */ 
-body#pat_moremember.pat ul.dropdown-menu li:nth-child(1) a.printslip {display: none}
-body#circ_circulation.circ ul.dropdown-menu li:nth-child(1) a.printslip { display: none; }
-body#pat_pay.pat ul.dropdown-menu li:nth-child(1) a.printslip { display: none; }
-body#pat_notices.pat ul.dropdown-menu li:nth-child(1) a.printslip { display: none; }
-body#pat_statistics.pat ul.dropdown-menu li:nth-child(1) a.printslip { display: none; }
+body#pat_moremember.pat ul.dropdown-menu [data-code="printsummary"] { display: none }
+body#circ_circulation.circ ul.dropdown-menu [data-code="printsummary"] { display: none }
 ```
 
 #### Piilota Näytä takaajalle lainat ja Näytä takaajalle maksut -tiedot asiakkaan Tiedot-sivulta
