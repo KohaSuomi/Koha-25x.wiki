@@ -282,6 +282,14 @@ Tekstiviesti-numero kopioidaan automaattisesti Matkapuhelin-kentästä ja Teksti
 body#pat_memberentrygen.pat #memberentry_messaging_prefs p { display:none; }
 ```
 
+#### Varaustunnisteen ja sotuavaimen kenttien korkeus yhdeksi riviksi
+
+```
+/* Varaustunnisteen ja sotuavaimen kenttien korkeus yhdeksi riviksi. Tarkista, että attribuuttien arvot vastaavat oman kimpan arvoja. */
+#patron_attr_2 { height: 2em; }
+#patron_attr_3 { height: 2em; }
+```
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
