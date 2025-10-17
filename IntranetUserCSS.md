@@ -323,7 +323,17 @@ body#circ_circulation.circ button#CheckinChecked.btn.btn-default { display: none
 body#pat_moremember.pat button#CheckinChecked.btn.btn-default { display: none; }
 ```
 
+#### Levennä otsikkokenttiä asiakkaan muokkauksessa
 
+Tämä on muuttunut versioon 25. Entinenkin toimii, mutta tähän on lisätty myös kenttien alla olevien vihjeiden siirto enemmän oikealle.
+
+Tästä on myös versio, jossa kaikkialla Kohassa levennetään otsikkokenttiä. Jos se on käytössä, ei tätä tarvita.
+
+```
+/* Levennä otsikkokenttiä asiakkaan muokkauksessa */
+body#pat_memberentrygen fieldset.rows label { width: 13rem; }
+body#pat_memberentrygen div.hint { margin-left: 14rem; }
+```
 
 
 ## Ei enää tarvita
