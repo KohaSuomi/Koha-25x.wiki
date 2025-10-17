@@ -448,6 +448,17 @@ div.circ-nav-menu h5:nth-of-type(4),
 div.circ-nav-menu a[href="/cgi-bin/koha/circ/overdue.pl"],
 div.circ-nav-menu a[href="/cgi-bin/koha/circ/branchoverdues.pl"] { display: none; }
 ```
+#### Piilota Varausjono-linkki Lainaus ja palautus -sivulta ja vasemman reunan valikosta
+
+Muuttunut versioon 25.
+
+```
+/* Piilota Varausjono-linkki Lainaus ja palautus -sivulla */
+a.circ-button[href="/cgi-bin/koha/circ/view_holdsqueue.pl"] { display: none;}
+
+/* Piilota Varausjono-linkki Lainaus ja palautus -sivupalkista, jos valikko on käytössä */
+div.circ-nav-menu a[href="/cgi-bin/koha/circ/view_holdsqueue.pl"] {display: none;}
+```
 
 ## Ei enää tarvita
 
