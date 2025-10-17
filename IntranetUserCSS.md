@@ -306,6 +306,17 @@ Kun nidepakettiasetukset laittaa päälle, tulee Nextillä näkyviin turhaan kai
 a#return-claims-tab { display:none; }
 ```
 
+#### Piilota Palauta valitut niteet -nappula asiakkaan lainat -taulussa
+
+Jos Palauta-sarake on piilossa, kannattaa myös Palauta valitut niteet -nappula piilottaa.
+
+```
+/* Piilota Palauta valitut niteet -nappula asiakkaan lainat -taulussa */
+body#circ_circulation.circ button#CheckinChecked.btn.btn-default { display: none; }
+body#pat_moremember.pat button#CheckinChecked.btn.btn-default { display: none; }
+```
+
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
