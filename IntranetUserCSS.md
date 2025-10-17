@@ -335,6 +335,14 @@ body#pat_memberentrygen fieldset.rows label { width: 13rem; }
 body#pat_memberentrygen div.hint { margin-left: 14rem; }
 ```
 
+#### Asiakasmääre lihavoiduksi asiakkaan yhteenveto-osioon
+
+Tällä saa lihavoitua asiakkaan tiedoissa vasemman reunan infolaatikossa / yhteenveto-osiossa ensimmäisen asiakasmääreen, joka ainakin henkilöasiakkailla (aikuiset ja lapset) todennäköisesti on kaikilla varaustunnus, eli perimmäisenä tarpeena oli lihavoida asiakkaan varaustunnus. Muilla asiakastyypeillä lihavoiduksi voi tulla jokin muukin asiakasmääre.
+
+```
+/* Asiakasmääre lihavoiduksi asiakkaan yhteenveto-osioon */
+li.patronattribute:nth-child(1) { font-weight: bold; }
+```
 
 ## Ei enää tarvita
 
