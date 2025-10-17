@@ -259,6 +259,12 @@ BorrowerUnwantedFields-asetus ei piilota tätä, vaikka siellä on siihen vaihto
 body#pat_memberentrygen.pat label[for="checkprevcheckout"] { display:none; }
 body#pat_memberentrygen.pat select#checkprevcheckout { display:none; }
 ```
+#### Piilota Muut määreet ja tunnukset -kohta asiakkaan muokkauksesta
+
+```
+/* Piilota Muut määreet ja tunnukset -kohta asiakkaan muokkauksesta. Tämä voi olla tarpeen, jos kaikki määreet on siirretty toiseen kohtaan lomaketta. Huomioi, että jotkin määreet saatetaan näyttää vain tietyillä asiakastyypeillä, jolloin piilotusta ei voi tehdä. */
+body#pat_memberentrygen.pat fieldset#memberentry_patron_attributes.rows { display:none; }
+```
 
 ## Ei enää tarvita
 
