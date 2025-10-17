@@ -197,6 +197,13 @@ a#updatechild.dropdown-item { display: none; }
 div#add_message_form #message_type option[value='E'] { display:none; }
 ```
 
+#### Piilota Verkkokirjasto-vaihtoehto Viestin lisäys-popupista
+
+```
+/* Piilota Verkkokirjasto-vaihtoehto Viestin lisäys-popupista */
+div#add_message_form #message_type option[value='B'] { display:none; }
+```
+
 #### Piilota Taattavien maksut -välilehti asiakkaan Tiedot-välilehdellä
 
 ```
