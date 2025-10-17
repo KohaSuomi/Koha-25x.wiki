@@ -273,6 +273,15 @@ body#pat_memberentrygen.pat select#checkprevcheckout { display:none; }
 body#pat_memberentrygen.pat fieldset#memberentry_patron_attributes.rows { display:none; }
 ```
 
+#### Piilota Tekstiviesti numeroon -kenttä Asiakkaan viestiasetuksista asiakkaan muokkauksessa
+
+Tekstiviesti-numero kopioidaan automaattisesti Matkapuhelin-kentästä ja Tekstiviesti numeroon -kenttä lisäksi epäaktivoidaan, jolloin käyttäjät eivät voi sitä muokata. Halutessaan kimppa voi piilottaa Tekstiviesti numeroon -kentän.
+
+```
+/* Piilota Tekstiviesti numeroon -kenttä Asiakkaan viestiasetuksista asiakkaan muokkauksessa */
+body#pat_memberentrygen.pat #memberentry_messaging_prefs p { display:none; }
+```
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
