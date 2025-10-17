@@ -290,6 +290,13 @@ body#pat_memberentrygen.pat #memberentry_messaging_prefs p { display:none; }
 #patron_attr_3 { height: 2em; }
 ```
 
+#### Piilota Perheenjäsenten lainat -välilehti
+
+```
+/* Piilota Perheenjäsenten lainat -välilehti */
+#relatives-issues-tab { display: none; }
+```
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
