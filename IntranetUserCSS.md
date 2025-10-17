@@ -379,6 +379,15 @@ Muuttunut versioon 25.
 [name="memberresultst_length"] option[value="-1"] { display: none; }
 ```
 
+#### Piilota Asiakkaan pikalisäys -nappi
+
+Rimpsu piilottaa Asiakkaan pikalisäys -painikkeen. Kyseisellä lomakkeella ei ole kaikkia tarvittavia kenttiä näkyvissä, joten se on ainakin osalle kimpoista turha.
+
+```
+/* Piilota Asiakkaan pikalisäys -nappi */
+body#pat_member.pat div#quick-add-new-patron-button.btn-group { display: none; }
+```
+
 ### Asiakkaat-sivu, vapaaehtoiset
 
 
