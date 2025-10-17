@@ -91,7 +91,8 @@
 * TransfersLog
   * Don't log / Log  item transfers. 
 * FacetSortingLocale
-  * Järjestä fasettien nimet käyttäen x lokaalia, kun FaceOrder-järjestelmäasetukseen on asetettu "aakkosjärjestyksessä". Tämä mahdollistaa Unicoden mukaisen diakriittisten merkkien oikeanlaisen järjestämisen ja lokaalille ominaisen aakkostusjärjestyksen. 
+  * Järjestä fasettien nimet käyttäen x lokaalia, kun FacetOrder-järjestelmäasetukseen on asetettu "aakkosjärjestyksessä". Tämä mahdollistaa Unicoden mukaisen diakriittisten merkkien oikeanlaisen järjestämisen ja lokaalille ominaisen aakkostusjärjestyksen. 
+  * Suositus: Valitse tähän valikosta Finnish
 
 ## Muuttuneet järjestelmäasetukset
 
