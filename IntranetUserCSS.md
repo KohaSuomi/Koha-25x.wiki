@@ -343,6 +343,23 @@ Tällä saa lihavoitua asiakkaan tiedoissa vasemman reunan infolaatikossa / yhte
 /* Asiakasmääre lihavoiduksi asiakkaan yhteenveto-osioon */
 li.patronattribute:nth-child(1) { font-weight: bold; }
 ```
+## Asiakkaat-sivu
+
+### Asiakkaat-sivu, suositeltavat
+
+#### Säädä Selaa sukunimen mukaan -kohdan kirjaimet isommaksi ja harvemmaksi
+
+```
+/* Säädä Selaa sukunimen mukaan -kohdan kirjaimet isommaksi ja harvemmaksi */
+#pcard_members_search div.browse a,
+body#pat_member.pat div.browse a {
+  padding:0 0.35em;
+  font-size:larger;
+}
+```
+
+### Asiakkaat-sivu, vapaaehtoiset
+
 
 ## Ei enää tarvita
 
