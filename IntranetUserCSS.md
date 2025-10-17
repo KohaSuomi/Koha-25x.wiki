@@ -401,6 +401,20 @@ body#pat_member.pat select.searchfieldstype_filter option[value='sort2'] { displ
 div#header_search div#patron_search_panel div.form-extra-content select#searchfieldstype option[value='sort1'] { display:none; }
 div#header_search div#patron_search_panel div.form-extra-content select#searchfieldstype option[value='sort2'] { display:none; }
 ```
+## Lainaus ja palautus -sivu
+
+### Lainaus ja palautus, suositeltavat
+
+#### Piilota Lainaus ja palautus -osion etusivulta Uusinta-nappi
+
+Piilota Lainaus ja palautus -osion etusivulta Uusinta-nappi. Toiminto ei noudata laina- ja maksusääntöjä, eikä ota huomioon varauksia, joten sitä ei kannata käyttää.
+
+```
+/* Piilota uusinta-nappi lainaus- ja palautus -näkymässä */
+body#circ_circulation-home a[href="/cgi-bin/koha/circ/renew.pl"] {
+display: none;
+}
+```
 
 ## Ei enää tarvita
 
