@@ -429,6 +429,16 @@ display: none;
 }
 ```
 
+#### Piilota Myöhässä ja maksuja -raportti Lainaus ja palautus -sivulta
+
+```
+/* Piilota Myöhässä ja maksuja -raportti Lainaus ja palautus -sivulta */
+body#circ_circulation-home.circ a[href*="/cgi-bin/koha/circ/branchoverdues.pl"] {
+display: none;
+}
+```
+
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
