@@ -290,20 +290,27 @@ body#pat_memberentrygen.pat #memberentry_messaging_prefs p { display:none; }
 #patron_attr_3 { height: 2em; }
 ```
 
-#### Piilota Perheenjäsenten lainat -välilehti
+#### Piilota Perheenjäsenten lainat -välilehti Lainaus- ja Tiedot-välilehdillä
 
 ```
-/* Piilota Perheenjäsenten lainat -välilehti */
+/* Piilota Perheenjäsenten lainat -välilehti Lainaus- ja Tiedot-välilehdillä */
 #relatives-issues-tab { display: none; }
 ```
 
-#### Piilota Reklamaatiot-välilehti
+#### Piilota Reklamaatiot-välilehti Lainaus- ja Tiedot-välilehdillä
 
 Kun nidepakettiasetukset laittaa päälle, tulee Nextillä näkyviin turhaan kaikille asiakkaille reklamaatiot-välilehdehti. Liittyy [ks24-142](https://github.com/KohaSuomi/Koha-23x/issues/142).
 
 ```
-/* Piilota Reklamaatiot-välilehti */
+/* Piilota Reklamaatiot-välilehti Lainaus- ja Tiedot-välilehdillä*/
 a#return-claims-tab { display:none; }
+```
+
+#### Piilota Asiakaslistat-välilehti Lainaus- ja Tiedot-välilehdillä
+
+```
+/* Piilota Asiakaslistat-välilehti Lainaus- ja Tiedot-välilehdillä. */
+a#pat_lists-tab { display:none; }
 ```
 
 #### Piilota Palauta valitut niteet -nappula asiakkaan lainat -taulussa
@@ -315,6 +322,8 @@ Jos Palauta-sarake on piilossa, kannattaa myös Palauta valitut niteet -nappula 
 body#circ_circulation.circ button#CheckinChecked.btn.btn-default { display: none; }
 body#pat_moremember.pat button#CheckinChecked.btn.btn-default { display: none; }
 ```
+
+
 
 
 ## Ei enää tarvita
