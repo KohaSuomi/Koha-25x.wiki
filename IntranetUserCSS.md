@@ -390,6 +390,17 @@ body#pat_member.pat div#quick-add-new-patron-button.btn-group { display: none; }
 
 ### Asiakkaat-sivu, vapaaehtoiset
 
+#### Piilota asiakashausta Hakukenttä-valikosta Lajittelu-vaihtoehdot
+
+```
+/* Piilota asiakashausta Hakukenttä-valikosta Lajittelu-vaihtoehdot */
+body#pat_member.pat select.searchfieldstype_filter option[value='sort1'] { display:none; }
+body#pat_member.pat select.searchfieldstype_filter option[value='sort2'] { display:none; }
+
+/* Piilota yläpalkin asiakashausta Hakukenttä-valikosta Lajittelu-vaihtoehdot */
+div#header_search div#patron_search_panel div.form-extra-content select#searchfieldstype option[value='sort1'] { display:none; }
+div#header_search div#patron_search_panel div.form-extra-content select#searchfieldstype option[value='sort2'] { display:none; }
+```
 
 ## Ei enää tarvita
 
