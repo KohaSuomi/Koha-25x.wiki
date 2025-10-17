@@ -297,6 +297,15 @@ body#pat_memberentrygen.pat #memberentry_messaging_prefs p { display:none; }
 #relatives-issues-tab { display: none; }
 ```
 
+#### Piilota Reklamaatiot-välilehti
+
+Kun nidepakettiasetukset laittaa päälle, tulee Nextillä näkyviin turhaan kaikille asiakkaille reklamaatiot-välilehdehti. Liittyy [ks24-142](https://github.com/KohaSuomi/Koha-23x/issues/142).
+
+```
+/* Piilota Reklamaatiot-välilehti */
+a#return-claims-tab { display:none; }
+```
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
