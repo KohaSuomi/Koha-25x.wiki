@@ -535,6 +535,12 @@ body#circ_returns.circ div.modal-content li.notification_method { display: inlin
 ```
 ### Palauttaminen, vapaaehtoiset
 
+#### Laskutettu-merkintä palautuksessa isommaksi
+
+```
+/* Säädä Laskutettu-merkintä palautuksessa huomautuksessa isommaksi */
+p.problem.ret_nflupdate { font-weight: 500; font-size: 22px; }
+```
 
 ## Ei enää tarvita
 
