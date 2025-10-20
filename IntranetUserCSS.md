@@ -602,6 +602,14 @@ body#pat_paycollect ul.nav-pills { display: none;}
 
 ### Tiedonhaku, suositellut
 
+#### Rivien otsikot boldilla perustiedot-näytöllä
+
+Muuttunut versioon 25. Aiemmasta versiosta alempi rimpsu ei enää ollut tarpeen.
+```
+/* Rivien otsikot boldilla perustiedot-näytöllä. selkeyttää näkymää. */
+.results_summary .label { color: #333; font-weight: bold }
+```
+
 ### Tiedonhaku, vapaaehtoiset
 
 #### Piilota perustiedot-näytöltä kentät 336-338
