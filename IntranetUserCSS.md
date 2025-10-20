@@ -542,6 +542,23 @@ body#circ_returns.circ div.modal-content li.notification_method { display: inlin
 p.problem.ret_nflupdate { font-weight: 500; font-size: 22px; }
 ```
 
+## Maksut
+
+### Maksut, suositellut
+
+#### Piilota Luo credit-maksu -välilehti asiakkaan maksuista
+
+```
+/* Piilota Luo credit-maksu -välilehti asiakkaan maksuista */
+li.manualcredit { display: none; }
+body#pat_paycollect.pat a[href*="/cgi-bin/koha/members/mancredit.pl"] {
+  display: none;
+}
+```
+
+## Maksut, vapaaehtoiset
+
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
