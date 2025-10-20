@@ -578,6 +578,20 @@ body#pat_maninvoice.pat option[value='NEW_CARD'] { display:none; }
 body#pat_maninvoice.pat option[value='LOST'] { display:none; }
 ```
 
+#### Piilota asiakkaan Maksut/Tapahtumat-välilehdeltä Tulostus- ja Maksu-nappi
+
+Piilota Maksut/Tapahtumat-välilehdeltä maksun tietojen tulostus-napit sekä Maksu-nappi. Liittyy tikettiin [#476](https://github.com/KohaSuomi/Koha/issues/476).
+
+Muuttunut versioon 25.
+
+```
+/* Piilota asiakkaan Maksut/Tapahtumat-välilehdeltä Tulostus- ja Maksu-nappi */
+body#pat_borraccount a.btn.btn-default.btn-xs.invoice-print-action { display: none; } /* Maksun tietojen tulostus-napin piilotus Tapahtumat-välilehdeltä */
+body#pat_borraccount button.btn.btn-default.btn-xs.pay-action { display: none; } /* Maksa-napin piilotus Tapahtumat-välilehdeltä */
+body#pat_borraccount button.btn.btn-xs.btn-default.dropdown-toggle { display: none; } /* Maksutapahtuman tai maksun poiston kuitin tulostuksen piilotus Tapahtumat-välilehdeltä */
+```
+
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
