@@ -634,6 +634,24 @@ body#catalog_detail span.results_summary.analytics.analytic_undefined { display:
 span.results_summary.actionnote { display: none; }
 ```
 
+#### Säädä kansikuvan kokoa tiedonhaussa
+
+Alla on kaksi versiota, joilla voi säätää kansikuvien kokoa. Toisella säädetään hakutuloslistalla olevaa kuvaa ja toisella perustiedot-näytöllä olevaa kuvaa.
+
+Hakutuloslistalle:
+```
+/* Säädä hakutuloslistan kansikuva tietyn kokoiseksi. Muuta pikselikoko tarvittaessa toiseksi. */ 
+body#catalog_results.catalog img { max-width: 200px; }
+```
+
+Perustiedot-näytölle:
+```
+/* Säädä perustiedot-näytön kansikuva tietyn kokoiseksi. Muuta pikselikoko tarvittaessa toiseksi. */ 
+body#catalog_detail.catalog div#custom-coverimg.cover-image { height: 380px; width: 300px; }
+body#catalog_detail.catalog div#biblio-cover-slider.cover-slider.cover-slides { height: 380px; width: 300px; }
+body#catalog_detail.catalog img#custom-img { height: 90%; max-width: 180% }
+```
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
