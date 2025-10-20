@@ -556,8 +556,17 @@ body#pat_paycollect.pat a[href*="/cgi-bin/koha/members/mancredit.pl"] {
 }
 ```
 
-## Maksut, vapaaehtoiset
+### Maksut, vapaaehtoiset
 
+#### Piilota oletusmaksuja asiakkaan lisää maksu -toiminnosta
+
+Maksutyyppien näkyvyyttä voi muokata myös Ylläpidossa Maksutyypit-osiossa. Jos maksutyypiltä ottaa pois rastin Voidaan lisätä maksu käsin? -kohdasta, niin se katoaa Lisää maksu -välilehdeltä.
+
+```
+/* Piilota maksutyyppejä asiakkaan lisää maksu -toiminnosta */
+body#pat_maninvoice.pat option[value='NEW_CARD'] { display:none; }
+body#pat_maninvoice.pat option[value='LOST'] { display:none; }
+```
 
 ## Ei enää tarvita
 
