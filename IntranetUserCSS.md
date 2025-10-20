@@ -598,7 +598,18 @@ body#pat_borraccount button.btn.btn-xs.btn-default.dropdown-toggle { display: no
 body#pat_paycollect ul.nav-pills { display: none;}
 ```
 
+## Tiedonhaku
 
+### Tiedonhaku, suositellut
+
+### Tiedonhaku, vapaaehtoiset
+
+#### Piilota perustiedot-näytöltä kentät 336-338
+
+```
+/* Piilota perustiedot-näytöltä kentät 336-338 */
+body#catalog_detail #content_type.results_summary { display: none; }
+```
 ## Ei enää tarvita
 
 ### Asiakastiedot
