@@ -486,7 +486,12 @@ div.circ-nav-menu a[href*="/cgi-bin/koha/circ/renew.pl"] { display: none; }
 
 ### Lainaaminen, vapaaehtoiset
 
+#### Piilota Älä lainaa ja tulosta kuitti -nappula, jos yritetään lainata noudettava varaus toiselle asiakkaalle kuin varaajalle
 
+```
+/* Piilota Älä lainaa ja tulosta kuitti -nappula, jos yritetään lainata noudettava varaus toiselle asiakkaalle kuin varaajalle */
+body#circ_circulation.circ button.print { display: none !important; }
+```
 
 ## Ei enää tarvita
 
