@@ -493,6 +493,23 @@ div.circ-nav-menu a[href*="/cgi-bin/koha/circ/renew.pl"] { display: none; }
 body#circ_circulation.circ button.print { display: none !important; }
 ```
 
+## Palauttaminen
+
+### Palauttaminen, suositeltavat
+
+#### Piilota Palautukset-sivulla palautusasetukset
+
+```
+/* Piilota Palautukset-sivulla palautusasetukset */
+body#circ_returns.circ i.fa-solid.fa-sliders { display: none; }
+body#circ_returns.circ div#forgive-overdue-fines.circ-setting { display: none; }
+body#circ_returns.circ div#book-drop-mode.circ-setting { display: none; }
+body#circ_returns.circ div.forgive-manual-hold-fees.circ-setting { display: none; }
+```
+
+### Palauttaminen, vapaaehtoiset
+
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
