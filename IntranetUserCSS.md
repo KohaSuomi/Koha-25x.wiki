@@ -591,6 +591,13 @@ body#pat_borraccount button.btn.btn-default.btn-xs.pay-action { display: none; }
 body#pat_borraccount button.btn.btn-xs.btn-default.dropdown-toggle { display: none; } /* Maksutapahtuman tai maksun poiston kuitin tulostuksen piilotus Tapahtumat-välilehdeltä */
 ```
 
+#### Piilota Poista-välilehden linkki Maksu-sivulta kun maksetaan valittuja maksuja
+
+```
+/* Piilota Poista-välilehden linkki Maksu-sivulta kun maksetaan valittuja maksuja. */
+body#pat_paycollect ul.nav-pills { display: none;}
+```
+
 
 ## Ei enää tarvita
 
