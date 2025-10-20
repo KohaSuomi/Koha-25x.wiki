@@ -618,6 +618,15 @@ Muuttunut versioon 25. Aiemmasta versiosta alempi rimpsu ei enää ollut tarpeen
 /* Piilota perustiedot-näytöltä kentät 336-338 */
 body#catalog_detail #content_type.results_summary { display: none; }
 ```
+
+#### Piilota perustiedot-näytöltä Osakohteet ja Näytä osakohteet -kohta kuvailutietojen osiosta
+
+```
+/* Piilota perustiedot-näytöltä Osakohteet ja Näytä osakohteet -kohta kuvailutietojen osiosta. */
+body#catalog_detail span.results_summary.analytics.analytic_monograph { display: none; }
+body#catalog_detail span.results_summary.analytics.analytic_undefined { display: none; }
+```
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
