@@ -627,6 +627,13 @@ body#catalog_detail span.results_summary.analytics.analytic_monograph { display:
 body#catalog_detail span.results_summary.analytics.analytic_undefined { display: none; }
 ```
 
+#### Piilota Toimenpide-huomautus 583-kenttä perustiedot-näytöltä
+
+```
+/* Piilota Toimenpide-huomautus 583-kenttä perustiedot-näytöltä */
+span.results_summary.actionnote { display: none; }
+```
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
