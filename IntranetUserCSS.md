@@ -652,6 +652,16 @@ body#catalog_detail.catalog div#biblio-cover-slider.cover-slider.cover-slides { 
 body#catalog_detail.catalog img#custom-img { height: 90%; max-width: 180% }
 ```
 
+#### Piilota kansikuva-sarakkeen tekstit hakutuloksista ja perustiedot-näytöltä
+
+Muuttunut versioon 25. Lisätty perustiedot-näytön "ulkoinen kansikuva" -tekstin piilotus.
+```
+/* Piilota kansikuva-sarakkeen tekstit hakutuloksista ja perustiedot-näytöltä */
+body#catalog_results.catalog div.no-image {display: none;}
+body#catalog_results.catalog td.bookcoverimg div.hint {display:none;}
+body#catalog_detail.catalog div#custom-coverimg.cover-image div.hint { display: none; }
+```
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
