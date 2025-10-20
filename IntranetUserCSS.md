@@ -556,6 +556,16 @@ body#pat_paycollect.pat a[href*="/cgi-bin/koha/members/mancredit.pl"] {
 }
 ```
 
+#### Piilota asiakkaan Maksut/Tapahtumat-välilehdeltä Luo hyvitys, alennus, peruuta veloitus ja mitätöi maksutapahtuma -painikkeet
+
+```
+/* Piilota alennus, peruuta veloitus, luo hyvitys ja mitätöi maksutapahtuma -napit asiakkaan tilitapahtumat sivulta */
+body#pat_borraccount button.discount-action { display: none; }
+body#pat_borraccount button.cancel-action { display: none; }
+body#pat_borraccount button.refund-action { display: none; }
+body#pat_borraccount button.void-action { display: none; }
+```
+
 ### Maksut, vapaaehtoiset
 
 #### Piilota oletusmaksuja asiakkaan lisää maksu -toiminnosta
