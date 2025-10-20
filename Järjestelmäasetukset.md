@@ -18,6 +18,7 @@
   * Don't include / Do include _see also_ from headings in bibliographic searches. Please note: you will need to reindex your bibliographic database when changing this preference. 
 * JobsNotificationMethod
   * Use STOMP / polling as the preferred job worker notification method. STOMP (default) requires RabbitMQ running. Polling will be used as a fallback if RabbitMQ is not accessible. 
+  * Suositus: Valitse **polling**, jolloin saadaan Kohan logeilta pois turhat RabbitMQ:n tekemät valitukset.
 * MarcOrderingAutomation
   * Disable / Enable automatic order line creation from MARC records. 
 * NoRefundOnLostFinesPaidAge
