@@ -507,6 +507,32 @@ body#circ_returns.circ div#book-drop-mode.circ-setting { display: none; }
 body#circ_returns.circ div.forgive-manual-hold-fees.circ-setting { display: none; }
 ```
 
+### Piilota asiakkaan tiedot varaus-popupeista
+
+Jotta turhia asiakastietojen katseluita saadaan vähennettyä, piilotetaan palautuksessa asiakkaan yhteystiedot varausten popupeista. Rimpsuista on kaksi eri versiota ja niitä käytetään riippuen siitä, onko käytössä varausten automaattinen kiinni jääminen vai ei.
+
+Tarpeellisuus: Pakollinen
+
+Varausten automaattinen kiinnijääminen päällä. Viimeinen rivi piilottaa sähköpostiosoitteen piilottamisesta näkyville jääneen palleron.
+```
+/* Piilota varausruudusta asiakkaan yhteystiedot, kun käytössä automaattinen varauksen kiinni jääminen */ 
+body#circ_returns.circ div.dialog.message.hold-auto-filled ul li:nth-child(4) { display: none; } /* Varaus palautuskirjastossa, puhelinnumero piiloon */
+body#circ_returns.circ li.patronaddress1 { display: none; } 
+body#circ_returns.circ li.patroncity { display: none; } 
+body#circ_returns.circ a#boremail { display: none; }
+body#circ_returns.circ li:nth-child(4) { display:none; }
+```
+
+Varausten automaattinen kiinnijääminen ei päällä.
+```
+/* Piilota varauksen popparista asiakkaan yhteystiedot, kun varausten automaattinen kiinni jääminen ei ole päällä. */
+body#circ_returns.circ.modal-open ul li:nth-child(4) { display: none; } /* Varaus palautuskirjastossa, puhelinnumero piiloon */
+body#circ_returns.circ.modal-open ul li:nth-child(5) { display: none; }  /* Kuljetettava muualle, sähköpostiosoite piiloon */
+body#circ_returns.circ.modal-open li.patronaddress1 { display: none; } /* Osoite piiloon */
+body#circ_returns.circ.modal-open li.patroncity { display: none; } /* Osoite piiloon */
+body#circ_returns.circ.modal-open a#boremail { display: none; } /* Varaus palautuskirjastossa, sähköpostiosoite piiloon */
+body#circ_returns.circ div.modal-content li.notification_method { display: inline-block !important; } /* Palautetaan näkyville Ilmoitus asiakkaalle, jos kaksi ensimmäistä piilotusta piilottavat sen puhelinnumeron ja/tai sähköpostin puuttumisen takia */
+```
 ### Palauttaminen, vapaaehtoiset
 
 
