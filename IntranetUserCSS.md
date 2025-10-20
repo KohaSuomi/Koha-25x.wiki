@@ -480,6 +480,14 @@ Muuttunut versioon 25.
 div.circ-nav-menu a[href*="/cgi-bin/koha/circ/renew.pl"] { display: none; }
 ```
 
+## Lainaaminen
+
+### Lainaaminen, suositeltavat
+
+### Lainaaminen, vapaaehtoiset
+
+
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
