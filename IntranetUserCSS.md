@@ -729,3 +729,11 @@ Sarakkeen saa piiloon taulun asetuksista.
 /* Piilota inventaarionumero-sarake nidehaun tuloksissa */
 body#catalog_itemsearch.catalog td:nth-child(14) { display: none; }
 body#catalog_itemsearch.catalog th#item_inventoryno { display: none; }
+
+
+## Testattava vielä
+
+Taulukko menee oudon näköiseksi.
+/* Piilota Nidetyyppi-sarake korissa */
+#cart_basket th:nth-child(3),
+#cart_basket td:nth-child(3) { display: none; }
