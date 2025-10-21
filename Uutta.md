@@ -531,6 +531,10 @@ Tämä muutos lisää asiakkaan viestiasetuksiin vaihtoehdon "Asiakastili on van
 
 <img width="544" height="414" alt="kuva" src="https://github.com/user-attachments/assets/0ed16fb6-aca6-4457-a49f-4966f28bc76e" />
 
+Asiakastyyppien asetuksissa on lisäksi uusi vaihtoehto _Pakota tilin vanhentumisilmoituksen lähettäminen_, jonka selityksenä on _Tee tilin voimassaolon vanhenemisilmoituksesta pakollinen kaikille tämän asiakastyypin asiakkaille ja estä asiakkaita poistamasta viestityypin valinta viestiasetuksista_.
+
+Jos tässä on valinta asiakastyypillä, niin uudet viestiasetusvaihtoehdot eivät näy ja noudatetaan asiakastyypille asetettua oletusasetusta.
+
 [30300](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30300) Add patron expiration email to patron messaging preferences
 
 ### Asiakastyypille määritys, voiko asiakas ottaa pois 'Asiakastili on vanhentunut' -viestiasetuksen
