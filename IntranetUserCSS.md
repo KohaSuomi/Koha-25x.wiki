@@ -662,6 +662,13 @@ body#catalog_results.catalog td.bookcoverimg div.hint {display:none;}
 body#catalog_detail.catalog div#custom-coverimg.cover-image div.hint { display: none; }
 ```
 
+#### Tarkan haun Lisärajauslaatikon piilotus
+
+```
+/* Tarkan haun Lisärajauslaatikon piilotus. Jos tämän laittaa päälle, menettää valikoihin lisätyt hakuehdot */
+#catalog_advsearch #subtype { display:none; }
+```
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
