@@ -719,3 +719,13 @@ body li.blocker.account_admin_locked:after {
   content: ": Change PIN code";
   color:#990000;
   }
+
+### Tiedonhaku
+
+#### Piilota inventaarionumero-sarake nidehaun tuloksissa
+
+Sarakkeen saa piiloon taulun asetuksista.
+
+/* Piilota inventaarionumero-sarake nidehaun tuloksissa */
+body#catalog_itemsearch.catalog td:nth-child(14) { display: none; }
+body#catalog_itemsearch.catalog th#item_inventoryno { display: none; }
