@@ -697,6 +697,16 @@ body#catalog_MARCdetail.catalog div.tag_title, body#cat_addbiblio.cat a.expandfi
         text-transform: uppercase; }
 ```
 
+#### Säädä Kokoelmat-taulukossa alasvetovalikoiden leveys kapeammaksi
+
+Liittyy [tikettiin #139](https://github.com/KohaSuomi/Koha-24.05/issues/139.)
+
+```
+/* Säädä Kokoelmat-taulukossa alasvetovalikoiden leveys kapeammaksi. Valikot tulevat näkyville, kun klikkaa Näytä rajaukset -linkkiä */
+body#catalog_detail.catalog select.dt-select-filter { max-width: 200px; }
+```
+
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
