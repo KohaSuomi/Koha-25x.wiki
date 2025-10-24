@@ -669,6 +669,16 @@ body#catalog_detail.catalog div#custom-coverimg.cover-image div.hint { display: 
 #catalog_advsearch #subtype { display:none; }
 ```
 
+#### Piilota Niteet-sivulta Piilota sija jonossa -kohta tai Ennakkovarattavissa-rivi
+
+Tämä piilottaa Niteet-sivulta koko Piilota Sija jonossa -kohdan eli piiloon menee Jätä pois paikallistan varausten jonosta ja Ennakkovarattavissa -kohdat. Alla vaihtoehto.
+
+```
+/* Piilota Sija jonossa -kohta Niteet-sivulla */
+body#catalog_moredetail div.page-section:not(:first-child) div.listgroup:nth-child(3) { display: none; }
+```
+
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
