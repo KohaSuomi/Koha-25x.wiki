@@ -678,6 +678,14 @@ Tämä piilottaa Niteet-sivulta koko Piilota Sija jonossa -kohdan eli piiloon me
 body#catalog_moredetail div.page-section:not(:first-child) div.listgroup:nth-child(3) { display: none; }
 ```
 
+#### Piilota Käyttövarattavissa -kohta Niteet-sivulla
+
+Vaihtoehto ylempänä olevalle. Piilottaa vain Käyttövarattavissa
+
+```
+/* Piilota Käyttövarattavissa -kohta Niteet-sivulla */
+body#catalog_moredetail div.page-section:not(:first-child) div.listgroup:nth-child(3) li:nth-child(2) { display: none; }
+```
 
 ## Ei enää tarvita
 
