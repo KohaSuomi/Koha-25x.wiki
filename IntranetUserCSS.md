@@ -706,6 +706,17 @@ Liittyy [tikettiin #139](https://github.com/KohaSuomi/Koha-24.05/issues/139.)
 body#catalog_detail.catalog select.dt-select-filter { max-width: 200px; }
 ```
 
+#### Säädä Nidetyyppi-sarakkeen maksimileveys lisäksi kapeammaksi kuin muilla sarakkeilla "Säädä Kokoelmat-taulukossa alasvetovalikoiden leveys kapeammaksi
+
+Liittyy [tikettiin #139](https://github.com/KohaSuomi/Koha-24.05/issues/139) ja voi laittaa yllä olevan alasvetovalikoiden säädön lisäksi, jos haluaa säätää Kokoelmat-taulukon nidetyyppi-saraketta kapeammaksi kuin muita sarakkeita.
+
+Tämä ei todennäköisesti ole tarpeellinen enää versiossa 25, mutta testasin vain kahdessa kimpassa. Riippunee vähän nidetyyppien kuvauksien pituudesta, onko tämä tarpeen. Kannattaa siis testata omassa kimpassa ennen kuin lisää rimpsun.
+
+```
+/* Säädä Nidetyyppi-sarakkeen maksimileveys lisäksi kapeammaksi kuin muilla sarakkeilla "Säädä Kokoelmat-taulukossa alasvetovalikoiden leveys kapeammaksi" -rimpsussa. */
+body#catalog_detail.catalog th#holdings_itype { max-width: 150px; }
+body#catalog_detail.catalog th#holdings_itype select.dt-select-filter { max-width: 150px; }
+```
 
 ## Ei enää tarvita
 
