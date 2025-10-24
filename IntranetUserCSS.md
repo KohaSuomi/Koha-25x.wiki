@@ -718,6 +718,15 @@ body#catalog_detail.catalog th#holdings_itype { max-width: 150px; }
 body#catalog_detail.catalog th#holdings_itype select.dt-select-filter { max-width: 150px; }
 ```
 
+#### Säädä Kokoelmat-taulukossa Tila-sarakkeelle miminileveys
+
+Liittyy [tikettiin #139](https://github.com/KohaSuomi/Koha-24.05/issues/139).
+
+```
+/* Säädä Kokoelmat-taulukossa Tila-sarakkeelle miminileveys, jotta taulukko ei veny kovin pitkäksi. */
+body#catalog_detail.catalog td.status { min-width: 250px;}
+```
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
