@@ -769,6 +769,21 @@ body#catalog_results.catalog li#homebranch_id { display: none; } /* Kotikirjasto
 body#catalog_results.catalog li#holdingbranch_id { display: none; } /* Sijaintikirjasto-fasetin piilotus */
 ```
 
+## Varaukset
+
+### Varaukset, suositeltavat
+
+### Varaukset, vapaaehtoiset
+
+#### Varauksen keskeytyksen korostus punaiseksi
+
+Kun varaus on keskeytetty, muuttuu tällä säädöllä teksti keskeytetty-teksti punaiseksi ja keskeytys on helpompi havaita.
+
+```
+/* Varausten keskeytyksen korostus punaikseksi tietueen varaukset-sivulla */ 
+#circ_request.catalog button[data-suspended="true"] + label { color:red; font-weight:bold !important;}
+```
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
