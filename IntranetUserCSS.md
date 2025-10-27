@@ -831,6 +831,25 @@ body#catalog_itemsearch.catalog td:nth-child(14) { display: none; }
 body#catalog_itemsearch.catalog th#item_inventoryno { display: none; }
 
 
+#### Säädä, kuinka leveä näytön pitää olla, jotta taulukoista piilotetaan sivulta toiselle siirtyminen
+
+Numerot eivät mene enää piiloon, vaikka näyttö olisi kapea.
+
+/* Säädetään sitä, kuinka leveä näytön pitää olla, että taulukoista piilotetaan siirtyminen sivulta toiselle sivunumeroiden perusteella esim. varaustenteko-sivulla. Eli piilotetaan numerolinkit. */
+@media only screen and (min-width: 1000px) {
+    .dataTables_wrapper
+        .dataTables_paginate
+            span
+                .paginate_button,
+    .dataTables_wrapper
+        .dataTables_paginate
+            span
+                .ellipsis {
+                    display: inline-block;
+                }
+}
+
+
 ## Testattava vielä
 
 Taulukko menee oudon näköiseksi.
