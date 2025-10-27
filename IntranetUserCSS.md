@@ -727,6 +727,22 @@ Liittyy [tikettiin #139](https://github.com/KohaSuomi/Koha-24.05/issues/139).
 body#catalog_detail.catalog td.status { min-width: 250px;}
 ```
 
+#### Lisää nidehakuun huomautus <>-operaattoreiden katkaisusta
+
+Muuttunut versioon 25. Lisätty kieliversiot ruotsi ja englanti suomen lisäksi.
+
+```
+/* Lisää nidehakuun huomautus <>-operaattoreiden katkaisusta Viivakoodi-valikon alle. */ 
+html[lang='fi-FI'] >
+body#catalog_itemsearch.catalog p.hint:nth-child(2):after { content: " \00a0 Vuosilukuja ei voi katkaista, jos käyttää <>-operaattoreita"; color:red; }
+
+html[lang='sv-SE'] >
+body#catalog_itemsearch.catalog p.hint:nth-child(2):after { content: " \00a0 Årtal kan inte avkortas om du använder <>-operatorer."; color:red; }
+
+html[lang='en'] >
+body#catalog_itemsearch.catalog p.hint:nth-child(2):after { content: " \00a0 Years cannot be truncated if you use <> operators"; color:red; }
+```
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
