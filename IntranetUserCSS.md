@@ -617,6 +617,15 @@ Muuttunut versioon 25. Aiemmasta versiosta alempi rimpsu ei enää ollut tarpeen
 body#circ_request.catalog div.browse { display: none; }
 ```
 
+#### Piilota Näytä aina varaukset -täppä varauksen teko -sivulla
+
+```
+/* Piilota "Näytä aina varaukset" -täppä varauksenteko-sivulla, koska se ei toimi Koha-Suomi-muutosten vuoksi. */
+body#circ_request.catalog label[for="always_show_holds"] { display:none; }
+body#circ_request.catalog input#always_show_holds { display:none; }
+body#circ_request.catalog a#show_holds_now.btn.btn-default { display:none; }
+```
+
 ### Tiedonhaku, vapaaehtoiset
 
 #### Piilota perustiedot-näytöltä kentät 336-338
