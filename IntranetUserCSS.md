@@ -610,6 +610,13 @@ Muuttunut versioon 25. Aiemmasta versiosta alempi rimpsu ei enää ollut tarpeen
 .results_summary .label { color: #333; font-weight: bold }
 ```
 
+#### Piilota varauksen teko -sivulta asiakkaiden selaaminen sukunimen mukaan
+
+```
+/* Piilota varauksen teko -sivulta asiakkaiden selaaminen sukunimen mukaan */
+body#circ_request.catalog div.browse { display: none; }
+```
+
 ### Tiedonhaku, vapaaehtoiset
 
 #### Piilota perustiedot-näytöltä kentät 336-338
