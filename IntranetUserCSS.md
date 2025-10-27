@@ -845,6 +845,7 @@ Sarakkeen saa piiloon taulun asetuksista.
 body#catalog_itemsearch.catalog td:nth-child(14) { display: none; }
 body#catalog_itemsearch.catalog th#item_inventoryno { display: none; }
 
+### Varaukset
 
 #### Säädä, kuinka leveä näytön pitää olla, jotta taulukoista piilotetaan sivulta toiselle siirtyminen
 
@@ -864,6 +865,18 @@ Numerot eivät mene enää piiloon, vaikka näyttö olisi kapea.
                 }
 }
 
+#### Piilota monivarauksen teossa ensimmäinen sarake eli valintatäpät
+
+Täpän poistaminen teoksen edestä monivarausta tehdessä vaikuttaa nyt niin, että varausta ei tehdä, joten tämä ei ole enää tarpeen.
+
+Monivarauksen teossa valintaruudut eivät vaikuta siihen, tehdäänkö varaus teokseen vai ei, joten ne päätettiin piilottaa. Liittyy https://github.com/KohaSuomi/Koha/issues/780.
+
+Tarpeellisuus: Suositeltava
+Versio: 24.05
+
+/* Piilota valintaruudut (1. sarake) monivarauksessa (request.pl) */
+#requesttitles th:first-child,
+#requesttitles td:first-child { display: none; }
 
 ## Testattava vielä
 
