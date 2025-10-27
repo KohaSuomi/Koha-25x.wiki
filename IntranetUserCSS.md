@@ -743,6 +743,16 @@ html[lang='en'] >
 body#catalog_itemsearch.catalog p.hint:nth-child(2):after { content: " \00a0 Years cannot be truncated if you use <> operators"; color:red; }
 ```
 
+#### Kotikirjasto- ja/tai sijaintikirjasto -fasettien piilotus
+
+Näillä pystyy piilottamaan halutessaan hakutulos-sivulla faseteista kotikirjaston ja/tai sijaintikirjaston fasetin. Niitä ei pysty enää poistamaan näkyvistä Elasticsearchin asetuksissa.
+
+```
+/* Kirjasto-fasetin piilotus */
+body#catalog_results.catalog li#homebranch_id { display: none; } /* Kotikirjasto-fasetin piilotus */
+body#catalog_results.catalog li#holdingbranch_id { display: none; } /* Sijaintikirjasto-fasetin piilotus */
+```
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
