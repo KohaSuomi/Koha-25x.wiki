@@ -42,3 +42,21 @@ $(document).ready(function() {
 });
 /// LOPPU ///
 ```
+
+### Estä näytön viertystä jumimasta
+
+Liittyy tähän ongelmaan: https://github.com/KohaSuomi/Koha-24.05/issues/106
+
+Yhteisön korjaus:
+https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=36640
+
+Datatables on Kohassa päivitetty uudempaan versioon, jonka kanssa tätä vieritysongelmaa ei enää ole.
+```
+$(document).ready(function() {
+  if (typeof dataTablesDefaults !== 'undefined') {
+  	dataTablesDefaults.fixedHeader = false;
+  }
+}); 
+```
+
+
