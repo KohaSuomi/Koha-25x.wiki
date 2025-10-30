@@ -535,6 +535,9 @@ Asiakastyyppien asetuksissa on lisäksi uusi vaihtoehto _Pakota tilin vanhentumi
 
 Jos tässä on valinta asiakastyypillä, niin uudet viestiasetusvaihtoehdot eivät näy ja noudatetaan asiakastyypille asetettua oletusasetusta.
 
+[Patron expiry notice sallittavaksi lähtemään vain sähköpostilla. #152](https://github.com/KohaSuomi/Koha-25x/issues/152)
+  * Print-pohjan tyhjennys estää viestin muodostumisen sellaisille asiakkaille, joilla ei ole sähköpostiosoitetta
+
 [30300](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=30300) Add patron expiration email to patron messaging preferences
 
 ### Asiakastyypille määritys, voiko asiakas ottaa pois 'Asiakastili on vanhentunut' -viestiasetuksen
