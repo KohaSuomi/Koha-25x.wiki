@@ -427,6 +427,12 @@ Välilehdelle ei käytännössä tule mitään, koska meillä on käytössä aja
 body#circ_waitingreserves.circ a#holdsover-tab { display: none; }
 ```
 
+#### Piilota Noudettavissa olevat varaukset -raportilta Varaukset, joista asiakas on tehnyt poistopyynnön
+
+```
+/* Piilota Noudettavissa olevat varaukset -raportilta Varaukset, joista asiakas on tehnyt poistopyynnön */
+body#circ_waitingreserves.circ a#holdscancelled-tab { display: none; }
+```
 
 ### Lainaus ja palautus, vapaaehtoiset
 
