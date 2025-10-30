@@ -2,7 +2,7 @@
 
 ### Siirretään varaukset alemmas asiakkaan lainaus- ja tiedot-sivuilla ja luodaan niille pudotusvalikkopiilotus
 
-Rimpsu muokkaa odottavat varaukset pudotusvalikoiden alle, jotta suurilla varausmäärillä sivu ei veny tarpeettoman pitkäksi.
+Rimpsu muokkaa odottavat varaukset pudotusvalikoiden alle, jotta suurilla varausmäärillä sivu ei veny tarpeettoman pitkäksi. Bootstrapmuutoksen vuoksi rimpsua on jouduttu tähän Kohan versioon muokkaamaan, joten tämä tulee vaihtaa, jos rimpsu on käytössä.
 
 Testattu toimivaksi tiketissä: https://github.com/KohaSuomi/Koha-25x/issues/155
 
