@@ -1,5 +1,53 @@
 ## Toimivaksi testatut
 
+### Siirretään varaukset alemmas asiakkaan lainaus- ja tiedot-sivuilla ja luodaan niille pudotusvalikkopiilotus
+
+Rimpsu muokkaa odottavat varaukset pudotusvalikoiden alle, jotta suurilla varausmäärillä sivu ei veny tarpeettoman pitkäksi.
+
+Testattu toimivaksi tiketissä: https://github.com/KohaSuomi/Koha-25x/issues/155
+
+```
+// Siirretään varaukset alemmas asiakkaan lainaus- ja tiedot-sivuilla ja luodaan niille pudotusvalikkopiilotus
+$( document ).ready(function() {
+  if ( window.location.href.indexOf("members/moremember.pl") > -1 || window.location.href.indexOf("circ/circulation.pl") > -1 ){
+    var emo = $( '#holdswaiting' ).parent();
+    $( '#holdswaiting' ).detach().appendTo( emo );
+    $( '#holdswaiting > h4:nth-of-type(1)' ).attr("data-bs-toggle","collapse");
+    $( '#holdswaiting > h4:nth-of-type(1)' ).attr("data-bs-target","#collapseOmat");
+    $( '#holdswaiting > h4:nth-of-type(1)' ).addClass("collapsed");
+    $( '#holdswaiting > h4:nth-of-type(1)' ).append(' <i class="fa fa-caret-down"></i>');
+    $( '#holdswaiting > ul:nth-of-type(1)' ).attr("id","collapseOmat");
+    $( '#holdswaiting > ul:nth-of-type(1)' ).addClass("collapse");
+    $( '#holdswaiting > h4:nth-of-type(2)' ).attr("data-bs-toggle","collapse");
+    $( '#holdswaiting > h4:nth-of-type(2)' ).attr("data-bs-target","#collapseMuut");
+    $( '#holdswaiting > h4:nth-of-type(2)' ).addClass("collapsed");
+    $( '#holdswaiting > h4:nth-of-type(2)' ).append(' <i class="fa fa-caret-down"></i>');
+    $( '#holdswaiting > ul:nth-of-type(2)' ).attr("id","collapseMuut");
+    $( '#holdswaiting > ul:nth-of-type(2)' ).addClass("collapse");
+    $( '#holdswaiting > h4:nth-child(1)' ).click(function(){
+      if ( $( '#holdswaiting > h4:nth-of-type(1) > i' ).hasClass('fa-caret-down') ){
+        $( '#holdswaiting > h4:nth-of-type(1) > i' ).removeClass('fa-caret-down');
+        $( '#holdswaiting > h4:nth-of-type(1) > i' ).addClass('fa-caret-up');
+      }
+      else if ( $( '#holdswaiting > h4:nth-of-type(1) > i' ).hasClass('fa-caret-up') ){
+        $( '#holdswaiting > h4:nth-of-type(1) > i' ).removeClass('fa-caret-up');
+        $( '#holdswaiting > h4:nth-of-type(1) > i' ).addClass('fa-caret-down');
+      }
+    });
+    $( '#holdswaiting > h4:nth-of-type(2)' ).click(function(){
+      if ( $( '#holdswaiting > h4:nth-of-type(2) > i' ).hasClass('fa-caret-down') ){
+        $( '#holdswaiting > h4:nth-of-type(2) > i' ).removeClass('fa-caret-down');
+        $( '#holdswaiting > h4:nth-of-type(2) > i' ).addClass('fa-caret-up');
+      }
+      else if ( $( '#holdswaiting > h4:nth-of-type(2) > i' ).hasClass('fa-caret-up') ){
+        $( '#holdswaiting > h4:nth-of-type(2) > i' ).removeClass('fa-caret-up');
+        $( '#holdswaiting > h4:nth-of-type(2) > i' ).addClass('fa-caret-down');
+      }
+    });
+  }
+});
+//LOPPU
+```
 
 ## Ei enää tarvita
 
