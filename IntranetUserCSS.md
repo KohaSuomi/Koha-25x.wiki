@@ -884,6 +884,17 @@ Versio: 24.05
 #requesttitles th:first-child,
 #requesttitles td:first-child { display: none; }
 
+#### Piilota varauksenteko-sivulta viimeinen Tulosta kuitti -sarake
+
+Ei enää tarpeen, koska sarakkeen saa piilotettua taulujen asetuksista.
+
+Tarpeellisuus: Vapaaehtoinen
+Versio: 24.05
+
+/* Piilota varauksenteko-sivulta Tulosta kuljetuskuitti -sarake taulukosta */
+body#circ_request.catalog table#holds-queue.holds_table.dataTable.no-footer th:nth-child(13) { display: none; }
+body#circ_request.catalog table#holds-queue.holds_table.dataTable.no-footer td:nth-child(13) { display: none; }
+
 ## Testattava vielä
 
 Taulukko menee oudon näköiseksi.
