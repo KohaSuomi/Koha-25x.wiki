@@ -494,6 +494,14 @@ Muuttunut versioon 25.
 div.circ-nav-menu a[href*="/cgi-bin/koha/circ/renew.pl"] { display: none; }
 ```
 
+#### Piilota 'Peruuta varaus' nappi varausvaroituksesta Kuljetukset ja siirrot -sivulla
+
+```
+/* Piilota 'Peruuta varaus' nappi varausvaroituksesta Kuljetukset ja siirrot -sivulla */
+div#transfer_confirm.modal div.modal-footer div:has(input[value="cud-KillReserved"]) { display: none; }
+div#transfer_confirm.modal div.modal-footer div:has(input[value="cud-KillWaiting"]) { display: none; }
+```
+
 ## Lainaaminen
 
 ### Lainaaminen, suositeltavat
