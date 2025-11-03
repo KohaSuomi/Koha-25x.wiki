@@ -851,7 +851,20 @@ Tällä saa säädettyä mustan yläpalkin (navigaatiopalkin) leveämmäksi, mut
 body#tools_batchMod-edit fieldset:has(select#exclude_from_local_holds_priority),
 body#tools_batchMod-edit fieldset:has(select#mark_items_returned) { display: none; }
 ```
+#### Levennä otsikkokenttiä
 
+Muuttunut versioon 25.
+
+Monesti otsikkokentille on määritetty liian vähän tilaa, jolloin pitkät suomalaiset sanat joko piilottuvat tekstikentän alle tai katkeavat oudosti. Tällä rimpsulla saa säädettyä otsikkokentille lisää tilaa leveyssuunnassa. Oletusarvo on 10rem, tässä se on säädetty 15rem. Voit myös valita jonkin muun sopivan arvon.
+
+Huom! Tästä rimpsusta on olemassa tässä kirjastossa myös versio, jolla säädetään otsikkokenttien leveyttä vain asiakkaan muokkaussivulla.
+
+```
+/* Levennä otsikkokenttiä */
+fieldset.rows label { width: 15rem; } /* Leventää otsikolle varattua aluetta */
+div.row div.hint { margin-left: 16rem; } /* Siirtää kenttien lisätieto-vinkit samaan kohtaan kuin mihin ylempänä kentät on siirretty. Huomaa, että isompi luku on tarpeen */
+body#catalog_advsearch.catalog div.row div.hint { margin-left: initial; } /* Palauttaa Tarkassa haussa Katso myös -vinkin vasempaan reunaan */
+```
 
 ## Ei enää tarvita
 
