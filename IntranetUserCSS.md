@@ -817,6 +817,13 @@ Kun varaus on keskeytetty, muuttuu tällä säädöllä teksti keskeytetty-tekst
 tr:hover td { background-color:#f8fcf6 !important; }
 ```
 
+#### Piilota Uusi/Renew-vaihtoehto hakupalkista
+
+```
+/* Piilota Uusi/Renew-vaihtoehto hakupalkista */
+a#renew_search-tab { display: none; }
+```
+
 ### Muita, vapaaehtoiset
 
 #### OpenDocument-vaihtoehdon piilotus raporteista Lataa-valikosta
@@ -844,6 +851,7 @@ Tällä saa säädettyä mustan yläpalkin (navigaatiopalkin) leveämmäksi, mut
 body#tools_batchMod-edit fieldset:has(select#exclude_from_local_holds_priority),
 body#tools_batchMod-edit fieldset:has(select#mark_items_returned) { display: none; }
 ```
+
 
 ## Ei enää tarvita
 
