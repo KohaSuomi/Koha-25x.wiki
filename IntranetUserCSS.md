@@ -434,6 +434,14 @@ body#circ_waitingreserves.circ a#holdsover-tab { display: none; }
 body#circ_waitingreserves.circ a#holdscancelled-tab { display: none; }
 ```
 
+#### Piilota varaajan asiakastiedot varausvaroituksesta Kuljetukset ja siirrot -sivulla
+
+```
+/* Piilota varaajan asiakastiedot varausvaroituksesta Kuljetukset ja siirrot -sivulla */
+#circ_branchtransfers div#transfer_confirm.modal div.modal-body ul { display: none; }
+#circ_branchtransfers div#transfer_confirm.modal div.modal-body h5 { display: none; }
+```
+
 ### Lainaus ja palautus, vapaaehtoiset
 
 #### Piilota Myöhässä olevat -raportti Lainaus ja palautus -sivulta
