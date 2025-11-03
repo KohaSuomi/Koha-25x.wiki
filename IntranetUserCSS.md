@@ -819,6 +819,12 @@ tr:hover td { background-color:#f8fcf6 !important; }
 
 ### Muita, vapaaehtoiset
 
+#### OpenDocument-vaihtoehdon piilotus raporteista Lataa-valikosta
+
+```
+/* OpenDocumentin piilotus raporteista */
+body#rep_guided_reports_start.rep button#format + ul li:nth-child(3){display: none;}
+```
 
 ## Ei enää tarvita
 
