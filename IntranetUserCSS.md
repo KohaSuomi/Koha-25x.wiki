@@ -837,6 +837,14 @@ Tällä saa säädettyä mustan yläpalkin (navigaatiopalkin) leveämmäksi, mut
 }
 ```
 
+#### Piilota niteiden eräajosta 'Muut määreet - Jätä pois paikallisten varausten jonosta' ja 'Palauta niteet'
+
+```
+/* Piilota niteiden eräajosta 'Muut määreet - Jätä pois paikallisten varausten jonosta' ja 'Valinnat - Palauta niteet' */
+body#tools_batchMod-edit fieldset:has(select#exclude_from_local_holds_priority),
+body#tools_batchMod-edit fieldset:has(select#mark_items_returned) { display: none; }
+```
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
