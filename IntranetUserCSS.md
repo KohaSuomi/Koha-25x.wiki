@@ -806,6 +806,20 @@ Kun varaus on keskeytetty, muuttuu tällä säädöllä teksti keskeytetty-tekst
 #circ_request.catalog button[data-suspended="true"] + label { color:red; font-weight:bold !important;}
 ```
 
+## Muita
+
+### Muita, suositeltavat
+
+#### Muuta kaikissa taulukoissa rivin taustaväri, kun hiiri viedään rivin kohdalle
+
+```
+/* Muuta kaikissa taulukoissa rivin taustaväri, kun hiiri viedään rivin kohdalle. */
+tr:hover td { background-color:#f8fcf6 !important; }
+```
+
+### Muita, vapaaehtoiset
+
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
