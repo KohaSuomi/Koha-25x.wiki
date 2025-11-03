@@ -826,6 +826,17 @@ tr:hover td { background-color:#f8fcf6 !important; }
 body#rep_guided_reports_start.rep button#format + ul li:nth-child(3){display: none;}
 ```
 
+#### Musta yläpalkki leveämmäksi
+
+Tällä saa säädettyä mustan yläpalkin (navigaatiopalkin) leveämmäksi, mutta huomioi, että se vaikuttaa myös alareunan palkin leveyteen samalla. Voi olla tarpeen, jos esim. logoa ei muuten saa mahtumaan järkevästi palkkiin.
+
+```
+/* Musta yläpalkki leveämmäksi - tarvittaessa vain */
+.navbar {
+  height: 45px;
+}
+```
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
