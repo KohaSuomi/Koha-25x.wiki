@@ -632,6 +632,17 @@ Muuttunut versioon 25. Aiemmasta versiosta alempi rimpsu ei enää ollut tarpeen
 .results_summary .label { color: #333; font-weight: bold }
 ```
 
+#### Boldaa hakutuloslistan ja Osakohteet-välilehden nimekkeet ja tekijä-otsikot
+
+Muuttunut versioon 25.
+
+Liittyy [tikettiin 1395](https://github.com/KohaSuomi/Koha/issues/1395)
+
+```
+/* Boldaa hakutuloslistan ja Osakohteet-välilehden nimekkeet ja tekijä-otsikot */
+span.byAuthor { font-weight: bold }
+a.nimeke { font-weight:bold; }
+```
 #### Piilota varauksen teko -sivulta asiakkaiden selaaminen sukunimen mukaan
 
 ```
