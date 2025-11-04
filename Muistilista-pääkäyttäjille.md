@@ -15,7 +15,7 @@ Käy läpi kaikki JS-liitännäiset ja varmista, että tarvittavat ovat aktiivis
 
 ### Ota Finnasta pois päältä kirjautuminen
 
-Ota kirjautuminen pois käytöstä Finnasta ennen h-hetkeä eli versionvaihdon aloitusta su 17.11.2024 klo 19. Se onnistuu Finnan hallintaliittymässä "tunnistautuminen kirjastokortilla" -kohdasta. Rasti pois oman kimpan kohdalta.
+Ota kirjautuminen pois käytöstä Finnasta ennen h-hetkeä eli versionvaihdon aloitusta su 22.3.2026 klo 19. Se onnistuu Finnan hallintaliittymässä "tunnistautuminen kirjastokortilla" -kohdasta. Rasti pois oman kimpan kohdalta.
 
 ## Versionvaihdon jälkeen
 
