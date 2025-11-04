@@ -4,9 +4,9 @@ Muistettava tehdä
 
 ### Onko järjestelmäasetukset kunnossa?
 
-Tarkista, että kaikki järjestelmäasetukset (myös esim. IntranetUserCSS ja IntranetUserJS) ovat oikeassa kuosissa, koska ne kopioidaan tuotantoon versionvaihdossa. Huomioi, että osa JS-rimpsuista on muutettu CSS-rimpsuiksi.
+Tarkista, että kaikki järjestelmäasetukset (myös esim. IntranetUserCSS ja IntranetUserJS) ovat oikeassa kuosissa, koska ne kopioidaan tuotantoon versionvaihdossa. 
 
-Järjestelmäasetukset kopioidaan nexteiltä tuotantoon.
+Järjestelmäasetukset kopioidaan nexteiltä tuotantoon. (Ei vielä päätöstä pvm 4.11.2025)
 
 ### Käy läpi JS-liitännäiset
 
