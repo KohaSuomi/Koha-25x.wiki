@@ -982,6 +982,16 @@ Versio: 24.05
 body#circ_request.catalog table#holds-queue.holds_table.dataTable.no-footer th:nth-child(13) { display: none; }
 body#circ_request.catalog table#holds-queue.holds_table.dataTable.no-footer td:nth-child(13) { display: none; }
 
+### Raportit
+
+#### Väliaikainen rimpsu raportin poistoon raportin hakutuloksesta
+
+Ei enää tarpeen, koska raporttien poisto toimii oikein ja Poista-nappi asettuu oikein valikkoon.
+
+/* Väliaikainen rimpsu raportin poistoon raportin hakutuloksesta */
+.dropdown-menu > li > form > a {
+display: block;
+}
 ## Testattava vielä
 
 Taulukko menee oudon näköiseksi.
