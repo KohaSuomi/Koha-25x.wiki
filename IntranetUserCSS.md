@@ -877,6 +877,15 @@ div.row div.hint { margin-left: 16rem; } /* Siirtää kenttien lisätieto-vinkit
 body#catalog_advsearch.catalog div.row div.hint { margin-left: initial; } /* Palauttaa Tarkassa haussa Katso myös -vinkin vasempaan reunaan */
 ```
 
+#### Piilota Esikatsele SQL -vaihtoehto valikosta Tallennetuissa raporteissa
+
+Piilotetaan tallennetuista raporteista raportin kohdalla olevasta valikosta Esikatsele SQL -vaihtoehto, koska modaalissa olevat napit eivät kaikki noudata käyttäjäoikeuksia. Liittyy [tikettiin 1346](https://github.com/KohaSuomi/Koha/issues/1346).
+
+```
+/* Piilota Esikatsele SQL -vaihtoehto valikosta Tallennetuissa raporteissa */
+body#rep_guided_reports_start.rep a.preview_sql { display: none; }
+```
+
 ## Ei enää tarvita
 
 ### Asiakastiedot
