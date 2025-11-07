@@ -992,6 +992,15 @@ Ei enää tarpeen, koska raporttien poisto toimii oikein ja Poista-nappi asettuu
 .dropdown-menu > li > form > a {
 display: block;
 }
+
+#### Säädä tallennetuissa raporteissa Muokkaa-valikon asettelu nätimmäksi
+
+Sama rimpsu kuin yllä. Ei enää tarvita.
+
+/* Säädä tallennetuissa raporteissa Muokkaa-valikon asettelu nätimmäksi */
+.dropdown-menu > li > form > a {
+display: block;
+}
 ## Testattava vielä
 
 Taulukko menee oudon näköiseksi.
