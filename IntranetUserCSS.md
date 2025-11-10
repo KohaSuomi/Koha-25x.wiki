@@ -2,6 +2,8 @@
 
 Muuttuneisiin rimpsuihin on lisätty huomautus "Muuttunut versioon 25".
 
+Kannattaa poistaa kaikki vanhat CSS-rimpsut IntranetUserCSS-järjestelmäasetuksesta ja lisätä ne sitten uudelleen tämän sivun perusteella. Näin järjestelmäasetukseen ei varmasti jää vanhoja rimpsuja (jopa useamman versionvaihdon takaisi, joita ei enää tarvita).
+
 ### Kimpan logo
 
 Kimpan logo näkyville kirjautumissivulle ja vasempaan yläreunaan. Näissä esimerkeissä on Siilinjärven logo.
