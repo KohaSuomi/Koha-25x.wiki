@@ -806,8 +806,10 @@ body#catalog_results.catalog li#holdingbranch_id { display: none; } /* Sijaintik
 
 Tällä saa piiloon perustiedot-näytöltä esim. asiasanojen perästä suurennuslasin, joka tekee haun kyseisen auktoriteettitunnuksen mukaisesti. Meillä ei kuitenkaan ole auktoriteetit kunnossa, joten haku ei toimi.
 
+```
 /* Piilota auktoriteetti-suurennuslasit perustiedot-näytöltä */
 body#catalog_detail .authlink { display: none; }
+```
 
 ## Varaukset
 
