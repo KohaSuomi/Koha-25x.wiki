@@ -826,6 +826,18 @@ Kun varaus on keskeytetty, muuttuu tällä säädöllä teksti keskeytetty-tekst
 #circ_request.catalog button[data-suspended="true"] + label { color:red; font-weight:bold !important;}
 ```
 
+#### Lisää varauksenteko-sivulle huomautus valita noutokirjasto niteen kohdalta, jos tehdään nidevaraus
+
+Muuttunut versioon 25. Tämä lisää Varaa tietty nide -osioon huomautuksen punaisella valita noutokirjasto valitun niteen kohdalta. Tämä ei ole kovin välttämätön nykyään, koska noutokirjastoa ei enää valita sivun yläosasta, vaan aina siitä osiosta, minkä tyyppistä varausta ollaan tekemässä.
+
+```
+/* Lisää varauksenteko-sivulle huomautus valita noutokirjasto niteen kohdalta, jos tehdään nidevaraus. */
+body#circ_request.catalog div#requestspecific_wrapper:before {
+content: " Valitse noutokirjasto niteen kohdalta, jos teet nidevarauksen.";
+color:red;
+}
+
+```
 ## Muita
 
 ### Muita, suositeltavat
