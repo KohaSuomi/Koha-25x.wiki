@@ -893,11 +893,16 @@ Monesti otsikkokentille on määritetty liian vähän tilaa, jolloin pitkät suo
 
 Huom! Tästä rimpsusta on olemassa tässä kirjastossa myös versio, jolla säädetään otsikkokenttien leveyttä vain asiakkaan muokkaussivulla.
 
+Tämä sisältää myös kenttien "vihjeiden" siirron, mutta osalla sivuja siirtyy myös sellaisia vihjeitä, joiden ei ole tarpeen siirtyä. Niille on tehty palautus alkuperäiseen paikkaan. Toinen vaihtoehto on jättää div.hint-määritykset kokonaan pois, jolloin osassa sivuja vihjeet näkyvät eri tasolla kuin lomakkeen kenttä.
+
 ```
 /* Levennä otsikkokenttiä */
 fieldset.rows label { width: 15rem; } /* Leventää otsikolle varattua aluetta */
 div.row div.hint { margin-left: 16rem; } /* Siirtää kenttien lisätieto-vinkit samaan kohtaan kuin mihin ylempänä kentät on siirretty. Huomaa, että isompi luku on tarpeen */
 body#catalog_advsearch.catalog div.row div.hint { margin-left: initial; } /* Palauttaa Tarkassa haussa Katso myös -vinkin vasempaan reunaan */
+body#admin_admin-home.admin div.hint { margin-left: initial; } /* Palauttaa Ylläpito-sivulla Määrittele nämä asetukset -vihjeen alkuperäiseen paikkaan */
+body#circ_request.catalog div.hint { margin-left: initial; } /* Palauttaa varauksen teossa Syötä kirjastokortin numero -vihjeen alkuperäiseen paikkaan */
+
 ```
 
 #### Piilota Esikatsele SQL -vaihtoehto valikosta Tallennetuissa raporteissa
