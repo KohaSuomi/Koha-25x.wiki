@@ -23,4 +23,4 @@ Function codes (author, editor, collaborator, etc.) used in UNIMARC 7XX $4 (Fren
 
 ### TYPEDOC
 
-?
+? - ei tule meille automaattisesti.
