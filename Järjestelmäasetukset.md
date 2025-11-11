@@ -27,8 +27,14 @@ Tällä voi valita oletustoimintatavan lainojen näyttämiselle asiakkaan tiedoi
 
 **Suositus:** Jätä tyhjäksi
 
-* ForcePasswordResetWhenSetByStaff
-  * Don't force / Do force a staff created patron account to reset its password after its first OPAC login. 
+### ForcePasswordResetWhenSetByStaff
+* Don't force / Do force a staff created patron account to reset its password after its first OPAC login. 
+* Pakota / Älä pakota virkailijan lisäämät asiakkaat vaihtamaan salasanansa, kun he kirjautuvat ensimmäisen kerran verkkokirjastoon. 
+
+Tällä voi pakottaa virkailijan lisäämät asiakkaat vaihtamaan salasanansa, kun he kirjautuvat ensimmäisen kerran verkkokirjastoon. Tämä toimii vain Kohan oman verkkokirjaston kanssa, testattu siili-finna-nextillä, eikä ensimmäisellä kirjautumiskerralla tullut mitään kehotetta vaihtaa salasana.
+
+**Suositus**: Älä pakota
+
 * HoldsQueueParallelLoopsCount
   * When building the holds queue, calculate hold matches using _x_ parallel loop(s). The more loops used, the faster it will calculate and the more computing resources it will use. 
 * IncludeSeeAlsoFromInSearches
