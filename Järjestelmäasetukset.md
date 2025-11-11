@@ -1,9 +1,13 @@
 ## Uudet järjestelmäasetukset
 
-* AllowItemsOnLoanCheckoutSIP
+### AllowItemsOnLoanCheckoutSIP
   * Do allow / Don't allow checkouts of items already checked out to someone else via SIP checkout messages. If allowed do not generate ISSUED_TO_ANOTHER warning. This allows self checkouts for those items. 
-* AlwaysLoadCheckoutsTable
+  * Salli/Älä salli toiselle lainattujen niteiden lainaaminen asiakkaalle automaatin kautta. Jos sallittu, älä generoi LAINATTU TOISELLE-varoitusta. Tämä sallii niiden niteiden lainaamisen automaatilla. 
+  * Tämä on tuotu jo aiemmin meille nykyiseen versioon. Sallii lainassa olevan niteen lainaamisen toiselle asiakkaalle automaatin kautta.
+
+### AlwaysLoadCheckoutsTable
   * Don't / Do always load the checkouts table immediately on opening the patron account in the staff interface. 
+
 * AuthorityXSLTDetailsDisplay
   * Display authority details in the staff interface using XSLT stylesheet at:
     Options:
