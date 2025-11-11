@@ -13,12 +13,20 @@ Tällä voi valita oletustoimintatavan lainojen näyttämiselle asiakkaan tiedoi
 
 **Suositus**: Älä näytä. Perinteisesti lainat on piilotettu, jolloin sivu avautuu nopeammin ja lainaus tapahtuu nopeammin, kun asiakkaan lainoja ei avata heti sivulle tullessa. Vähennetään myös turhien lainatietojen katseluja. Jos tähän laittaa Näytä, kannattaa  LoadCheckoutsTableDelay -järjestelmäasetukseen käydä lisäämässä viive, kuinka nopeasti lainat avataan. Tämä nopeuttaa mm. lainaamista, kun lainoja ei pyritä lataamaan aina heti, kun on luettu uusi nide lainaan.
 
-* AuthorityXSLTDetailsDisplay
-  * Display authority details in the staff interface using XSLT stylesheet at:
+### AuthorityXSLTDetailsDisplay
+* Display authority details in the staff interface using XSLT stylesheet at:
     Options:
     Put a path to define a XSLT file
     Put an URL for an external specific stylesheet.
     {langcode} will be replaced with current interface language and {authtypecode} will be replaced by the authority type code. 
+* Näytä auktoriteettitiedot virkailijaliittymässä käyttäen XSLT-tyylitiedostoa osoitteesta: 
+  * Vaihtoehdot:
+    * Lisää XSLT-tiedoston hakemistopolku
+    * Lisää ulkoisen tyylitiedoston URL.
+  * {langcode} korvautuu käytössä olevalla kielellä ja {authtypecode} korvautuu auktoriteettityypin koodilla. 
+
+**Suositus:** Jätä tyhjäksi
+
 * ForcePasswordResetWhenSetByStaff
   * Don't force / Do force a staff created patron account to reset its password after its first OPAC login. 
 * HoldsQueueParallelLoopsCount
