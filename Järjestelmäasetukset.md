@@ -2,11 +2,16 @@
 
 ### AllowItemsOnLoanCheckoutSIP
   * Do allow / Don't allow checkouts of items already checked out to someone else via SIP checkout messages. If allowed do not generate ISSUED_TO_ANOTHER warning. This allows self checkouts for those items. 
-  * Salli/Älä salli toiselle lainattujen niteiden lainaaminen asiakkaalle automaatin kautta. Jos sallittu, älä generoi LAINATTU TOISELLE-varoitusta. Tämä sallii niiden niteiden lainaamisen automaatilla. 
+  * Salli / Älä salli toiselle lainattujen niteiden lainaaminen asiakkaalle automaatin kautta. Jos sallittu, älä generoi LAINATTU TOISELLE-varoitusta. Tämä sallii niiden niteiden lainaamisen automaatilla. 
   * Tämä on tuotu jo aiemmin meille nykyiseen versioon. Sallii lainassa olevan niteen lainaamisen toiselle asiakkaalle automaatin kautta.
 
 ### AlwaysLoadCheckoutsTable
   * Don't / Do always load the checkouts table immediately on opening the patron account in the staff interface. 
+  * Näytä / Älä näytä lainat automaattisesti, kun avataan asiakkaan tiedot virkailijaliittymässä.
+
+Tällä voi valita oletustoimintatavan lainojen näyttämiselle asiakkaan tiedoissa / lainaus -sivulla. 
+
+**Suositus**: Älä näytä. Perinteisesti lainat on piilotettu, jolloin sivu avautuu nopeammin ja lainaus tapahtuu nopeammin, kun asiakkaan lainoja ei avata heti sivulle tullessa. Vähennetään myös turhien lainatietojen katseluja. Jos tähän laittaa Näytä, kannattaa  LoadCheckoutsTableDelay -järjestelmäasetukseen käydä lisäämässä viive, kuinka nopeasti lainat avataan. Tämä nopeuttaa mm. lainaamista, kun lainoja ei pyritä lataamaan aina heti, kun on luettu uusi nide lainaan.
 
 * AuthorityXSLTDetailsDisplay
   * Display authority details in the staff interface using XSLT stylesheet at:
