@@ -270,6 +270,14 @@ BorrowerUnwantedFields-asetus ei piilota tätä, vaikka siellä on siihen vaihto
 body#pat_memberentrygen.pat label[for="checkprevcheckout"] { display:none; }
 body#pat_memberentrygen.pat select#checkprevcheckout { display:none; }
 ```
+
+#### Piilota asiakkaan tiedot -sivulta "Tarkasta edelliset lainat" -kohta
+
+```
+/* Piilota asiakkaan tiedot -sivulta "Tarkasta edelliset lainat" -kohta */ 
+body#pat_moremember.pat li#patron-checkprev { display: none; } 
+```
+
 #### Piilota Muut määreet ja tunnukset -kohta asiakkaan muokkauksesta
 
 ```
