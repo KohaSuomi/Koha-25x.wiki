@@ -104,7 +104,7 @@ Jos otetaan vastaan hankinnassa useampi nide kerralla, pakollisia kenttiä ei ta
 
 ### OAI-haravointia varten OAI-tietovarannot
 
-Tämä muutos lisää käyttäjille mahdollisuuden lisätä Kohaan OAI-tietovarantoja, joiden metadata haravoideen ajastetulla ajolla. Haravoinnista voidaan lähettää sähköpostiraportti. Osoite, johon raportti lähetetään, määritetään OAI-PMH:HarvestEmailReport-järjestelmäasetukseen.
+Tämä muutos lisää käyttäjille mahdollisuuden lisätä Kohaan OAI-tietovarantoja, joiden metadata haravoidaan ajastetulla ajolla. Haravoinnista voidaan lähettää sähköpostiraportti. Osoite, johon raportti lähetetään, määritetään OAI-PMH:HarvestEmailReport-järjestelmäasetukseen.
 
 OAI-tietovarantojen listaus
 
