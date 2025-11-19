@@ -47,6 +47,8 @@ Tämä lisää uuden API endpointin, jolla pystyy listaamaan hankinnan tilauskor
 
 Hankinnassa toimittajien ylläpito-sivu on muutettu toimimaan [Vuella](https://fi.wikipedia.org/wiki/Vue.js). Toimittajat listataan nyt taulukkona, jossa on mukana kaikki Kohassa normaalit suodatus- ja järjestämisvaihtoehdot. Toimitajan tilauskoreihin pääsee klikkaamalla Tilauskori-sarakkeessa olevaa linkkiä.
 
+<img width="1572" height="864" alt="kuva" src="https://github.com/user-attachments/assets/8f6bbcc2-cf15-4151-86ed-ea4871be68a4" />
+
 [Monday Minutes: Vendors](https://www.youtube.com/watch?v=ZkORsNYKgfU)
 
 [38010](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=38010) Migrate vendors to Vue
