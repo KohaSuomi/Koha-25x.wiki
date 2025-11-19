@@ -133,7 +133,7 @@ Tietueen tallennukseen on  tehty muutos, joka tallentaa 005-kenttään nykyisen 
 
 ### Inventaarion tuloksiin mahdollisuus viedä tulokset
 
-Inventaarion tuloksiin on lisätty mahdollisuus viedä tulosta Excel- ja CSV-muotoon sekä kopioida tiedot ja tulostaa ne. Aiemmin se onnistui vain hakuehtojen valintasivulta.
+Inventaarion tuloksiin on lisätty mahdollisuus viedä taulukon tiedot Excel- ja CSV-muotoon sekä kopioida tiedot ja tulostaa ne. Aiemmin se onnistui vain hakuehtojen valintasivulta.
 
 <img width="900" height="302" alt="kuva" src="https://github.com/user-attachments/assets/e071d60b-3e21-418d-ab23-b94c5b4d164a" />
 
