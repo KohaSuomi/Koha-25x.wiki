@@ -205,7 +205,7 @@ Näytä aina lainat reaaliaikaisesti -valinta on piilotettu tällä hetkellä CS
 
 [14180](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=14180) Make “Always show checkouts immediately” a global setting
 
-### Muista valinta -valinta lainauksen varoituksiin/varmistuksiin
+### Muista istunnolle -valinta lainauksen varoituksiin/varmistuksiin
 
 Jos lainauksessa tulee varoitus tai pitää varmistaa jokin asia, on nyt mahdollista muistaa valinta kyseiselle asiakkaalle istunnon ajaksi, jolloin ei tarvitse jokaisen lainan kohdalla vahvistaa lainaa. Kun siirrytään toiseen asiakkaaseen, valinta pitää tehdä taas uudelleen.
 
