@@ -215,9 +215,12 @@ Jos lainauksessa tulee varoitus tai pitää varmistaa jokin asia, on nyt mahdoll
 
 ### Lainauskiellon raja mahdollista määrittää asiakastyyppikohtaisesti
 
-Lainauskiellon raja asetetaan järjestelmäasetuksessa _noissuecharge_ ja se koskee kaikkia asiakastyyppejä. Nyt on mahdollista määrittää asiakastyyppikohtaisesti lainauskiellon raja. Se onnistuu asiakastyypin muokkauksessa kohdasta "Lainausmaksun rajoitus" (Muuttuu muotoon "Lainauskiellon raja").
+Lainauskiellon raja asetetaan järjestelmäasetuksessa _noissuecharge_ ja se koskee kaikkia asiakastyyppejä. Nyt on mahdollista määrittää asiakastyyppikohtaisesti lainauskiellon raja. Se onnistuu asiakastyypin muokkauksessa kohdasta "Lainauskiellon raja".
 
 Myös Taattavien lainauskiellon raja (NoIssuesChargeGuarantees) ja Takaajien, joilla on taattavia, lainauskiellon rajan (NoIssuesChargeGuarantorsWithGuarantees) pystyy määrittämään asiakastyyppikohtaisesti.
+
+<img width="997" height="203" alt="Lainauskiellon raja" src="https://github.com/user-attachments/assets/a5241f32-d5bf-4fe6-8fb1-77dfcb133a4d" />
+
 
 [28924](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=28924) Allow checkout fine limit to be determined by patron category
 
