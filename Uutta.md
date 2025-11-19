@@ -119,9 +119,9 @@ Uuden OAI-tietovarannon lisääminen
 [35659](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=35659) OAI harvester
 
 
-### MARC-linkki nidepaketti-tietuesiin emon ja sen osien välille
+### MARC-linkki nidepaketti-tietueisiin emon ja sen osien välille
 
-Tämä muutos nidepaketti-toiminnallisuuteen lisää mahdollisuuden luoda 773-marc-kentän linkin emon ja nidepaketin osien välille.
+Tämä muutos nidepaketti-toiminnallisuuteen lisää mahdollisuuden luoda 773-MARC-kentän linkin emon ja nidepaketin osien välille.
 
 [29560](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=29560) Add option to create MARC links when adding items to bundles
 
