@@ -108,6 +108,12 @@ Tällä saa Kohan verkkokirjastossa päälle OverDriven integraation.
 
 * OPACShowLibraries
   * Show / Don't show a link to a page in the OPAC showing information about each library. 
+  * Näytä / Älä näytä linkki verkkokirjastoon kunkin kirjaston tietoihin.
+
+Tällä asetuksella saa Kohan verkkokirjastoon näkyville Kirjastot-linkin yläreunan hakupalkin alle. Kirjastot-sivu luodaan käyttäen ylläpidossa kirjastoille määritettyjä tietoja.
+
+**Suositus**: Älä näytä. Valinnalla ei ole merkitystä, koska meillä ei ole käytössä Kohan verkkokirjastoa.
+
 * OPACVirtualCard ja OPACVirtualCardBarcode
   * Don't allow / Allow patrons to access the 'My virtual card' tab on their account page on the OPAC. If set to allow, show a CODE39 / CODE128 / ... barcode in the patron's virtual card. 
 * OpacMetaRobots
