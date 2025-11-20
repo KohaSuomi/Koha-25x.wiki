@@ -641,7 +641,7 @@ Asiakkaiden erämuokkaukseen on lisätty mahdollisuus lisätä Viesti asiakkalle
 
 Tämä lisää asiakastyyppien ylläpitoon vaihtoehdon, jolla virkailijoiden lisäämien uudet asiakkaat pakotetaan vaihtamaan salasanansa ensimmäisen kirjautumisen yhteydessä.
 
-Testattava Finnan kanssa.
+Ei toimi Finnan kanssa.
 
 [33462](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=33462) Force password change for new patrons entered by staff
 
