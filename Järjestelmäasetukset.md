@@ -76,10 +76,16 @@ Tämän järjestelmäasetuksen avulla voit määrittää ajanjakson, jonka ajan 
 
 **Suositus**: Jätä tyhjäksi
 
-* OAI-PMH:HarvestEmailReport
+### OAI-PMH:HarvestEmailReport
   * After an OAI-PMH harvest, send a report email to the email address _osoite_
+  * Lähetä OAI-PMH-haravoinnin jälkeen raportti osoitteeseen _osoite_
+
+**Suositus**: Jätä tyhjäksi
+
 * OPACItemLocation
   * Show library and callnumber / library, collection code and callnumber / only library / library, location and callnumber for items on the OPAC search results. 
+
+
 * OPACLoginLabelTextContent
   * Use cardnumber / cardnumber or username / username as the label of the userid input field on the OPAC login form. 
 * OPACOverDrive
