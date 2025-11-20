@@ -144,9 +144,16 @@ Tällä asetuksella voi määrittää, näytetäänkö ODS latausmuotona tallenn
 **Suositus:** Kimpan päätöksen mukaan
 
 
-* ReportsExportLimit
+### ReportsExportLimit
   * Download a maximum of _x_ records when downloading from the reports module.
     NOTE: Only a positive value will enforce a limit. A specific limit in the report overrides this setting. 
+  * Lataa korkeintaan riviä, kun ladataan raporteista.
+    Huomioi: Vain positiivinen luku toimii raja-arvona. Raporttiin asetettu raja-arvo ohittaa tämän asetuksen. 
+
+Tämä järjestelmäasetus asettaa enimmäismäärän rivimäärälle, jonka voidaan viedä raportin tuloksista "Lataa"-painiketta painettaessa. Esimerkiksi: jos ReportsExportLimit on asetettu arvoon 100 ja raportissa on 123 tulosta, vain ensimmäiset 100 näytettävää tulosta ladataan.
+
+**Suositus**: Jätä tyhjäksi tai kimpan päätöksen mukaan
+
 * RestrictPatronsWithFailedNotices
   * Don't apply / Apply a restriction to a patron when their email and SMS messages fail to send at the Koha level.
     NOTE: This system preference requires the misc/cronjobs/restrict_patrons_with_failed_notices.pl cronjob. Ask your system administrator to schedule it. 
