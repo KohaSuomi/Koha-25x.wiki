@@ -274,7 +274,12 @@ Jos muutoksen tekee jo olemassa olevaan nidetyyppiin, tieto ei päivity jo olema
 
 Tämä muutos mahdollistaa määrittää lainasääntökohtaisesti noutamattoman varauksen maksun suuruuden. Jos laina- ja maksusäännöissä ei ole määritystä, käytetään ExpireReservesMaxPickUpDelayCharge-järjestelmäasetuksen määritystä.
 
+<img width="623" height="308" alt="kuva" src="https://github.com/user-attachments/assets/28da2b10-5031-4582-9db2-e464010f40e6" />
+
+
 Miten tämä suhtautuu meidän expire_holds.sh-ajoon, jolla poistetaan tietyiltä asiakastyypeiltä maksun jälkikäteen? Voidaanko siitä luopua?
+
+[Testaustiketti #116](https://github.com/KohaSuomi/Koha-25x/issues/166)
 
 [Monday Minutes: Define Charge for Late Hold](https://www.youtube.com/watch?v=rDYt7gBiwlI)
 
