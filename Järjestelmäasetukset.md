@@ -171,10 +171,18 @@ Kun tämä järjestelmäasetus on asetettu arvoon ”Käytä”, asiakkaan tilil
 
 Tällä asetuksella voi määrittää tekstiviesteille enimmäispituuden. Jos viestin pituus on tähän merkittyä pidempi, viesti katkaistaan loppumaan määritettyyn merkkimäärään.
 
-**Suositus**: Jätä tyhjäksi
+**Suositus**: Jätä tyhjäksi, jolloin viestejä ei katkaista.
 
-* SearchCancelledAndInvalidISBNandISSN
-   * Don't / Do search for cancelled or invalid forms of ISBN/ISSN when performing ISBN/ISSN search (when using Elasticsearch). 
+### SearchCancelledAndInvalidISBNandISSN
+  * Don't / Do search for cancelled or invalid forms of ISBN/ISSN when performing ISBN/ISSN search (when using Elasticsearch). 
+  * Älä hae / Hae peruutettuja ja virheellisiä muotoja ISBN/ISSN:stä kun tehdään ISBN/ISSN-haku (käytettäessä Elasticsearchiä). 
+
+Tämä järjestelmäasetus määrittää, palauttaako ISBN- tai ISSN-haku myös tietueet, joissa hakusana on MARC-kentässä 020$z (Peruutettu/virheellinen ISBN) tai 022$z (Peruutettu ISSN).
+
+Peruutetut tai virheelliset ISBN- tai ISSN-numerot palautetaan tästä asetuksesta riippumatta keyword-haulla. Tämä järjestelmäasetus koskee vain hakua ISBN- tai ISSN-kenttien perusteella.
+
+**Suositus**: Älä hae, koska meillä on erikseen indeksit isbn-all ja issn-all, joissa on mukana virheelliset ja peruutetut tunnukset.
+
 * StaffInterfaceLanguages
   * Enable the following languages on the staff interface: 
 * SuggestionsLog
