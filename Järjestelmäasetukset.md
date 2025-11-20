@@ -183,7 +183,7 @@ Peruutetut tai virheelliset ISBN- tai ISSN-numerot palautetaan tästä asetukses
 
 **Suositus**: Älä hae, koska meillä on erikseen indeksit isbn-all ja issn-all, joissa on mukana virheelliset ja peruutetut tunnukset.
 
-* StaffInterfaceLanguages
+### StaffInterfaceLanguages
   * Enable the following languages on the staff interface: 
   * Valitse virkailijaliittymässä käytettävissä olevat kielet: 
 
@@ -191,8 +191,12 @@ Tämä on sama asetus kuin aiemmin _languages_, asetuksen nimi on muuttunut.
 
 **Suositus**: Kimpan päätöksen mukaan
 
-* SuggestionsLog
+### SuggestionsLog
   * Don't log / Log any changes to purchase suggestions (create, modify, delete). 
+  * Älä kerää lokia / Kerää lokia mistä tahansa muutoksista hankintaehdotuksiin (luonti, muokkaus, poisto).
+
+**Suositus**: Älä kerää, koska hankintaehdotus-moduulia ei juurikaan käytetä.
+
 * z3950Status
   * Define custom rules to show specific items as not available in Z3950. Rules are defined with item database fields as keys and an array of values.
 * AlwaysShowHoldingsTableFilters
