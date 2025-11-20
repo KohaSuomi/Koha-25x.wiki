@@ -72,6 +72,8 @@ Sallii tilausten lisäämisen, kun tuodaan kuvailutietueita tietokantaan.
   * Don't refund lost fees if the fee was paid in full or if the balance of the fee was paid more than _x_ days ago. 
   * Älä palauta kadonneen aineiston maksua, jos maksu on maksettu kokonaan tai maksu on maksettu enemmän kuin x päivää sitten. 
 
+Tämän järjestelmäasetuksen avulla voit määrittää ajanjakson, jonka ajan kadonneiden niteiden korvausmaksu hyvitetään sen jälkeen, kun se on maksettu kokonaan tai osittain. Tämä on hyödyllistä kirjastoille, jotka haluavat hyvittää äskettäin maksettuja maksuja, mutta eivät kauan sitten maksettuja maksuja.
+
 **Suositus**: Jätä tyhjäksi
 
 * OAI-PMH:HarvestEmailReport
