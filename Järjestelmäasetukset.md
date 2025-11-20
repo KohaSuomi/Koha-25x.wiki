@@ -185,6 +185,12 @@ Peruutetut tai virheelliset ISBN- tai ISSN-numerot palautetaan tästä asetukses
 
 * StaffInterfaceLanguages
   * Enable the following languages on the staff interface: 
+  * Valitse virkailijaliittymässä käytettävissä olevat kielet: 
+
+Tämä on sama asetus kuin aiemmin _languages_, asetuksen nimi on muuttunut.
+
+**Suositus**: Kimpan päätöksen mukaan
+
 * SuggestionsLog
   * Don't log / Log any changes to purchase suggestions (create, modify, delete). 
 * z3950Status
