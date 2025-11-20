@@ -124,9 +124,9 @@ Tällä asetuksella voi sallia asiakkaiden päästä Kohan verkkokirjastossa vir
 
 ### OpacMetaRobots
   * Control how search engines index the OPAC by adding a robots meta tag with nofollow / noindex options.
-    nofollow: This option tells search engines not to follow any links on the OPAC. If you don't specify this rule, search engines may use links on the page to discover those linked pages.
-    noindex: This option instructs search engines not to index the OPAC at all. This means the OPAC won't appear in search results. This might be useful for internal library catalogs that are not intended for public search.
-    both: Search engines won't follow any links on the OPAC and won't index the OPAC itself. 
+    * nofollow: This option tells search engines not to follow any links on the OPAC. If you don't specify this rule, search engines may use links on the page to discover those linked pages.
+    * noindex: This option instructs search engines not to index the OPAC at all. This means the OPAC won't appear in search results. This might be useful for internal library catalogs that are not intended for public search.
+    * both: Search engines won't follow any links on the OPAC and won't index the OPAC itself. 
 
   * Kontrolloi kuinka hakukoneet indeksoivat verkkokirjastoa lisäämällä hakumoottoreiden meta-elementtejä _Valitse..._ valinta.
     * nofollow: Tämä valinta estää hakukoneita seuraamasta linkkejä verkkokirjastossa. Jos et määrittele tätä sääntöä, hakukoneet voivat käyttää sivulla olevia linkkejä linkitettyjen sivujen löytämiseen.
@@ -135,8 +135,15 @@ Tällä asetuksella voi sallia asiakkaiden päästä Kohan verkkokirjastossa vir
 
 **Suositus**: Jätä tyhjäksi. Tällä ei pitäisi olla merkitystä, koska meillä ei ole käytössä Kohan verkkokirjastoa.
 
-* ReportsExportFormatODS
+###  ReportsExportFormatODS
   * Allow / Don't allow Open Document Spreadsheet (ODS) as download format in reports. 
+  * Salli / Älä salli Open Document Spreadsheet (ODS) latausmuotona raporteissa.
+
+Tällä asetuksella voi määrittää, näytetäänkö ODS latausmuotona tallennettujen raporttien tulosten Lataa-valikossa.
+
+**Suositus:** Kimpan päätöksen mukaan
+
+
 * ReportsExportLimit
   * Download a maximum of _x_ records when downloading from the reports module.
     NOTE: Only a positive value will enforce a limit. A specific limit in the report overrides this setting. 
