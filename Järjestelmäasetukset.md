@@ -122,11 +122,19 @@ Tällä asetuksella voi sallia asiakkaiden päästä Kohan verkkokirjastossa vir
 
 **Suositus**: Älä salli. Tällä valinnalla ei ole merkitystä, koska meillä ei ole käytössä Kohan verkkokirjastoa.
 
-* OpacMetaRobots
+### OpacMetaRobots
   * Control how search engines index the OPAC by adding a robots meta tag with nofollow / noindex options.
     nofollow: This option tells search engines not to follow any links on the OPAC. If you don't specify this rule, search engines may use links on the page to discover those linked pages.
     noindex: This option instructs search engines not to index the OPAC at all. This means the OPAC won't appear in search results. This might be useful for internal library catalogs that are not intended for public search.
     both: Search engines won't follow any links on the OPAC and won't index the OPAC itself. 
+
+  * Kontrolloi kuinka hakukoneet indeksoivat verkkokirjastoa lisäämällä hakumoottoreiden meta-elementtejä _Valitse..._ valinta.
+    * nofollow: Tämä valinta estää hakukoneita seuraamasta linkkejä verkkokirjastossa. Jos et määrittele tätä sääntöä, hakukoneet voivat käyttää sivulla olevia linkkejä linkitettyjen sivujen löytämiseen.
+    * noindex: Tällä asetuksella estetään hakukoneita indeksoimasta verkkokirjaston sisältöä. Tämä tarkoittaa, että verkkokirjasto ei näy hakutuloksissa. Tämä voi olla hyödyllistä kirjaston sisäiseen käyttöön tehdyllä tietokannalla, jota ei ole tarkoitettu asiakkaiden haettavaksi.
+    * both: Hakukoneet eivät seuraa mitään linkkejä verkkokirjastossa eivätkä indeksoi verkkokirjaston sisältöä. 
+
+**Suositus**: Jätä tyhjäksi. Tällä ei pitäisi olla merkitystä, koska meillä ei ole käytössä Kohan verkkokirjastoa.
+
 * ReportsExportFormatODS
   * Allow / Don't allow Open Document Spreadsheet (ODS) as download format in reports. 
 * ReportsExportLimit
