@@ -98,8 +98,14 @@ Tämän järjestelmäasetuksen avulla voit valita OPACissa kirjautumislomakkeen 
 
 **Suositus**: Ei merkitystä, minkä valitsee, koska meillä ei ole käytössä Kohan verkkokirjasto. Ainoastaan, jos SCO on käytössä, tällä voi olla merkitystä, jolloin tähän kannattaa valita _kirjastokorttia_.
 
-* OPACOverDrive
-  * Don't enable / Enable OverDrive integration in the OPAC. 
+### OPACOverDrive
+  * Don't enable / Enable OverDrive integration in the OPAC.
+  * Älä salli / Salli OverDriven integraatio Kohan verkkokirjastossa.
+
+Tällä saa Kohan verkkokirjastossa päälle OverDriven integraation.
+
+**Suositus**: Älä salli, koska meillä ei ole Kohan verkkokirjastoa käytössä.
+
 * OPACShowLibraries
   * Show / Don't show a link to a page in the OPAC showing information about each library. 
 * OPACVirtualCard ja OPACVirtualCardBarcode
