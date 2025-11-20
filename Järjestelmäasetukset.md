@@ -82,7 +82,7 @@ Tämän järjestelmäasetuksen avulla voit määrittää ajanjakson, jonka ajan 
 
 **Suositus**: Jätä tyhjäksi
 
-* OPACItemLocation
+### OPACItemLocation
   * Show library and callnumber / library, collection code and callnumber / only library / library, location and callnumber for items on the OPAC search results. 
   * Näytä kirjasto ja luokka / kirjasto, kokoelma ja luokka / vain kirjasto / kirjasto, hyllypaikka ja luokka verkkokirjastossa hakutuloksen niteille
 
@@ -90,8 +90,14 @@ Tämän asetuksen avulla voi valita, OPAC-hakutuloksissa XSLT-tyylitiedoston oll
 
 **Suositus**: Ei merkitystä, minkä valitsee, koska meillä ei ole käytössä Kohan verkkokirjastoa.
 
-* OPACLoginLabelTextContent
+### OPACLoginLabelTextContent
   * Use cardnumber / cardnumber or username / username as the label of the userid input field on the OPAC login form. 
+  * Käytä kirjastokorttia / kirjastorttia tai käyttäjätunnusta / käyttäjätunnusta kirjautumistunnuksen otsikkona verkkokirjsaton kirjautumisessa
+
+Tämän järjestelmäasetuksen avulla voit valita OPACissa kirjautumislomakkeen ensimmäisen kentän otsikon.
+
+**Suositus**: Ei merkitystä, minkä valitsee, koska meillä ei ole käytössä Kohan verkkokirjasto. Ainoastaan, jos SCO on käytössä, tällä voi olla merkitystä, jolloin tähän kannattaa valita _kirjastokorttia_.
+
 * OPACOverDrive
   * Don't enable / Enable OverDrive integration in the OPAC. 
 * OPACShowLibraries
