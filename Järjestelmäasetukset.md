@@ -84,7 +84,11 @@ Tämän järjestelmäasetuksen avulla voit määrittää ajanjakson, jonka ajan 
 
 * OPACItemLocation
   * Show library and callnumber / library, collection code and callnumber / only library / library, location and callnumber for items on the OPAC search results. 
+  * Näytä kirjasto ja luokka / kirjasto, kokoelma ja luokka / vain kirjasto / kirjasto, hyllypaikka ja luokka verkkokirjastossa hakutuloksen niteille
 
+Tämän asetuksen avulla voi valita, OPAC-hakutuloksissa XSLT-tyylitiedoston ollessa käytössä, näytetäänkö kirjaston ja luokan lisäksi kokoelma tai hyllypaikka.
+
+**Suositus**: Ei merkitystä, minkä valitsee, koska meillä ei ole käytössä Kohan verkkokirjastoa.
 
 * OPACLoginLabelTextContent
   * Use cardnumber / cardnumber or username / username as the label of the userid input field on the OPAC login form. 
