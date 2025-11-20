@@ -850,7 +850,7 @@ Tämä lisää Hae indekseistä -hakuun mukaan mahdollisuuden hakea myös signum
 Nidehaun tulostaulukko on muutettu sellaiseksi, että siinä näytettävät sarakkeet voi määrittää taulujen asetukset -sivulla ylläpidossa.
 
 Määrittele-napista pääsee taulujen asetuksiin suoraan nidehaun taulun kohdalle.
-<img width="1898" height="426" alt="kuva" src="https://github.com/user-attachments/assets/8e58daf6-9c15-4421-ab11-4dae49289246" />
+<img width="898" height="326" alt="kuva" src="https://github.com/user-attachments/assets/8e58daf6-9c15-4421-ab11-4dae49289246" />
 
 Taulujen asetuksissa sarakkeita voi piilottaa ja määrittää sellaisiksi, että käyttäjä ei pysty muuttamaan valintaa:
 
