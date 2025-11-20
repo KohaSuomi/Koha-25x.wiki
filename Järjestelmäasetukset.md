@@ -114,8 +114,14 @@ Tällä asetuksella saa Kohan verkkokirjastoon näkyville Kirjastot-linkin ylär
 
 **Suositus**: Älä näytä. Valinnalla ei ole merkitystä, koska meillä ei ole käytössä Kohan verkkokirjastoa.
 
-* OPACVirtualCard ja OPACVirtualCardBarcode
+### OPACVirtualCard ja OPACVirtualCardBarcode
   * Don't allow / Allow patrons to access the 'My virtual card' tab on their account page on the OPAC. If set to allow, show a CODE39 / CODE128 / ... barcode in the patron's virtual card. 
+  * Älä salli / Salli asiakkaiden päästä virtuaalikirjastokorttiinsa verkkokirjaston Omat tiedot -sivulla. Jos sallittu, näytä CODE39 / CODE128 / ... -muotoinen viivakoodi asiakkaan virtuaalikortissa.
+
+Tällä asetuksella voi sallia asiakkaiden päästä Kohan verkkokirjastossa virtuaalikorttiin omissa tiedoissa ja valitaan viivakoodille käytettävä viivakoodiformaatti.
+
+**Suositus**: Älä salli. Tällä valinnalla ei ole merkitystä, koska meillä ei ole käytössä Kohan verkkokirjastoa.
+
 * OpacMetaRobots
   * Control how search engines index the OPAC by adding a robots meta tag with nofollow / noindex options.
     nofollow: This option tells search engines not to follow any links on the OPAC. If you don't specify this rule, search engines may use links on the page to discover those linked pages.
