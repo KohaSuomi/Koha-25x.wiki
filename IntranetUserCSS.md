@@ -821,6 +821,17 @@ Tällä saa piiloon perustiedot-näytöltä esim. asiasanojen perästä suurennu
 body#catalog_detail .authlink { display: none; }
 ```
 
+#### Piilota Useita ulkoasuja -rivi perustiedot-näytöltä
+
+Tässä rivillä näkyy tiedot hassusti, joten rivin voi halutessaan piilottaa.
+
+<img width="499" height="87" alt="kuva" src="https://github.com/user-attachments/assets/2baa8212-cc5c-48ca-87fe-e0bdf084f755" />
+
+```
+/* Piilota Useita ulkoasuja -rivi perustiedot-näytöltä */ 
+body#catalog_detail.catalog span.results_summary.add_physical_form { display: none; } 
+```
+
 ## Varaukset
 
 ### Varaukset, suositeltavat
