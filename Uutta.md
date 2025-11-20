@@ -488,6 +488,8 @@ Tämä lisää varmistusilmoituksen, kun listaa poistetaan Listasi- tai Julkiset
 
 Perustiedot-näytölle on lisätty linkki käyttäjän yksityiseen listaan, mikäli tietue on osa hänen listaansa.
 
+<img width="900" height="300" alt="kuva" src="https://github.com/user-attachments/assets/c514cfa1-8863-4cf6-8c02-764ddbacdb14" />
+
 [Monday Minutes: Links to Private Lists](https://www.youtube.com/watch?v=sYT-DAOtCLY)
 
 [39238](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=39238) Add links toward private lists in bibliographic record detail page in staff interface
