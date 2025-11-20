@@ -154,9 +154,17 @@ Tämä järjestelmäasetus asettaa enimmäismäärän rivimäärälle, jonka voi
 
 **Suositus**: Jätä tyhjäksi tai kimpan päätöksen mukaan
 
-* RestrictPatronsWithFailedNotices
+### RestrictPatronsWithFailedNotices
   * Don't apply / Apply a restriction to a patron when their email and SMS messages fail to send at the Koha level.
     NOTE: This system preference requires the misc/cronjobs/restrict_patrons_with_failed_notices.pl cronjob. Ask your system administrator to schedule it. 
+  * Älä aseta / Aseta asiakkaalle rajoitus(ta), kun viestin lähetys sähköpostiin tai tekstiviestinä heille epäonnistuu Kohassa.
+    Huomioi: Tämä järjestelmäasetus vaatii misc/cronjobs/restrict_patrons_with_failed_notices.pl -ajastetun ajon. Pyydä kehittäjiä ajastamaan se. Ajettaessa ajo lisää rajoituksen kaikille asiakkaille, joilla on epäonnistunut sähköpostin tai sms-viestin lähetys edellisen seitsemän päivän aikana. 
+
+Kun tämä järjestelmäasetus on asetettu arvoon ”Käytä”, asiakkaan tilille lisätään automaattisesti rajoitus, kun sähköposti- tai tekstiviesti-ilmoituksen lähetys Kohassa epäonnistuu. Rajoituksen tarkoituksena on "pakottaa" asiakas päivittämään sähköpostiosoitteensa tai tekstiviestinumeronsa.
+
+**Suositus**: Älä aseta. Kirjastolain mukaan lainauskieltoa ei voida asettaa yhteystietojen tarkistamistarpeen vuoksi.
+
+
 * SMSSendMaxChar
   * Limit messages to _x_ characters (no limitation if empty). 
 * SearchCancelledAndInvalidISBNandISSN
