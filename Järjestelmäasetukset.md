@@ -35,13 +35,31 @@ Tällä voi pakottaa virkailijan lisäämät asiakkaat vaihtamaan salasanansa, k
 
 **Suositus**: Älä pakota
 
-* HoldsQueueParallelLoopsCount
+### HoldsQueueParallelLoopsCount
   * When building the holds queue, calculate hold matches using _x_ parallel loop(s). The more loops used, the faster it will calculate and the more computing resources it will use. 
-* IncludeSeeAlsoFromInSearches
+  * Kun luodaan varausjonoa, laske varausten tärppäytykset käyttäen rinnakkaista silmukkaa. Mitä enemmän silmukoita käytetään, sitä nopeammin lasketaan ja sitä enemmän käytetään laskentaresursseja. 
+
+Meillä ei käytetä Varausjono-toimintoa.
+
+**Suositus**: 1
+
+### IncludeSeeAlsoFromInSearches
   * Don't include / Do include _see also_ from headings in bibliographic searches. Please note: you will need to reindex your bibliographic database when changing this preference. 
-* JobsNotificationMethod
+  * Älä sisällytä / Sisällytä katso myös (ei suositeltava muoto) otsikot nimekehaussa. Huomaa: tietokanta pitää uudelleenindeksoida, kun tätä asetusta muutetaan. 
+
+Kun tämä järjestelmäasetus on asetettu arvoon ”Sisällytä”, hakukoneen indeksoija lisää bibliografisiin tietueisiin katso myös -otsikot auktoriteettitietueista (kentät 5XX) indeksoinnin yhteydessä, jolloin termillä tehty haku palauttaa myös tietueet, joissa on siihen liittyvät termit.
+
+Esimerkiksi arvoon ”Sisällytä” asetettuna: jos ”Internet-lukutaito” -auktoriteettitietueessasi on kentässä 550 ”Tietotaito” (laajempi otsikko), näet hakiessasi ”Tietotaito” myös otsikot, jotka käyttävät yksinomaan suppeampaa otsikkoa ”Internet-lukutaito”.
+
+**Suositus**: Älä sisällytä, koska meidän auktoriteetit eivät ole tarpeeksi hyvässä kunnossa
+
+### JobsNotificationMethod
   * Use STOMP / polling as the preferred job worker notification method. STOMP (default) requires RabbitMQ running. Polling will be used as a fallback if RabbitMQ is not accessible. 
-  * Suositus: Valitse **polling**, jolloin saadaan Kohan logeilta pois turhat RabbitMQ:n tekemät valitukset.
+  * Käytä STOMP / kyselyä taustatöiden ilmoitustapana. STOMP (oletus) vaatii toimiakseen RabbitMQ:n. Kyselyä käytetään varmistuksen, jos RabbitMQ ei ole käytettävissä. 
+
+**Suositus**: Valitse **kyselyä/polling**, jolloin saadaan Kohan logeilta pois turhat RabbitMQ:n tekemät valitukset. Meillä ei ole käytössä RabbitMQ.
+
+
 * MarcOrderingAutomation
   * Disable / Enable automatic order line creation from MARC records. 
 * NoRefundOnLostFinesPaidAge
