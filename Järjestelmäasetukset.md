@@ -165,8 +165,14 @@ Kun tämä järjestelmäasetus on asetettu arvoon ”Käytä”, asiakkaan tilil
 **Suositus**: Älä aseta. Kirjastolain mukaan lainauskieltoa ei voida asettaa yhteystietojen tarkistamistarpeen vuoksi.
 
 
-* SMSSendMaxChar
-  * Limit messages to _x_ characters (no limitation if empty). 
+### SMSSendMaxChar
+  * Limit messages to _x_ characters (no limitation if empty).
+  * Rajoita viestien koko _x_ merkkiin (ei rajoitusta, jos tyhjä). 
+
+Tällä asetuksella voi määrittää tekstiviesteille enimmäispituuden. Jos viestin pituus on tähän merkittyä pidempi, viesti katkaistaan loppumaan määritettyyn merkkimäärään.
+
+**Suositus**: Jätä tyhjäksi
+
 * SearchCancelledAndInvalidISBNandISSN
    * Don't / Do search for cancelled or invalid forms of ISBN/ISSN when performing ISBN/ISSN search (when using Elasticsearch). 
 * StaffInterfaceLanguages
