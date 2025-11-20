@@ -197,8 +197,15 @@ Tämä on sama asetus kuin aiemmin _languages_, asetuksen nimi on muuttunut.
 
 **Suositus**: Älä kerää, koska hankintaehdotus-moduulia ei juurikaan käytetä.
 
-* z3950Status
+### z3950Status
   * Define custom rules to show specific items as not available in Z3950. Rules are defined with item database fields as keys and an array of values.
+  * Määrittele sääntöjä, joilla tietyt niteet voidaan määrittää ei-saatavaksi Z39.50-hauissa. Säännöt määritellään nidetaulun kenttien ja niiden arvojen pareina.
+
+Tällä asetuksella voi määrittää niteet ei-saatavaksi Z39.50-hauissa.
+
+**Suositus**: Jätä tyhjäksi, koska meillä ei ole ulospäin auki olevaa Z39.50-palvelinta/palvelua
+
+
 * AlwaysShowHoldingsTableFilters
   * Don't / Do always show filters by default on the holdings table in the record details page in the staff interface. 
 * AutoILLBackendPriority
