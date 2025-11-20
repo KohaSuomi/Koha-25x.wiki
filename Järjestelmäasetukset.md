@@ -60,10 +60,18 @@ Esimerkiksi arvoon ”Sisällytä” asetettuna: jos ”Internet-lukutaito” -a
 **Suositus**: Valitse **kyselyä/polling**, jolloin saadaan Kohan logeilta pois turhat RabbitMQ:n tekemät valitukset. Meillä ei ole käytössä RabbitMQ.
 
 
-* MarcOrderingAutomation
+### MarcOrderingAutomation
   * Disable / Enable automatic order line creation from MARC records. 
+  * Älä käytä / Käytä automaattista tilausten luontia MARC-tietueista.
+
+Sallii tilausten lisäämisen, kun tuodaan kuvailutietueita tietokantaan.
+
+**Suositus**: Älä käytä
+
 * NoRefundOnLostFinesPaidAge
   * Don't refund lost fees if the fee was paid in full or if the balance of the fee was paid more than _x_ days ago. 
+
+
 * OAI-PMH:HarvestEmailReport
   * After an OAI-PMH harvest, send a report email to the email address _osoite_
 * OPACItemLocation
