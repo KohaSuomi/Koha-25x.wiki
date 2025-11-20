@@ -68,9 +68,11 @@ Sallii tilausten lisäämisen, kun tuodaan kuvailutietueita tietokantaan.
 
 **Suositus**: Älä käytä
 
-* NoRefundOnLostFinesPaidAge
+### NoRefundOnLostFinesPaidAge
   * Don't refund lost fees if the fee was paid in full or if the balance of the fee was paid more than _x_ days ago. 
+  * Älä palauta kadonneen aineiston maksua, jos maksu on maksettu kokonaan tai maksu on maksettu enemmän kuin x päivää sitten. 
 
+**Suositus**: Jätä tyhjäksi
 
 * OAI-PMH:HarvestEmailReport
   * After an OAI-PMH harvest, send a report email to the email address _osoite_
