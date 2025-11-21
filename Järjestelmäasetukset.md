@@ -244,9 +244,14 @@ Asetuksella saa lokitettua erikseen action_logs-tauluun kirjastokortin numeroon 
 
 **Suositus**: Älä ota huomioon, koska meidän auktoriteettitietueet eivät ole tarpeeksi hyvässä kunnossa.
 
-* ElasticsearchBoostFieldMatch
+### ElasticsearchBoostFieldMatch
   * Disable / Enable adding a second 'match' field search to the ES query to boost relevancy. Keyword and title fields will be boosted with title-cover, other fields will boost directly. This will not boost CCL style searches, only standard or advanced searches. 
-  * Toimii vähän samaan tapaan kuin ,ext-haku toimi Zebran aikaan eli jos hakutermi vastaa nimekettä, niin teos nostetaan relevanssissa ylös hakutuloksissa.
+  * Älä salli / Salli toisen 'vastaavuus'-kentän lisääminen Elasticsearchin kyselyyn osuvuuden tehostamiseksi. Sanahaku ja nimeke -kentät tehostetaan title-cover-indeksillä, muut kentät tehostetaan suoraan. Tämä ei tehosta CCS-tyylisiä hakuja, vain perus- ja tarkkoja hakuja.
+   
+Jos hakutermi vastaa nimekettä, niin teos nostetaan relevanssissa ylös hakutuloksissa. Tämä ei vaadi uudelleenindeksointia, joten asetuksen toimintaa voi testailla helposti.
+
+**Suositus**: Kimpan päätöksen mukaan
+
 * HoldCancellationRequestSIP
   *  Don't / Do set holds cancelled via SIP as cancellation requests. 
 * ILLHistoryCheck
