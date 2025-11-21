@@ -269,8 +269,14 @@ Tarkistus ei estä tekemästä uutta kaukolainapyyntöä.
 
 **Suositus**: Kimpan päätöksen mukaan
 
-* ILLOpacUnauthenticatedRequest
+### ILLOpacUnauthenticatedRequest
   * Don't allow / Allow OPAC users to place ILL requests without having to be logged in. 
+  * Älä salli / Salli asiakkaiden tehdä kaukolainapyyntöjä verkkokirjastossa ilman kirjautumista.
+
+Koskee Kohan verkkokirjastoa, ei toimi Finnan kanssa.
+
+**Suositus**: Älä salli
+
 * ILLRequestsTabs
   * Add customizable tabs to interlibrary loan requests list: 
 * LanguageToUseOnMerge
