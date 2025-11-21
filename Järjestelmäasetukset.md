@@ -216,8 +216,12 @@ Asetuksella saa perustiedot-näytöllä näkymään kookelmat-taulukossa automaa
 
 **Suositus**: Kimpan päätöksen mukaan, mutta jos rajaukset näytetään automaattisesti, vähentää se mahdollisesti hiiren klikkauksia, kun käyttäjien ei tarvitse erikseen ottaa rajauksia näkyville.
 
-* AutoILLBackendPriority
+### AutoILLBackendPriority
   * Select which backends will be queried for availability and in what order of priority. The first available backend will be suggested to place the request with. If no backend is selected, automatic backend selection will not take place. 
+  * Valitse, mistä taustajärjestelmistä haetaan saatavuustietoja ja missä järjestyksessä. Ensimmäistä taustajärjestelmää, jossa on saatavana olevia, ehdotetaan pyyntöpaikaksi. Jos taustajärjestelmää ei valita, automaattista taustajärjestelmän valintaa ei tehdä. 
+
+**Suositus**: Tähän ei voi valita mitään, koska meillä ei ole kaukolainamoduulia varten ulkoisia taustajärjestelmiä (backendejä)
+
 * AutomaticEmailReceipts
   * Don't send / Send email receipts to patrons for payments and writeoffs. 
 * CardnumberLog
