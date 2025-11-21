@@ -1,11 +1,15 @@
-edit_accountline_notes
+### edit_accountline_notes
 
-marc_order_manage
+Uusi oikeus updatecharges-osiossa. Antaa oikeuden muokata Tapahtumat-sivulla maksurivien huomautuksia.
 
-suggestions_create
+### marc_order_manage
 
-suggestions_delete
+Uusi oikeus acquisition-osiossa. Antaa oikeuden hallinnoida MARC-tilauksia. Ei meillä käytössä.
 
-create_public_lists
+### suggestions_create ja suggestions_delete
 
-use_public_lists
+Uudet oikeudet suggestions-osiossa. Entisen suggestions_managen lisäksi lisätty oikeudet luoda ja poistaa hankintaehdotuksia.
+
+### create_public_lists ja use_public_lists
+
+Uudet oikeudet lists-osiossa. Toinen sallii julkisten listojen luomisen ja toinen niiden käyttämisen.
