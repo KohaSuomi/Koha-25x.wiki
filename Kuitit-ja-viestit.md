@@ -101,5 +101,20 @@ SFTP upload failed:
 SFTP upload succeeded
 ```
 
-* TICKET_ASSIGNED
+### TICKET_ASSIGNED
+
+Tämä viesti lähtee käyttäjälle (henkilökuntaa), jolle kuvailutietueen virheilmoitus on vastuutettu. 
+
+HTML-viesti-kohtaan täppä.
+```
+[%- PROCESS 'html_helpers.inc' -%]
+[%- USE Koha -%]
+Dear cataloger,<br>
+[%- INCLUDE 'patron-title.inc' patron => librarian -%] has assigned the following concern with <a href='[%- Koha.Preference('staffClientBaseURL') -%]/cgi-bin/koha/catalogue/detail.pl?biblionumber=[% ticket.biblio.biblionumber %]' >[%- INCLUDE 'biblio-title.inc' biblio=ticket.biblio link = 0 -%]</a> to you<br>
+<br>
+[%- ticket.body -%]<br>
+<br>
+You can action this concern from the <a href='[%- Koha.Preference('staffClientBaseURL') -%]/cgi-bin/koha/cataloguing/concerns.pl'>concern management page</a>.
+```
+
 * TRANSFER_OWNERSHIP
