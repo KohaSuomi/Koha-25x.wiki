@@ -331,8 +331,14 @@ Koskee Kohan omaa verkkokirjastoa.
 
 **Suositus**: Älä näytä
 
-* TransfersLog
+### TransfersLog
   * Don't log / Log  item transfers. 
+  * Älä kerää lokia / Kerää lokia niteiden kuljetuksista.
+
+Lisää reilusti syntyvän lokin määrää.
+
+**Suositus**: Älä kerää lokia. Voi laittaa väliaikaisesti päälle ongelmatilanteissa tai testatessa.
+
 * FacetSortingLocale
   * Järjestä fasettien nimet käyttäen x lokaalia, kun FacetOrder-järjestelmäasetukseen on asetettu "aakkosjärjestyksessä". Tämä mahdollistaa Unicoden mukaisen diakriittisten merkkien oikeanlaisen järjestämisen ja lokaalille ominaisen aakkostusjärjestyksen. 
   * Suositus: Valitse tähän valikosta Finnish
