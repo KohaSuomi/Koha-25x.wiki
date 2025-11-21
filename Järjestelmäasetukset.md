@@ -277,8 +277,25 @@ Koskee Kohan verkkokirjastoa, ei toimi Finnan kanssa.
 
 **Suositus**: Älä salli
 
-* ILLRequestsTabs
+### ILLRequestsTabs
   * Add customizable tabs to interlibrary loan requests list: 
+  * Lisää muokattavia välilehtiä kaukolainapyyntölistalle: 
+
+<img width="491" height="475" alt="kuva" src="https://github.com/user-attachments/assets/59fea12e-6a2c-4b62-9482-9cab57f46ab8" />
+
+Jos kaukolainamoduuli on käytössä, niin lisää tällainen sääntö:
+
+```
+- name: Pyydetyt
+  status:
+    - REQ
+    - GENREQ
+- name: Valmiit
+  status:
+    - COMP
+```
+
+**Suositus**: Kimpan päätöksen mukaan
 * LanguageToUseOnMerge
   * If set, the authority field having the given language code in its $7 subfield will be used in the bibliographic record if it exists, rather than the first field. The code can be in a short, 2 characters long form (example: ba for latin) or in a long, 8 characters long form, with the short form in position 5 and 6 starting from 1 (example: ba0yba0y for latin). A list of available codes can be found here: https://documentation.abes.fr/sudoc/formats/unmb/DonneesCodees/CodesZone104.htm#$d. **Please note that this feature is available only for UNIMARC.**
 * LinkerConsiderDiacritics
