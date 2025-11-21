@@ -261,8 +261,14 @@ Asetuksella valitaan, asetetaanko SIPin kautta tulleet varausten peruuttamiset v
 **Suositus**: Kimpan päätöksen mukaisesti
 
 
-* ILLHistoryCheck
+### ILLHistoryCheck
   *  Don't Check / Check if an ILL request has previously been placed by the same patron. Verification is done using one of the following identifier fields: DOI, Pubmed ID or ISBN. 
+  * Älä tarkista / Tarkista onko asiakas tehnyt aiemmin kaukolainapyynnön samaan teokseen. Vertailu tehdään käyttäen seuraavia tunnuksia: DOI, Pubmed ID tai ISBN.
+
+Tarkistus ei estä tekemästä uutta kaukolainapyyntöä.
+
+**Suositus**: Kimpan päätöksen mukaan
+
 * ILLOpacUnauthenticatedRequest
   * Don't allow / Allow OPAC users to place ILL requests without having to be logged in. 
 * ILLRequestsTabs
