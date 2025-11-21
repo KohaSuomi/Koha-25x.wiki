@@ -206,8 +206,16 @@ Tällä asetuksella voi määrittää niteet ei-saatavaksi Z39.50-hauissa.
 **Suositus**: Jätä tyhjäksi, koska meillä ei ole ulospäin auki olevaa Z39.50-palvelinta/palvelua
 
 
-* AlwaysShowHoldingsTableFilters
+### AlwaysShowHoldingsTableFilters
   * Don't / Do always show filters by default on the holdings table in the record details page in the staff interface. 
+  * Älä näytä / Näytä aina oletuksena virkailijaliittymässä perustiedot-näytön kokoelmat-taulun suodatuksia.
+
+Asetuksella saa perustiedot-näytöllä näkymään kookelmat-taulukossa automaattisesti rajaukset.
+
+<img width="1578" height="363" alt="kuva" src="https://github.com/user-attachments/assets/12423c34-4177-428c-a707-98f0db96b706" />
+
+**Suositus**: Kimpan päätöksen mukaan, mutta jos rajaukset näytetään automaattisesti, vähentää se mahdollisesti hiiren klikkauksia, kun käyttäjien ei tarvitse erikseen ottaa rajauksia näkyville.
+
 * AutoILLBackendPriority
   * Select which backends will be queried for availability and in what order of priority. The first available backend will be suggested to place the request with. If no backend is selected, automatic backend selection will not take place. 
 * AutomaticEmailReceipts
