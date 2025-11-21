@@ -64,7 +64,25 @@ Kind regards<br>
 <br>
 [% booking.pickup_library.branchname %]
 ```
-* OAI_HARVEST_REPORT
+### OAI_HARVEST_REPORT
+
+Tämä on viesti, joka lähetetään OAI-PMH:HarvestEmailReport-järjestelmäasetukseen määritettyy osoitteeseen.
+
+```
+OAI harvest report for [% servername %]:
+
+Endpoint: [% endpoint %]
+Set: [% set %]
+Data format: [% dataformat %]
+Record type: [% recordtype %]
+
+[% added %] records added
+[% updated %] records updated
+[% deleted %] records deleted
+[% skipped %] records skipped
+[% in_error %] records in error
+[% total %] total
+```
 * SFTP_FAILURE
 * SFTP_SUCCESS
 * TICKET_ASSIGNED
