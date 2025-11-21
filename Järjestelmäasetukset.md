@@ -317,8 +317,14 @@ Koskee Kohan omaa verkkokirjastoa.
 
 **Suositus**: Älä salli
 
-* PatronSelfRegistrationAgeRestriction
+### PatronSelfRegistrationAgeRestriction
   * Patron's maximum age when registering: _x_ Note: If empty, do not restrict patron's age during self registration 
+  * Asiakkaan yläikäraja itserekisteröitymisessä: _x_ Huomioi: Jos tyhjä, asiakkaan itserekisteröitymistä ei rajoiteta iän mukaan 
+
+Koskee Kohan omaa verkkokirjastoa.
+
+**Suositus**: Jätä tyhjäksi
+
 * PatronSelfRegistrationAlert
   * Don't show / Show an alert on staff interface home page when there are patrons in the category defined by [PatronSelfRegistrationDefaultCategory](https://staff-testing.sandboxes.ptfs-europe.co.uk/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=PatronSelfRegistrationDefaultCategory).
 * TransfersLog
