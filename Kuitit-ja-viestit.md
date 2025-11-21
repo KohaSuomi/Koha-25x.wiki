@@ -5,6 +5,7 @@
 
 Tämä viesti lähetetään asiakkaalle, jos hänen käyttövarauksensa perutaan.
 
+HTML-viesti-kohtaan täppä
 ```
 [%- PROCESS 'html_helpers.inc' -%]
 [%- USE KohaDates -%]
@@ -27,6 +28,7 @@ Kind regards<br>
 
 Tämä viesti lähetetään asiakkaalle, kun hänen käyttövarauksensa vahvistetaan.
 
+HTML-viesti-kohtaan täppä
 ```
 [%- PROCESS 'html_helpers.inc' -%]
 [%- USE KohaDates -%]
@@ -48,6 +50,7 @@ Kind regards<br>
 
 Tämä viesti lähetetään asiakkaalle, kun hänen käyttövaraustaan on muokattu.
 
+HTML-viesti-kohtaan täppä
 ```
 [%- PROCESS 'html_helpers.inc' -%]
 [%- USE KohaDates -%]
@@ -83,7 +86,20 @@ Record type: [% recordtype %]
 [% in_error %] records in error
 [% total %] total
 ```
-* SFTP_FAILURE
-* SFTP_SUCCESS
+
+### SFTP_FAILURE
+
+```
+SFTP upload failed:
+
+<<sftp_status>>
+```
+
+### SFTP_SUCCESS
+
+```
+SFTP upload succeeded
+```
+
 * TICKET_ASSIGNED
 * TRANSFER_OWNERSHIP
