@@ -230,8 +230,14 @@ Asetuksella valitaan, lähetetäänkö asiakkaille automaattisesti kuitti makset
 
 **Suositus**: Kimpan päätöksen mukaan
 
-* CardnumberLog
+### CardnumberLog
   * Log / Don't log changes to patron cardnumbers. 
+  * Älä kerää lokia / Kerää lokia kirjastokortin numeroon tehtävistä muutoksista
+
+Asetuksella saa lokitettua erikseen action_logs-tauluun kirjastokortin numeroon tehdyt muutokset. Muutokset tallentuvat myös osanana BorrowersLog-lokia. Tämä asetus on lisätty, jotta kirjastokorttien numeroihin tehdyt muutokset voidaan säilyttää tarvittaessa lokeilla pidempään kuin asiakastietoihin tehtävät muutokset.
+
+**Suositus**: Älä kerää lokia, koska meillä lokit säilytetään toistaiseksi.
+
 * ConsiderHeadingUse
   * Don't / Do consider the intended use of MARC21 authority records (008/14-16) during cataloging and linking. NOTE: If you enable this preference, 'No attempt to code' in 008/14-16 is excluded from search results too. 
 * ElasticsearchBoostFieldMatch
