@@ -325,8 +325,12 @@ Koskee Kohan omaa verkkokirjastoa.
 
 **Suositus**: Jätä tyhjäksi
 
-* PatronSelfRegistrationAlert
+### PatronSelfRegistrationAlert
   * Don't show / Show an alert on staff interface home page when there are patrons in the category defined by [PatronSelfRegistrationDefaultCategory](https://staff-testing.sandboxes.ptfs-europe.co.uk/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=PatronSelfRegistrationDefaultCategory).
+  * Älä näytä / Näytä ilmoitus virkailijaliittymän etusivulla, jos järjestelmäasetukseseen [PatronSelfRegistrationDefaultCategory](https://siili-next.koha-suomi.fi/cgi-bin/koha/admin/preferences.pl?op=search&searchfield=PatronSelfRegistrationDefaultCategory) määritettyyn asiakastyyppiin tulee itserekisteröitymisiä.
+
+**Suositus**: Älä näytä
+
 * TransfersLog
   * Don't log / Log  item transfers. 
 * FacetSortingLocale
