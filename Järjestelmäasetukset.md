@@ -339,9 +339,11 @@ Lisää reilusti syntyvän lokin määrää.
 
 **Suositus**: Älä kerää lokia. Voi laittaa väliaikaisesti päälle ongelmatilanteissa tai testatessa.
 
-* FacetSortingLocale
+### FacetSortingLocale
+  * Sort facet names using _x_ locale when FacetOrder is set to Alphabetical. This enables proper Unicode-aware sorting of accented characters and locale-specific alphabetical ordering.
   * Järjestä fasettien nimet käyttäen x lokaalia, kun FacetOrder-järjestelmäasetukseen on asetettu "aakkosjärjestyksessä". Tämä mahdollistaa Unicoden mukaisen diakriittisten merkkien oikeanlaisen järjestämisen ja lokaalille ominaisen aakkostusjärjestyksen. 
-  * Suositus: Valitse tähän valikosta Finnish
+ 
+**Suositus***: Valitse valikosta Finnish
 
 ## Muuttuneet järjestelmäasetukset
 
