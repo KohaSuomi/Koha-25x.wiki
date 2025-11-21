@@ -117,4 +117,17 @@ Dear cataloger,<br>
 You can action this concern from the <a href='[%- Koha.Preference('staffClientBaseURL') -%]/cgi-bin/koha/cataloguing/concerns.pl'>concern management page</a>.
 ```
 
-* TRANSFER_OWNERSHIP
+### TRANSFER_OWNERSHIP
+
+Tämä viesti lähtee käyttäjälle, jolle on siirretty julkisen listan omistajuus.
+
+HTML-viesti-kohtaan täppä
+```
+Dear [%- INCLUDE 'patron-title.inc' patron => owner -%],<br>
+<br>
+A public list, titled <em>[% shelf.shelfname | html %]</em>, has been transferred to you[% IF ( librarian ) %] by [%- INCLUDE 'patron-title.inc' patron => librarian %][% END %].<br>
+<br>
+[% IF old_owner %]The list was previously owned by [%- INCLUDE 'patron-title.inc' patron => old_owner -%].<br><br>[% END %]
+Thank you<br>
+<br>
+```
