@@ -106,7 +106,7 @@ Tällä saa Kohan verkkokirjastossa päälle OverDriven integraation.
 
 **Suositus**: Älä salli, koska meillä ei ole Kohan verkkokirjastoa käytössä.
 
-* OPACShowLibraries
+### OPACShowLibraries
   * Show / Don't show a link to a page in the OPAC showing information about each library. 
   * Näytä / Älä näytä linkki verkkokirjastoon kunkin kirjaston tietoihin.
 
