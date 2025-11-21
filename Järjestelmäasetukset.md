@@ -296,8 +296,13 @@ Jos kaukolainamoduuli on käytössä, niin lisää tällainen sääntö:
 ```
 
 **Suositus**: Kimpan päätöksen mukaan
-* LanguageToUseOnMerge
+
+### LanguageToUseOnMerge
   * If set, the authority field having the given language code in its $7 subfield will be used in the bibliographic record if it exists, rather than the first field. The code can be in a short, 2 characters long form (example: ba for latin) or in a long, 8 characters long form, with the short form in position 5 and 6 starting from 1 (example: ba0yba0y for latin). A list of available codes can be found here: https://documentation.abes.fr/sudoc/formats/unmb/DonneesCodees/CodesZone104.htm#$d. **Please note that this feature is available only for UNIMARC.**
+  * Jos tämä on asetettu, bibliografiseen tietueeseen raportoidaan auktoriteettikenttä, jonka $7-alikentässä on annettu tässä asetuksessa määritelty kielikoodi, jos sellainen on olemassa, ensimmäisen kentän sijaan. Koodi voi olla lyhyessä, 2 merkkiä pitkässä muodossa (esimerkiksi: ba latinalle) tai pitkässä, 8 merkkiä pitkässä muodossa, jossa lyhyt muoto on kohdissa 5 ja 6 alkaen numerosta 1 (esimerkiksi: ba0yba0y latinalle). Luettelo käytettävissä olevista koodeista löytyy täältä: https://documentation.abes.fr/sudoc/formats/unmb/DonneesCodees/CodesZone104.htm#$d. Huomioi, että tämä toiminto koskee vain UNIMARCia. 
+
+**Suositus**: Jätä tyhjäksi
+
 * LinkerConsiderDiacritics
   * Don't / Do consider diacritics when linking, i.e. distinguish between 'A', 'Å', 'Ä', etc. Enabling this preference may generate new authority records if AutoCreateAuthorities is enabled. 
 * OPACDisableSendList
