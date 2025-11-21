@@ -370,8 +370,20 @@ Asetuksessa oli aiemmin valittavana vain vaihtoehdot "Älä priorisoi/Priorisoi"
 
 ## Poistuneet järjestelmäasetukset
 
-* IntranetmainUserblock > Moved to HTML customizations
-* OpacItemLocation
-* StaffDetailItemSelection
-* RoutingListNote > Moved to HTML customizations
-* StaffLoginInstructions > Moved to HTML customizations
+### IntranetmainUserblock
+
+Muutettu HTML-muokkaukseksi, joka mahdollistaa mm. eri kieliversioiden lisäämisen tai kirjastokohtaiset sisällöt.
+
+### RoutingListNote
+
+Muutettu HTML-muokkaukseksi, joka mahdollistaa mm. eri kieliversioiden lisäämisen tai kirjastokohtaiset sisällöt.
+
+### StaffLoginInstructions 
+
+Muutettu HTML-muokkaukseksi, joka mahdollistaa mm. eri kieliversioiden lisäämisen tai kirjastokohtaiset sisällöt.
+
+
+### StaffDetailItemSelection
+
+Niteiden valittavuus on siirtynyt taulujen asetuksiin, table id: holdings_table ja otherholdings_table
+
