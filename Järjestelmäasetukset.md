@@ -222,8 +222,14 @@ Asetuksella saa perustiedot-näytöllä näkymään kookelmat-taulukossa automaa
 
 **Suositus**: Tähän ei voi valita mitään, koska meillä ei ole kaukolainamoduulia varten ulkoisia taustajärjestelmiä (backendejä)
 
-* AutomaticEmailReceipts
+### AutomaticEmailReceipts
   * Don't send / Send email receipts to patrons for payments and writeoffs. 
+  * Älä lähetä / Lähetä sähköpostilla asiakkaalle kuittia maksuista ja maksujen poistoista
+
+Asetuksella valitaan, lähetetäänkö asiakkaille automaattisesti kuitti maksetuista maksuista ja maksujen poistoista.
+
+**Suositus**: Kimpan päätöksen mukaan
+
 * CardnumberLog
   * Log / Don't log changes to patron cardnumbers. 
 * ConsiderHeadingUse
