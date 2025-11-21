@@ -212,7 +212,7 @@ Tällä asetuksella voi määrittää niteet ei-saatavaksi Z39.50-hauissa.
 
 Asetuksella saa perustiedot-näytöllä näkymään kookelmat-taulukossa automaattisesti rajaukset.
 
-<img width="1578" height="363" alt="kuva" src="https://github.com/user-attachments/assets/12423c34-4177-428c-a707-98f0db96b706" />
+<img width="900" height="263" alt="kuva" src="https://github.com/user-attachments/assets/12423c34-4177-428c-a707-98f0db96b706" />
 
 **Suositus**: Kimpan päätöksen mukaan, mutta jos rajaukset näytetään automaattisesti, vähentää se mahdollisesti hiiren klikkauksia, kun käyttäjien ei tarvitse erikseen ottaa rajauksia näkyville.
 
