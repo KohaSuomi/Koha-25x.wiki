@@ -303,8 +303,12 @@ Jos kaukolainamoduuli on käytössä, niin lisää tällainen sääntö:
 
 **Suositus**: Jätä tyhjäksi
 
-* LinkerConsiderDiacritics
+### LinkerConsiderDiacritics
   * Don't / Do consider diacritics when linking, i.e. distinguish between 'A', 'Å', 'Ä', etc. Enabling this preference may generate new authority records if AutoCreateAuthorities is enabled. 
+  * Älä ota huomioon / Ota huomioon diakriitit, kun linkitetään, esim. eriytetään toisistaan 'A', 'Å', 'Ä', jne. Tämän asetuksen laittaminen päälle voi luoda uusia auktoriteettitietueita, jos AutoCreateAuthorities-järjestelmäasetus on päällä. 
+
+**Suositus**: Ota huomioon. Meillä ei ole auktoriteetit kunnossa, mutta jos niitä sattuu syntymään, niin huomioidaan mielummin silloin diakriitit.
+
 * OPACDisableSendList
   * Allow / Don't allow  OPAC users to email lists via a 'Send list' button. 
 * PatronSelfRegistrationAgeRestriction
