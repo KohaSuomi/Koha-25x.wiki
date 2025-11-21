@@ -10,7 +10,7 @@ Uusi oikeus acquisition-osiossa. Antaa oikeuden hallinnoida MARC-tilauksia. Ei m
 
 Uudet oikeudet suggestions-osiossa. Entisen suggestions_managen lisäksi lisätty oikeudet luoda ja poistaa hankintaehdotuksia.
 
-Nämä oikeudet lisätään virheellisesti kaikille käyttäjille joilla on täydet catalogue oikat. [Tiketti yhteisössä](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41045).
+Nämä oikeudet lisätään virheellisesti kaikille käyttäjille joilla on täydet catalogue oikat. [Tiketti yhteisössä](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41045). [Tiketti Githubissa](https://github.com/KohaSuomi/Koha-25x/issues/168).
 
 ### create_public_lists ja use_public_lists
 
