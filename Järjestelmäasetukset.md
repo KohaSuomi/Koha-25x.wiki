@@ -309,8 +309,14 @@ Jos kaukolainamoduuli on käytössä, niin lisää tällainen sääntö:
 
 **Suositus**: Ota huomioon. Meillä ei ole auktoriteetit kunnossa, mutta jos niitä sattuu syntymään, niin huomioidaan mielummin silloin diakriitit.
 
-* OPACDisableSendList
+### OPACDisableSendList
   * Allow / Don't allow  OPAC users to email lists via a 'Send list' button. 
+  * Salli / Älä salli verkkokirjaston käyttäjien lähettää listoja sähköpostilla "Lähetä lista" -napilla.
+
+Koskee Kohan omaa verkkokirjastoa.
+
+**Suositus**: Älä salli
+
 * PatronSelfRegistrationAgeRestriction
   * Patron's maximum age when registering: _x_ Note: If empty, do not restrict patron's age during self registration 
 * PatronSelfRegistrationAlert
