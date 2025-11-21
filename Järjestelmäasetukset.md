@@ -347,10 +347,26 @@ Lisää reilusti syntyvän lokin määrää.
 
 ## Muuttuneet järjestelmäasetukset
 
-* language > StaffInterfaceLanguages
-* UseEmailReceipts > AutomaticEmailReceipts
-* BlockExpiredPatronOpacActions > asetuksessa oli aiemmin valittavana vain vaihtoehdot "Estä/Älä estä". Uudessa versiossa on valittava erikseen mitkä toiminnot estetään. Asetusta käytetään Finna-liitännäisessä. 
-* LocalHoldsPriority > asetuksessa oli aiemmin valittavana vain vaihtoehdot "Älä priorisoi/Priorisoi". Uudessa versiossa valittavan on vaihtoehdot "Älä priorisoi/Anna kirjastolle/Anna kirjastolle ja kirjastoryhmälle/Anna kirjastoryhmälle". 
+### language > StaffInterfaceLanguages
+
+Käyttöliittymässä käytettävissä olevien kielten valinta
+
+### UseEmailReceipts > AutomaticEmailReceipts
+
+Lähetetäänkö asiakkaille automaattisesti kuitti maksetuista maksuista ja maksujen poistoista.
+
+### BlockExpiredPatronOpacActions
+
+Asetuksessa oli aiemmin valittavana vain vaihtoehdot "Estä/Älä estä". Uudessa versiossa on valittava erikseen mitkä toiminnot estetään. Asetusta käytetään Finna-liitännäisessä. 
+
+**Suositus**: Kimpan päätöksen mukaan
+
+### LocalHoldsPriority 
+
+Asetuksessa oli aiemmin valittavana vain vaihtoehdot "Älä priorisoi/Priorisoi". Uudessa versiossa valittavan on vaihtoehdot "Älä priorisoi/Anna kirjastolle/Anna kirjastolle ja kirjastoryhmälle/Anna kirjastoryhmälle".
+
+**Suositus**: Kimpan päätöksen mukaan
+
 
 ## Poistuneet järjestelmäasetukset
 
