@@ -238,8 +238,12 @@ Asetuksella saa lokitettua erikseen action_logs-tauluun kirjastokortin numeroon 
 
 **Suositus**: Älä kerää lokia, koska meillä lokit säilytetään toistaiseksi.
 
-* ConsiderHeadingUse
-  * Don't / Do consider the intended use of MARC21 authority records (008/14-16) during cataloging and linking. NOTE: If you enable this preference, 'No attempt to code' in 008/14-16 is excluded from search results too. 
+### ConsiderHeadingUse
+  * Don't / Do consider the intended use of MARC21 authority records (008/14-16) during cataloging and linking. NOTE: If you enable this preference, 'No attempt to code' in 008/14-16 is excluded from search results too.
+  * Älä ota huomioon / Ota huomioon MARC21 auktoriteettitietueiden (008/14-16) käyttöä kuvailtaessa ja linkitettäessä. Huomioi: Jos aktivoit tämän asetuksen, 'Ei koodattu' 008/14-16 -merkkipaikalla jätetään huomiotta myös hakutuloksissa. 
+
+**Suositus**: Älä ota huomioon, koska meidän auktoriteettitietueet eivät ole tarpeeksi hyvässä kunnossa.
+
 * ElasticsearchBoostFieldMatch
   * Disable / Enable adding a second 'match' field search to the ES query to boost relevancy. Keyword and title fields will be boosted with title-cover, other fields will boost directly. This will not boost CCL style searches, only standard or advanced searches. 
   * Toimii vähän samaan tapaan kuin ,ext-haku toimi Zebran aikaan eli jos hakutermi vastaa nimekettä, niin teos nostetaan relevanssissa ylös hakutuloksissa.
