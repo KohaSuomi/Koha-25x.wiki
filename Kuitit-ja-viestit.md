@@ -44,7 +44,26 @@ Kind regards<br>
 [% booking.pickup_library.branchname %]
 ```
 
-* BOOKING_MODIFICATION
+### BOOKING_MODIFICATION
+
+Tämä viesti lähetetään asiakkaalle, kun hänen käyttövaraustaan on muokattu.
+
+```
+[%- PROCESS 'html_helpers.inc' -%]
+[%- USE KohaDates -%]
+Dear [%- INCLUDE 'patron-title.inc' patron => booking.patron -%],<br>
+<br>
+Your booking of [%- INCLUDE 'biblio-title.inc' biblio=booking.biblio link = 0 -%] has been modified.<br>
+<br>
+The new details are:<br>
+<br>
+Dates: [% booking.start_date | $KohaDates %] to [% booking.end_date | $KohaDates %]<br>
+<br>
+Pickup at: [% booking.pickup_library.branchname %]<br>
+Kind regards<br>
+<br>
+[% booking.pickup_library.branchname %]
+```
 * OAI_HARVEST_REPORT
 * SFTP_FAILURE
 * SFTP_SUCCESS
