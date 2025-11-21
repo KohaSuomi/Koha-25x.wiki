@@ -252,8 +252,15 @@ Jos hakutermi vastaa nimekettä, niin teos nostetaan relevanssissa ylös hakutul
 
 **Suositus**: Kimpan päätöksen mukaan
 
-* HoldCancellationRequestSIP
-  *  Don't / Do set holds cancelled via SIP as cancellation requests. 
+### HoldCancellationRequestSIP
+  * Don't / Do set holds cancelled via SIP as cancellation requests.
+  * Älä aseta / Aseta varauksen peruutuspyynnöiksi varaukset, joiden peruuttaminen on tullut SIPin kautta.
+
+Asetuksella valitaan, asetetaanko SIPin kautta tulleet varausten peruuttamiset varauksen peruutuspyynnöksi vai perutetaanko se suoraan. Jos se asetetaan peruutuspyynnöksi, päätyy se Lainaus ja palautus -sivulla olevalle Noudettavissa olevat -varaukset raportin Peruutuspyynnöt-välilehdelle (todennäköisesti piilotettu css:llä meidän kimpoissa)
+
+**Suositus**: Kimpan päätöksen mukaisesti
+
+
 * ILLHistoryCheck
   *  Don't Check / Check if an ILL request has previously been placed by the same patron. Verification is done using one of the following identifier fields: DOI, Pubmed ID or ISBN. 
 * ILLOpacUnauthenticatedRequest
