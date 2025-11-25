@@ -4,4 +4,4 @@ Listaus ominaisuuksista ja korjauksista, jotka tehdään suoraan versioon 25, mu
 * [Varausten noutohylly -ominaisuus](https://github.com/KohaSuomi/Koha/issues/1686)
 * [Varausten noutomuistutus-croniin bugikorjaus](https://github.com/KohaSuomi/Koha/issues/990)
 * [Bug 39860 - Add a way to allow for additional/custom MARC fields in the record display #156](https://github.com/KohaSuomi/Koha-25x/issues/156)
-* [Rinnakkaisvaraus] (https://github.com/KohaSuomi/Koha-25x/issues/117)
+* [Rinnakkaisvaraus](https://github.com/KohaSuomi/Koha-25x/issues/117)
