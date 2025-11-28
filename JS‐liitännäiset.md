@@ -14,6 +14,12 @@ Muutokset tiedonhakuun. Otsikot eri kielillä aineistotyyppi-, hyllytarkenne- ja
 
 ### IntranetUserJS: Checkout report link
 
+### IntranetUserJS: Hide patrons' protected radio buttons
+
+Hides patrons' Protected radio buttons from non-superlibrarians. (Paikalliskannat) 
+
+Tämä on tullut osaksi Kohan omia toimintoja.
+
 Linkki lainatilastoraporttiin tietueen pääsivulla. Lisää Määrittely-osioon käytettävän raportin numero. (Paikalliskannat) 
 
 ### IntranetUserJS: Generate PIN codes
