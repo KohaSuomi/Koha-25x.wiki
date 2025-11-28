@@ -79,3 +79,9 @@ Trim the author and title fields in the Z39.50 search. (Paikalliskannat, Täti)
 Puhelinnumeron muodon tarkistus ja turhien email/sms-viestitäppien poisto. Konfiguroitava. (Paikalliskannat) 
 
 ## Ei enää tarvita versiossa 25.05
+
+### IntranetUserJS: Hide patrons' protected radio buttons
+
+Hides patrons' Protected radio buttons from non-superlibrarians. (Paikalliskannat) 
+
+Tämä on tullut osaksi Kohan omia toimintoja.
