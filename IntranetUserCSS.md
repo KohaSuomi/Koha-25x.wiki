@@ -1038,6 +1038,7 @@ body#circ_request.catalog table#holds-queue.holds_table.dataTable.no-footer td:n
 
 #### Piilota Näytä aina varaukset -täppä varauksen teko -sivulla
 
+Ei enää tarvita, täpän toiminta testattu toimivaksi [tiketissä #588](https://github.com/KohaSuomi/Koha/issues/588).
 
 /* Piilota "Näytä aina varaukset" -täppä varauksenteko-sivulla, koska se ei toimi Koha-Suomi-muutosten vuoksi. */
 body#circ_request.catalog label[for="always_show_holds"] { display:none; }
