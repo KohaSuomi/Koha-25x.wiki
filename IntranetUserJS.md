@@ -48,6 +48,20 @@ $( document ).ready(function() {
 });
 //LOPPU
 ```
+### Piilota IntranetJS-pluginit Työkalut-sivulta -> Ylläpito-sivulta
+
+Rimpsu, joka piilottaa Työkalut-sivulta IntranetJS-liitännäiset otsikon alapuolella olevalta listalta.
+
+Testattu toimivaksi tiketissä: https://github.com/KohaSuomi/Koha-25x/issues/159
+
+```
+/// Piilota IntranetJS-pluginit Kohan ylläpito-näkymästä liitännäisten listasta `
+`$(document).ready(function () {`
+  `if (window.location.href.indexOf("admin/admin-home.pl") > -1) {`
+    `$('.plugin_name').closest('a').parent('dt').next('dd').hide();`
+    `$('.plugin_name').closest('a').parent('dt').hide();`
+`}});
+```
 
 ## Ei enää tarvita
 
