@@ -1,3 +1,9 @@
+## Muutosloki
+
+Pvm|Muutos
+---|---
+28.11.2025| Siirretty _Piilota Näytä aina varaukset -täppä varauksenteko-sivulla_ **Ei tarpeellisiin**
+
 ## Toimivaksi testatut
 
 Muuttuneisiin rimpsuihin on lisätty huomautus "Muuttunut versioon 25".
@@ -660,14 +666,6 @@ a.nimeke { font-weight:bold; }
 body#circ_request.catalog div.browse { display: none; }
 ```
 
-#### Piilota Näytä aina varaukset -täppä varauksen teko -sivulla
-
-```
-/* Piilota "Näytä aina varaukset" -täppä varauksenteko-sivulla, koska se ei toimi Koha-Suomi-muutosten vuoksi. */
-body#circ_request.catalog label[for="always_show_holds"] { display:none; }
-body#circ_request.catalog input#always_show_holds { display:none; }
-body#circ_request.catalog a#show_holds_now.btn.btn-default { display:none; }
-```
 
 ### Tiedonhaku, vapaaehtoiset
 
@@ -1038,6 +1036,14 @@ Versio: 24.05
 body#circ_request.catalog table#holds-queue.holds_table.dataTable.no-footer th:nth-child(13) { display: none; }
 body#circ_request.catalog table#holds-queue.holds_table.dataTable.no-footer td:nth-child(13) { display: none; }
 
+#### Piilota Näytä aina varaukset -täppä varauksen teko -sivulla
+
+
+/* Piilota "Näytä aina varaukset" -täppä varauksenteko-sivulla, koska se ei toimi Koha-Suomi-muutosten vuoksi. */
+body#circ_request.catalog label[for="always_show_holds"] { display:none; }
+body#circ_request.catalog input#always_show_holds { display:none; }
+body#circ_request.catalog a#show_holds_now.btn.btn-default { display:none; }
+
 ### Raportit
 
 #### Väliaikainen rimpsu raportin poistoon raportin hakutuloksesta
@@ -1057,6 +1063,8 @@ Sama rimpsu kuin yllä. Ei enää tarvita.
 .dropdown-menu > li > form > a {
 display: block;
 }
+
+
 ## Testattava vielä
 
 Taulukko menee oudon näköiseksi.
