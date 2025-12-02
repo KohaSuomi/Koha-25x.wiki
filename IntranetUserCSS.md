@@ -3,6 +3,7 @@
 Pvm|Muutos
 ---|---
 28.11.2025| Siirretty _Piilota Näytä aina varaukset -täppä varauksenteko-sivulla_ **Ei tarpeellisiin**
+2.12.2025| Siirretty _Piilota Ensisijainen yhteydenottotapa -valinta asiakkaan muokkauksesta_ **Ei tarpeellisiin**
 
 ## Toimivaksi testatut
 
@@ -175,13 +176,6 @@ body#circ_circulation.circ ul.dropdown-menu [data-code="printsummary"] { display
 #patron-privacyguarantor { display: none; }
 ```
 
-#### Piilota Ensisijainen yhteydenottotapa -valinta asiakkaan muokkauksesta
-
-```
-/* Piilota Ensisijainen yhteydenottotapa -valinta asiakkaan muokkauksesta */
-body#pat_memberentrygen.pat select#primary_contact_method.noEnterSubmit { display: none; }
-body#pat_memberentrygen.pat label[for="primary_contact_method"] { display: none; }
-```
 
 #### Noutomuistutuksen piilotus asiakkaan viestiasetuksista muokkauksessa ja tiedot-sivulla
 
@@ -981,6 +975,15 @@ body li.blocker.account_admin_locked:after {
   content: ": Change PIN code";
   color:#990000;
   }
+
+
+#### Piilota Ensisijainen yhteydenottotapa -valinta asiakkaan muokkauksesta
+
+Tätä ei enää tarvita, koska kentän saa piiloon BorrowerUnwantedField-järjestelmäasetuksella merkitsemällä primary_contact_method-vaihtoehdon piilotettavaksi.
+
+/* Piilota Ensisijainen yhteydenottotapa -valinta asiakkaan muokkauksesta */
+body#pat_memberentrygen.pat select#primary_contact_method.noEnterSubmit { display: none; }
+body#pat_memberentrygen.pat label[for="primary_contact_method"] { display: none; }
 
 ### Tiedonhaku
 
