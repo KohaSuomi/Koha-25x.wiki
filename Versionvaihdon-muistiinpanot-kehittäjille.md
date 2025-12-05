@@ -25,4 +25,5 @@ Aja tämän jälkeen Apachen restart ja korefresh.
 * next-kannoista kopioidaan tuotantoon:
   * järjestelmäasetukset
   * intranetJS-liitännäisten asetukset/määritykset
+  * laina- ja maksusäännöt?, liittyy [tikettiin #166](https://github.com/KohaSuomi/Koha-25x/issues/166)
 
