@@ -1,3 +1,5 @@
+Koha-Suomi ei pääsääntöisesti testaa JavaScript-rimpsuja, vaan huolehtii JS-liitännäisten siirtämisestä. Jos kimpassanne on käytössä JavaScript-rimpsuja, testatkaa ne ja lisätkää ne tälle sivulle sopivaan kohtaan.
+
 ## Toimivaksi testatut
 
 ### Siirretään varaukset alemmas asiakkaan lainaus- ja tiedot-sivuilla ja luodaan niille pudotusvalikkopiilotus
