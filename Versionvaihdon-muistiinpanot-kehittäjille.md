@@ -25,5 +25,8 @@ Aja tämän jälkeen Apachen restart ja korefresh.
 * next-kannoista kopioidaan tuotantoon:
   * järjestelmäasetukset
   * intranetJS-liitännäisten asetukset/määritykset
-  * laina- ja maksusäännöt?, liittyy [tikettiin #166](https://github.com/KohaSuomi/Koha-25x/issues/166)
+  * laina- ja maksusäännöt, liittyy [tikettiin #166](https://github.com/KohaSuomi/Koha-25x/issues/166)
+  * record display modification -työlalulla lisätyt säännöt 
+      * additional_contents ja additional_contents_localizations -taulut, joista mukaan otetaan category = record_display
+      * additional_contents.id = additional_contents_localizations.additional_content_id
 
