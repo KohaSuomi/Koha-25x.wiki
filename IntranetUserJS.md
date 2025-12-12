@@ -64,28 +64,6 @@ Testattu toimivaksi tiketissä: https://github.com/KohaSuomi/Koha-25x/issues/159
     `$('.plugin_name').closest('a').parent('dt').hide();`
 `}});
 ```
-Toimii Vaaran nextillä
-// Nidehaun tyhjennys linkki.
-function tyhjenna_valinnat() {
- window.location.reload(true);
-}
-$(document).ready(function() {
-  $('body#catalog_itemsearch div#toolbar').append('<div class="btn-group"><a onclick="tyhjenna_valinnat(); return false;" href="#" class="btn btn-sm btn-link" id="nidehakuTyhjenna"><i class="fa fa-trash"></i><span> Tyhjennä kentät</span></a></div>');
-});
-//LOPPU
-
-
-Toimii Vaaran nextillä
-// Tarkan haun aineistotyyppivalintojen tyhjennys sivulla /cgi-bin/koha/catalogue/search.pl 
-if ($('body#catalog_advsearch').length){ 
-  function poista_mtype_valinnat() {
-    $('body#catalog_advsearch #advsearch-tab-mtype_panel input[id^="mtype"]').each(function() { $(this).prop('checked', false);});
-  }
-  $(document).ready(function() {
-    $('<a id="aineistotyyppi_tyhjennys" onclick="poista_mtype_valinnat(); return false;" href="#">Tyhjennä</a>').insertAfter('body#catalog_advsearch #advsearch-tab-mtype_panel h4:first-of-type');
-  });
-}
-//LOPPU
 
 
 ## Ei enää tarvita
