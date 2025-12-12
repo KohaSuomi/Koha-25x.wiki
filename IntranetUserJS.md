@@ -65,6 +65,8 @@ Testattu toimivaksi tiketissä: https://github.com/KohaSuomi/Koha-25x/issues/159
 `}});
 ```
 
+## Nidehaun tyhjennys linkki
+
 Vaaran nextillä testattu toimivaksi
 
 ``` 
@@ -77,6 +79,10 @@ $(document).ready(function() {
 });
 //LOPPU
 ``` 
+
+## Tarkan haun aineistotyyppivalintojen tyhjennys sivulla /cgi-bin/koha/catalogue/search.pl 
+
+Vaaran nextillä testattu toimivaksi
 
 ``` 
 // Tarkan haun aineistotyyppivalintojen tyhjennys sivulla /cgi-bin/koha/catalogue/search.pl 
