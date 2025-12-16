@@ -207,7 +207,43 @@ $(document).ready(function() {
 });
 //LOPPU
 ```
+### Niteen muokkauksessa nidelistan siirto niteen muokkauksen alapuolelle
 
+Testattu Kyytin nextillä toimivaksi. Ei välttämättä enää tarvetta, koska niteen muokkaus ohjautuu suoraan muokattavan niteen lomakkeen kohdalle. Saattaa olla kuitenkin selkeämpi.
+
+```
+/// ALKU ///
+/* Niteen muokkauksessa nidelistan siirto niteen muokkauksen alapuolelle */
+$( document ).ready(function() {
+  if (window.location.pathname == '/cgi-bin/koha/cataloguing/additem.pl') {
+    $( '#cat_additem #cataloguing_additem_itemlist' ).after( $( '#cat_additem #cataloguing_additem_itemlist #itemst_wrapper' ).parents( 'div' ).html() );
+    $( '#cat_additem #cataloguing_additem_itemlist #itemst_wrapper' ).parent( 'div' ).hide();
+    $( '#cat_additem #cataloguing_additem_itemlist' ).prepend( $( '#cat_additem #cataloguing_additem_itemlist>.row' ) );
+    $(window).scrollTop(0);
+  }
+});
+/// LOPPU ///
+```
+
+### Z39.50-hakuikkunan koon muuttaminen suuremmaksi
+
+Testattu Kyytin nextillä toimivaksi.
+
+```
+/// ALKU ///
+
+/* Muuta Z39.50-hakuikkunan koko suuremmaksi. Ikkunan koko on turhan pieni hakutuloksille. */
+//Cataloging > Z39.50/SRU pop-up
+ //BEGIN Resize Z39.50 window
+  if (document.location.href.indexOf('z3950_search.pl')>-1) window.resizeTo((screen.width * 0.7), (screen.height * 0.8)), window.moveTo(0, 0);
+  $(window).on('load resize', function(){
+   $('#cat_z3950_search .col-xs-6 .rows, #cat_z3950_search #z3950_search_targets').height($(this).height() * 0.75);
+   $('#cat_z3950_search .col-xs-6 .rows').css('overflow-y', 'scroll');
+  });
+//END
+
+/// LOPPU ///
+```
 
 ## Ei enää tarvita
 
