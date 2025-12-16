@@ -411,6 +411,15 @@ body#pat_member.pat select.searchfieldstype_filter option[value='sort2'] { displ
 div#header_search div#patron_search_panel div.form-extra-content select#searchfieldstype option[value='sort1'] { display:none; }
 div#header_search div#patron_search_panel div.form-extra-content select#searchfieldstype option[value='sort2'] { display:none; }
 ```
+
+#### Piilota asiakashausta osoite-hakuvaihtoehto
+
+```
+/* Piilota Asiakkaat-sivulla hausta osoite-hakuvaihtoehto */
+body#pat_member.pat .searchfieldstype option[value='full_address'] { display:none; }
+body#pat_member.pat .searchfieldstype_filter option[value='full_address'] { display:none; }
+```
+
 ## Lainaus ja palautus -sivu
 
 ### Lainaus ja palautus, suositeltavat
