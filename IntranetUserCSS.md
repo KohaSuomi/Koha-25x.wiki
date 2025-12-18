@@ -4,6 +4,7 @@ Pvm|Muutos
 ---|---
 28.11.2025| Siirretty _Piilota Näytä aina varaukset -täppä varauksenteko-sivulla_ **Ei tarpeellisiin**
 2.12.2025| Siirretty _Piilota Ensisijainen yhteydenottotapa -valinta asiakkaan muokkauksesta_ **Ei tarpeellisiin**
+18.12.2025| Lisätty Asiakastietojen vapaaehtoiseiin Piilota Asiakkaat->Tiedot-sivulla vaihtoehtoinen yhteys ja osoite-osiot
 
 ## Toimivaksi testatut
 
@@ -355,6 +356,17 @@ Tällä saa lihavoitua asiakkaan tiedoissa vasemman reunan infolaatikossa / yhte
 /* Asiakasmääre lihavoiduksi asiakkaan yhteenveto-osioon */
 li.patronattribute:nth-child(1) { font-weight: bold; }
 ```
+
+#### Piilota Asiakkaat->Tiedot-sivulla vaihtoehtoinen yhteys ja osoite-osiot
+
+Jos vaihtoehtoisen yhteyden ja osoitteen piilottaa BorrowerUnwantedField-asetuksella, jää asiakkaan Tiedot-sivulle kuitenkin osioiden otsikot näkyviin. Tällä ne saa piiloon.
+
+```
+/* Piilota Asiakkaat->Tiedot-sivulla vaihtoehtoinen yhteys ja osoite-osiot */
+#patron-alternative-contact, #patron-alternate-address { display:none; }
+```
+
+
 ## Asiakkaat-sivu
 
 ### Asiakkaat-sivu, suositeltavat
