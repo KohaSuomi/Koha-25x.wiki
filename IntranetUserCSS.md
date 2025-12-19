@@ -5,6 +5,7 @@ Pvm|Muutos
 28.11.2025| Siirretty _Piilota Näytä aina varaukset -täppä varauksenteko-sivulla_ **Ei tarpeellisiin**
 2.12.2025| Siirretty _Piilota Ensisijainen yhteydenottotapa -valinta asiakkaan muokkauksesta_ **Ei tarpeellisiin**
 18.12.2025| Lisätty Asiakastietojen vapaaehtoiseiin Piilota Asiakkaat->Tiedot-sivulla vaihtoehtoinen yhteys ja osoite-osiot
+19.12.2025| Lisätty Tiedonhaun vapaaehtoisiin Piilota Perustiedot-näytöltä Kokoelmat-taulukosta Tila-valikosta vaihtoehtoja
 
 ## Toimivaksi testatut
 
@@ -844,6 +845,16 @@ Tässä rivillä näkyy tiedot hassusti, joten rivin voi halutessaan piilottaa.
 /* Piilota Useita ulkoasuja -rivi perustiedot-näytöltä */ 
 body#catalog_detail.catalog span.results_summary.add_physical_form { display: none; } 
 ```
+
+#### Piilota Perustiedot-näytöltä Kokoelmat-taulukosta Tila-valikosta vaihtoehtoja
+
+Tällä saa piilotettua Perustiedot-näytöltä Kokoelmat-taulukosta Tila-valikosta vaihtoehtoja.
+
+```
+/* Perustiedot-näytöltä Kokoelmat-taulukosta Tila-valikosta vaihtoehtojen piilotuksia */
+body#catalog_detail.catalog [class="dt-select-filter"] :is([value='^local_use$'], [value='^withdrawn$'], [value='^recalled$'], [value='^restricted$'],  [value='^in_bundle$']) { display:none; }
+```
+
 
 ## Varaukset
 
