@@ -23,3 +23,7 @@ Testattu kirkes-nextillä, mutta ei saatu siellä toistumaan.
 ### [Bug 40899](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40899) - When placing multiple holds at once the individual "Pickup location:" dropdowns do not update when changing the top level "Pickup at:" dropdown"
 
 Saatu toistumaan kirkes-nextillä. Regressio nykyiseen verrattuna.
+
+### [Bug 40916](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40916) - Cannot edit a list to have a sortfield value of anything other than publicationyear
+
+Saatu toistettua kirkes-nextillä.
