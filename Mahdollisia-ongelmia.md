@@ -26,4 +26,6 @@ Saatu toistumaan kirkes-nextillä. Regressio nykyiseen verrattuna.
 
 ### [Bug 40916](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40916) - Cannot edit a list to have a sortfield value of anything other than publicationyear
 
-Saatu toistettua kirkes-nextillä.
+Saatu toistettua kirkes-nextillä. Järjestä lista -kohtaan palaa aina Julkaisuvuosi-vaihtoehto.
+
+<img width="633" height="354" alt="kuva" src="https://github.com/user-attachments/assets/632e23fc-17fa-4f90-ae79-99e0a05d5b5b" />
