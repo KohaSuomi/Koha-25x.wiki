@@ -5,3 +5,10 @@
 Jos asiakkaan hakee kirjastokortin numerolla ja osoiterivillä on /cgi-bin/koha/circ/circulation.pl?findborrower=kirjastokorttinumero, ei varausten poistaminen onnistu, koska ei saada haettua asiakkaan borrowernumberia. Tähän on korjaus, mutta ilmeisesti sitä ei saa tuotua versioon 25.05.
 
 Kiertoreitti -> klikkaa asiakkaan tiedoissa esim. Tiedot-sivulle, jolloin selaimen osoiteriville tulee näkyville asiakkaan borrowernumber. Varausten poisto pitäisi nyt toimia.
+
+### [Bug 40684](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40684) - Permission error for vendors if user has not full acquisition module permission
+
+Jos käyttäjällä on vain vendors_manage-oikeus, tulee hankinnassa toimittajahaussa virheilmoitus: Authorization failure. Missing required permission(s)
+
+<img width="812" height="156" alt="kuva" src="https://github.com/user-attachments/assets/89288616-8403-4de1-ac74-b28b3b33ce67" />
+
