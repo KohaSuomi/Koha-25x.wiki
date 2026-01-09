@@ -10,5 +10,5 @@ Kiertoreitti -> klikkaa asiakkaan tiedoissa esim. Tiedot-sivulle, jolloin selaim
 
 Jos käyttäjällä on vain vendors_manage-oikeus, tulee hankinnassa toimittajahaussa virheilmoitus: Authorization failure. Missing required permission(s)
 
-<img width="812" height="156" alt="kuva" src="https://github.com/user-attachments/assets/89288616-8403-4de1-ac74-b28b3b33ce67" />
+<img width="812" height="256" alt="kuva" src="https://github.com/user-attachments/assets/89288616-8403-4de1-ac74-b28b3b33ce67" />
 
