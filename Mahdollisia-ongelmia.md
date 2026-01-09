@@ -12,3 +12,6 @@ Jos käyttäjällä on vain vendors_manage-oikeus, tulee hankinnassa toimittajah
 
 <img width="812" height="256" alt="kuva" src="https://github.com/user-attachments/assets/89288616-8403-4de1-ac74-b28b3b33ce67" />
 
+### [Bug 40739](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40739) - Setting TransfersBlockCirc to 'Don't block' does not allow for scanning to continue
+
+Testattu kyyti-nextillä, mutta ei saatu toistettua ainakana copy-paste-menetelmällä.
