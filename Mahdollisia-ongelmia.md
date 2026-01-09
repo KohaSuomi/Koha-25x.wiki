@@ -15,3 +15,7 @@ Jos käyttäjällä on vain vendors_manage-oikeus, tulee hankinnassa toimittajah
 ### [Bug 40739](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=40739) - Setting TransfersBlockCirc to 'Don't block' does not allow for scanning to continue
 
 Testattu kyyti-nextillä, mutta ei saatu toistettua ainakana copy-paste-menetelmällä.
+
+### [Bug 41345](https://bugs.koha-community.org/bugzilla3/show_bug.cgi?id=41345) - Regression: Clicking the 'Ignore' button on hold found modal for already-waiting hold does not dismiss the modal (again)
+
+Testattu kirkes-nextillä, mutta ei saatu siellä toistumaan.
