@@ -4,7 +4,7 @@
 
 # Tehdään seuraavat muutokset versionvaihdon yhteydessä:
 
-Osa hankinta-moduulin toiminnallisuudesta on siirtynyt käyttämään Vue:ta. Tämän vuoksi toimittajat-sivun näkymään saaminen vaatii muutoksia Apachen asetuksiin. Tiedostoon koha-httpd.conf on lisättävä seuraavat rivit:
+* Osa hankinta-moduulin toiminnallisuudesta on siirtynyt käyttämään Vue:ta. Tämän vuoksi toimittajat-sivun näkymään saaminen vaatii muutoksia Apachen asetuksiin. Tiedostoon koha-httpd.conf on lisättävä seuraavat rivit:
 
 `RewriteCond %{QUERY_STRING} booksellerid=(.*)`
 
@@ -12,7 +12,11 @@ Osa hankinta-moduulin toiminnallisuudesta on siirtynyt käyttämään Vue:ta. T�
 
 `RewriteRule ^/cgi-bin/koha/acquisition/vendors(.*)?$ /cgi-bin/koha/acqui/vendors.pl [PT]`
 
-Aja tämän jälkeen Apachen restart ja korefresh.
+   * Aja tämän jälkeen Apachen restart ja korefresh.
+
+**Tehdään seuraavat ajot tietokantojen päivityksen yhteydessä:**
+* Vaski ja OUTI: [Sarakeen othernames arvojen kopioiminen uuteen preferred_name-sarakkeeseen](https://github.com/KohaSuomi/Koha-25x/issues/128)
+* [Uuden delete_bibliographic_records-oikeuden asettaminen käyttäjille](github.com/KohaSuomi/Koha-25x/issues/195) **HOX!** Ei vielä tiedossa pitääkö tehdä erillinen ajo!
 
 # Työjärjestys
 
