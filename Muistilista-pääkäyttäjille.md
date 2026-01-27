@@ -43,3 +43,7 @@ Mene Ylläpito -> Hakukoneen asetukset (Elasticsearch) -> Nimeketietueet -> Rull
 Käy läpi Ylläpidossa Taulujen asetukset ja muokkaa kimpan päätöksen mukaisesti _Tallenna käyttäjän asettamat taulujen asetukset sivua vaihdettaessa_ ja _Tallenna haun ja suodatuksen tila sivun vaihtuessa_ -kohdat. Ylempi on oletuksena päällä, alempi ei ole.
 
 <img width="578" height="150" alt="kuva" src="https://github.com/user-attachments/assets/7cfe12d7-43fb-4680-8678-7c00466df08b" />
+
+### Tarkista HTML-muokkaukset
+
+Tarkista, että aikaisemmin järjestelmäasetuksena olleet ohjeistukset ovat siirtyneet oikein HTML-muokkauksiksi. Esim. stafflogininstructions.
