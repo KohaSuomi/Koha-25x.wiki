@@ -6,7 +6,7 @@ Muistettava tehdä
 
 Tarkista, että kaikki järjestelmäasetukset (myös esim. IntranetUserCSS ja IntranetUserJS) ovat oikeassa kuosissa, koska ne kopioidaan tuotantoon versionvaihdossa. 
 
-Järjestelmäasetukset kopioidaan nexteiltä tuotantoon. (Ei vielä päätöstä pvm 4.11.2025)
+Järjestelmäasetukset kopioidaan nexteiltä tuotantoon. 
 
 ### Käy läpi JS-liitännäiset
 
