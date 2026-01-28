@@ -245,6 +245,27 @@ Testattu Kyytin nextillä toimivaksi.
 /// LOPPU ///
 ```
 
+### Yläpalkin linkkien siirto oikealle
+
+Testattu Vaskin nextillä toimivaksi. Vaatii IntranetNav-asetuksessa oleviin elementteihin intranetnav-luokan lisäämisen.
+
+```
+/// ALKU ///
+/* IntranetNav linkkien siirtäminen samaan kohtaan yläpalkkia kuin aiemmissa versioissa */
+$( document ).ready(function() {
+  var lisatietoja = $('#toplevelmenu li:last').prev();
+  var siirto = $( '.intranetnav' ).detach();
+  $(lisatietoja).after(siirto);
+});
+/// LOPPU ///
+```
+
+Esimerkki IntranetNav-linkistä. Intranetnav-luokka tulee laittaa vain ylimmän tason li-elementteihin.
+
+```
+<li class="nav-item intranetnav"><a class="nav-link" href="https://vaski.finna.fi" target="_finna"><span class="nav-link-icon"><i class="fa-solid fa-arrow-up-right-from-square" title="Finna"></i></span><span class="nav-link-text">Finna</span></a></li>
+```
+
 ## Ei enää tarvita
 
 ### Lisää taattava -monivalintanappi
