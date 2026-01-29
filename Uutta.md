@@ -351,7 +351,7 @@ UseEmailReceipts-järjestelmäasetus on nimetty uudelleen muotoon AutomaticEmail
 
 ### Kaikki maksujen huomautukset muokattavaksi
 
-Tämä muutos muuttaa kaikki maksuihin liittyvät huomautukset muokattavaksi. Vaatii käyttäjäoikeuden ‘edit_notes’, joka löytyy updatecharge-oikeuden alta.
+Tämä muutos muuttaa kaikki maksuihin liittyvät huomautukset muokattavaksi. Vaatii käyttäjäoikeuden ‘edit_accountlines_notes’, joka löytyy updatecharge-oikeuden alta.
 
 <img width="900" height="400" alt="kuva" src="https://github.com/user-attachments/assets/7f48c293-e582-4750-af65-4aaab21aae39" />
 
