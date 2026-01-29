@@ -18,5 +18,5 @@ Uudet oikeudet lists-osiossa. Toinen sallii julkisten listojen luomisen ja toine
 
 ### delete_bibliographic_records
 
-Ei ole osa version 25.05 uusia, vaan se tuodaan meille vielä uudemmasta versiosta, jotta saamme säilytettyä niteiden eräpoistossa toiminnallisuuden, jolla voidaan poistaa tietueita ilman edit_catalogue-oikeutta. [Tiketti Koha-25 #176](https://github.com/KohaSuomi/Koha-25x/issues/176)
+Ei ole osa version 25.05 uusia käyttäjäoikeuksia, vaan se tuodaan meille vielä uudemmasta versiosta, jotta saamme säilytettyä niteiden eräpoistossa toiminnallisuuden, jolla voidaan poistaa tietueita ilman edit_catalogue-oikeutta. [Tiketti Koha-25 #176](https://github.com/KohaSuomi/Koha-25x/issues/176)
 
