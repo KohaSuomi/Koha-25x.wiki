@@ -47,3 +47,10 @@ Käy läpi Ylläpidossa Taulujen asetukset ja muokkaa kimpan päätöksen mukais
 ### Tarkista HTML-muokkaukset
 
 Tarkista, että aikaisemmin järjestelmäasetuksena olleet ohjeistukset ovat siirtyneet oikein HTML-muokkauksiksi. Esim. stafflogininstructions.
+
+### Käy valitsemassa luokitussäännöksi KohaSuomi YKL-luokitusjärjestelmälle
+
+Luokitussääntöjä ei kopioida nexteiltä, joten käy valitsemassa YKL-luokitusjärjestelmälle luokitussäännöksi KohaSuomi.
+
+<img width="920" height="380" alt="kuva" src="https://github.com/user-attachments/assets/d8433707-c483-41b7-8e6b-adde174b4798" />
+
