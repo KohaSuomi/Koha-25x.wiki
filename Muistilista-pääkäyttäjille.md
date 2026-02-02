@@ -57,3 +57,5 @@ Luokitussääntöjä ei kopioida nexteiltä, joten käy valitsemassa YKL-luokitu
 ### Käy valitsemassa kuvailupohjiin oikea signumbuilder
 
 Versionvaihdossa poistuu kaikki muut signumbuilderit paitsi _signum_builder_ks.pl_ ja _fi_signumbuilder_942k_branchloc_942hm.pl_ (Vaaran kuntalyhennettä varten). Varmista, että kaikissa käytössä olevissa kuvailupohjissa on 952$o-kentässä oikea liitännäinen valittuna.
+
+Kuvailupohjia ei kopioida nexteiltä, joten muutos pitää tehdä manuaalisesti tuotantoon.
