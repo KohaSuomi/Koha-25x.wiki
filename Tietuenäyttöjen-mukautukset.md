@@ -551,7 +551,7 @@ Ruotsiksi:
 [% END %]
 ```
 
-### Hakutuloslista
+## Hakutuloslista
 
 Lisää näin: Työkalut -> Record display customizations -> StaffResultsPage alasvetovalikosta -> muista valita Publication date -kohtaan se päivä, mistä lähtien haluat määritysten näkyvän (valitse tämä päivä)
 
