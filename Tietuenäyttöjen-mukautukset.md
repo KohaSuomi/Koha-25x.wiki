@@ -2,9 +2,9 @@ Osa tietuenäyttöjen eli perustiedot-näytön ja hakutuloslistan mukautuksista 
 
 Alla on dokumentoituna tämänhetkiset mukautukset eri kielillä.
 
-Lisää näin: Työkalut -> Record display customizations -> StaffDetailPage alasvetovalikosta -> muista valita Publication date -kohtaan se päivä, mistä lähtien haluat määritysten näkyvän (valitse tämä päivä)
-
 ## Perustiedot-näyttö
+
+Lisää näin: Työkalut -> Record display customizations -> StaffDetailPage alasvetovalikosta -> muista valita Publication date -kohtaan se päivä, mistä lähtien haluat määritysten näkyvän (valitse tämä päivä)
 
 Englanniksi:
 ```
@@ -30,7 +30,7 @@ Englanniksi:
   </span>
 [% END %]
 
-<!-- Tuotantomaa -->
+<!-- Tuottajan maa -->
 
 [% SET values = [] %]
 
@@ -81,6 +81,7 @@ Englanniksi:
   </span>
 [% END %]
 
+<!-- Liittyvä paikka -->
 
 [% SET parts = [] %]
 [% IF record.subfield('370','c'); parts.push(record.subfield('370','c')); END %]
@@ -155,6 +156,7 @@ Englanniksi:
   </span>
 [% END %]
 
+<!-- Tekijän ominaisuudet -->
 [% SET parts = [] %]
 [% IF record.subfield('386','m'); parts.push(record.subfield('386','m')); END %]
 [% IF record.subfield('386','a'); parts.push(record.subfield('386','a')); END %]
@@ -166,7 +168,7 @@ Englanniksi:
   </span>
 [% END %]
 
-
+<!-- Luomisaika -->
 [% SET values = [] %]
 
 [% FOREACH f IN record.fields %]
@@ -186,8 +188,10 @@ Englanniksi:
   </span>
 [% END %]
 ```
+
 Suomeksi:
 ```
+<!-- Aineistotyyppi -->
 [% IF record.subfield('942' , 'c') %]
   <span class="results_summary materialtype">
       <span class="label">Aineistotyyppi: </span>
@@ -195,6 +199,7 @@ Suomeksi:
   </span>
 [% END %]
 
+<!-- Sidosasu -->
 [% IF record.subfield('020' , 'q') %]
   <span class="results_summary binding">
       <span class="label">Sidosasu: </span>
@@ -202,6 +207,7 @@ Suomeksi:
   </span>
 [% END %]
 
+<!-- Ikäraja -->
 [% IF record.subfield('049','c') %]
   <span class="results_summary agelimit">
       <span class="label">Ikäraja: </span>
@@ -209,8 +215,7 @@ Suomeksi:
   </span>
 [% END %]
 
-
-
+<!-- Tuottajan maa -->
 [% SET values = [] %]
 
 [% FOREACH f IN record.fields %]
@@ -230,7 +235,7 @@ Suomeksi:
   </span>
 [% END %]
 
-
+<!-- Ilmestymistiheys -->
 [% IF record.subfield('310' , 'a') %]
   <span class="results_summary publication_frequency">
       <span class="label">Nykyinen ilmestymistiheys: </span>
@@ -238,7 +243,7 @@ Suomeksi:
   </span>
 [% END %]
 
-
+<!-- Tiedostomuoto -->
 [% vals = [] %]
 [% FOREACH f IN record.fields %]
   [% IF f.tag == '347' %]
@@ -257,7 +262,7 @@ Suomeksi:
   </span>
 [% END %]
 
-
+<!-- Liittyvä paikka -->
 [% SET parts = [] %]
 [% IF record.subfield('370','c'); parts.push(record.subfield('370','c')); END %]
 [% IF record.subfield('370','f'); parts.push(record.subfield('370','f')); END %]
@@ -331,7 +336,7 @@ Suomeksi:
   </span>
 [% END %]
 
-
+<!-- Tekijän ominaisuudet -->
 [% SET parts = [] %]
 [% IF record.subfield('386','m'); parts.push(record.subfield('386','m')); END %]
 [% IF record.subfield('386','a'); parts.push(record.subfield('386','a')); END %]
@@ -343,7 +348,7 @@ Suomeksi:
   </span>
 [% END %]
 
-
+<!-- Luomisaika -->
 [% SET values = [] %]
 
 [% FOREACH f IN record.fields %]
@@ -366,6 +371,7 @@ Suomeksi:
 
 Ruotsiksi:
 ```
+<!-- Aineistotyyppi -->
 [% IF record.subfield('942' , 'c') %]
   <span class="results_summary materialtype">
       <span class="label">Materialtyp: </span>
@@ -373,6 +379,7 @@ Ruotsiksi:
   </span>
 [% END %]
 
+<!-- Sidosasu -->
 [% IF record.subfield('020' , 'q') %]
   <span class="results_summary binding">
       <span class="label">Bokbinding: </span>
@@ -380,6 +387,7 @@ Ruotsiksi:
   </span>
 [% END %]
 
+<!-- Ikäraja -->
 [% IF record.subfield('049','c') %]
   <span class="results_summary agelimit">
       <span class="label">Åldersgräns: </span>
@@ -388,7 +396,7 @@ Ruotsiksi:
 [% END %]
 
 
-
+<!-- Tuottajan maa -->
 [% SET values = [] %]
 
 [% FOREACH f IN record.fields %]
@@ -409,7 +417,7 @@ Ruotsiksi:
 [% END %]
 
 
-
+<!-- Ilmestymistiheys -->
 [% IF record.subfield('310' , 'a') %]
   <span class="results_summary publication_frequency">
       <span class="label">Nuvarande utgivningsfrekvens: </span>
@@ -417,7 +425,7 @@ Ruotsiksi:
   </span>
 [% END %]
 
-
+<!-- Tiedostomuoto -->
 [% vals = [] %]
 [% FOREACH f IN record.fields %]
   [% IF f.tag == '347' %]
@@ -436,7 +444,7 @@ Ruotsiksi:
   </span>
 [% END %]
 
-
+<!-- Liittyvä paikka -->
 [% SET parts = [] %]
 [% IF record.subfield('370','c'); parts.push(record.subfield('370','c')); END %]
 [% IF record.subfield('370','f'); parts.push(record.subfield('370','f')); END %]
@@ -510,6 +518,7 @@ Ruotsiksi:
   </span>
 [% END %]
 
+<!-- Tekijän ominaisuudet -->
 [% SET parts = [] %]
 [% IF record.subfield('386','m'); parts.push(record.subfield('386','m')); END %]
 [% IF record.subfield('386','a'); parts.push(record.subfield('386','a')); END %]
@@ -521,7 +530,7 @@ Ruotsiksi:
   </span>
 [% END %]
 
-
+<!-- Luomisaika -->
 [% SET values = [] %]
 
 [% FOREACH f IN record.fields %]
