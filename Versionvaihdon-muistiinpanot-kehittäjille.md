@@ -15,7 +15,7 @@
    * Aja tämän jälkeen Apachen restart ja korefresh.
 
 **Tehdään seuraavat ajot tietokantojen päivityksen yhteydessä:**
-* Vaski ja OUTI: [Sarakeen othernames arvojen kopioiminen uuteen preferred_name-sarakkeeseen](https://github.com/KohaSuomi/Koha-25x/issues/128)
+* Vaski, OUTI ja Lastu: [Sarakeen othernames arvojen kopioiminen uuteen preferred_name-sarakkeeseen](https://github.com/KohaSuomi/Koha-25x/issues/128)
 * [Uuden delete_bibliographic_records-oikeuden asettaminen käyttäjille](github.com/KohaSuomi/Koha-25x/issues/195) **HOX!** Ei vielä tiedossa pitääkö tehdä erillinen ajo!
 
 # Työjärjestys
