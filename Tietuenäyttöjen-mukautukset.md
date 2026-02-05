@@ -550,3 +550,112 @@ Ruotsiksi:
   </span>
 [% END %]
 ```
+
+### Hakutuloslista
+
+Lisää näin: Työkalut -> Record display customizations -> StaffResultsPage alasvetovalikosta -> muista valita Publication date -kohtaan se päivä, mistä lähtien haluat määritysten näkyvän (valitse tämä päivä)
+
+Suomeksi:
+```
+<!-- Aineistotyyppi -->
+[% IF record.subfield('942' , 'c') %]
+  <span class="results_summary materialtype">
+      <span class="label">Aineistotyyppi: </span>
+      [% record.subfield('942' , 'c') %]
+  </span>
+[% END %]
+
+<!-- Sidosasu -->
+[% IF record.subfield('020' , 'q') %]
+  <span class="results_summary binding">
+      <span class="label">Sidosasu: </span>
+      [% record.subfield('020' , 'q') %]
+  </span>
+[% END %]
+
+<!-- Ikäraja -->
+[% IF record.subfield('049','c') %]
+  <span class="results_summary agelimit">
+      <span class="label">Ikäraja: </span>
+      [% record.subfield('049','c') %]
+  </span>
+[% END %]
+
+<!-- Muu luokitus -->
+[% IF record.subfield('084' , 'a') %]
+  <span class="results_summary ykl">
+      <span class="label">Muu luokitus: </span>
+      [% record.subfield('084' , 'a') %]
+  </span>
+[% END %]
+```
+
+Ruotsiksi:
+```
+<!-- Aineistotyyppi -->
+[% IF record.subfield('942' , 'c') %]
+  <span class="results_summary materialtype">
+      <span class="label">Materialtyp: </span>
+      [% record.subfield('942' , 'c') %]
+  </span>
+[% END %]
+
+<!-- Sidosasu -->
+[% IF record.subfield('020' , 'q') %]
+  <span class="results_summary binding">
+      <span class="label">Bokbinding: </span>
+      [% record.subfield('020' , 'q') %]
+  </span>
+[% END %]
+
+<!-- Ikäraja -->
+[% IF record.subfield('049','c') %]
+  <span class="results_summary agelimit">
+      <span class="label">Åldersgräns: </span>
+      [% record.subfield('049','c') %]
+  </span>
+[% END %]
+
+<!-- Muu luokitus -->
+[% IF record.subfield('084' , 'a') %]
+  <span class="results_summary ykl">
+      <span class="label">Annan klassificering: </span>
+      [% record.subfield('084' , 'a') %]
+  </span>
+[% END %]
+```
+
+Englanniksi:
+```
+<!-- Aineistotyyppi -->
+[% IF record.subfield('942' , 'c') %]
+  <span class="results_summary materialtype">
+      <span class="label">Material type: </span>
+      [% record.subfield('942' , 'c') %]
+  </span>
+[% END %]
+
+<!-- Sidosasu -->
+[% IF record.subfield('020' , 'q') %]
+  <span class="results_summary binding">
+      <span class="label">Binding form: </span>
+      [% record.subfield('020' , 'q') %]
+  </span>
+[% END %]
+
+<!-- Ikäraja -->
+[% IF record.subfield('049','c') %]
+  <span class="results_summary agelimit">
+      <span class="label">Age limit: </span>
+      [% record.subfield('049','c') %]
+  </span>
+[% END %]
+
+<!-- Muu luokitus -->
+[% IF record.subfield('084' , 'a') %]
+  <span class="results_summary ykl">
+      <span class="label">Other classification: </span>
+      [% record.subfield('084' , 'a') %]
+  </span>
+[% END %]
+```
