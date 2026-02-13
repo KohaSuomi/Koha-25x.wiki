@@ -6,6 +6,7 @@ Pvm|Muutos
 2.12.2025| Siirretty _Piilota Ensisijainen yhteydenottotapa -valinta asiakkaan muokkauksesta_ **Ei tarpeellisiin**
 18.12.2025| Lisätty Asiakastietojen vapaaehtoiseiin Piilota Asiakkaat->Tiedot-sivulla vaihtoehtoinen yhteys ja osoite-osiot
 19.12.2025| Lisätty Tiedonhaun vapaaehtoisiin Piilota Perustiedot-näytöltä Kokoelmat-taulukosta Tila-valikosta vaihtoehtoja
+13.2.2026 | Poistettu Piilota varausruudusta asiakkaan yhteystiedot -kohdasta alin rimpsu, koska se piilotti palautus-sivulla mahdollisuuden vaihtaa kirjastoa.
 
 ## Toimivaksi testatut
 
@@ -574,7 +575,6 @@ body#circ_returns.circ div.dialog.message.hold-auto-filled ul li:nth-child(4) { 
 body#circ_returns.circ li.patronaddress1 { display: none; } 
 body#circ_returns.circ li.patroncity { display: none; } 
 body#circ_returns.circ a#boremail { display: none; }
-body#circ_returns.circ li:nth-child(4) { display:none; }
 ```
 
 Varausten automaattinen kiinnijääminen ei päällä.
