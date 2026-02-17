@@ -12,6 +12,12 @@ Järjestelmäasetukset kopioidaan nexteiltä tuotantoon.
 
 Käy läpi kaikki JS-liitännäiset ja varmista, että tarvittavat ovat aktiivisina.
 
+### Tee Tietuenäyttöjen mukautukset
+
+Tee Tietuenäyttöjen mukautukset -työkalulla tarvittavat lisäykset:
+
+* [Perustiedot-näytön määritykset](https://github.com/KohaSuomi/Koha-25x/wiki/Tietuen%C3%A4ytt%C3%B6jen-mukautukset#perustiedot-n%C3%A4ytt%C3%B6)
+* [Hakutuloslistan määritykset](https://github.com/KohaSuomi/Koha-25x/wiki/Tietuen%C3%A4ytt%C3%B6jen-mukautukset#hakutuloslista)
 
 ### Ota Finnasta pois päältä kirjautuminen
 
