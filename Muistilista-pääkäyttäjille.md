@@ -8,6 +8,13 @@ Tarkista, että kaikki järjestelmäasetukset (myös esim. IntranetUserCSS ja In
 
 Järjestelmäasetukset kopioidaan nexteiltä tuotantoon. 
 
+### Onko laina- ja maksusäännöt kunnossa?
+
+Laina- ja maksusäännöt kopioidaan nexteiltä tuotantoon. 
+
+Nexteillä pitäisi olla lisättynä [noutamattoman varauksen maksuun liittyvät määritykset laina- ja maksusääntöihin](https://github.com/KohaSuomi/Koha-25x/issues/166) ennen sitä.
+
+
 ### Käy läpi JS-liitännäiset
 
 Käy läpi kaikki JS-liitännäiset ja varmista, että tarvittavat ovat aktiivisina.
