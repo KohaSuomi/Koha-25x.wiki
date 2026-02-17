@@ -19,6 +19,8 @@ Tee Tietuenäyttöjen mukautukset -työkalulla tarvittavat lisäykset:
 * [Perustiedot-näytön määritykset](https://github.com/KohaSuomi/Koha-25x/wiki/Tietuen%C3%A4ytt%C3%B6jen-mukautukset#perustiedot-n%C3%A4ytt%C3%B6)
 * [Hakutuloslistan määritykset](https://github.com/KohaSuomi/Koha-25x/wiki/Tietuen%C3%A4ytt%C3%B6jen-mukautukset#hakutuloslista)
 
+Tietuenäyttöjen mukautukset kopioidaan nexteiltä tuotantoon.
+
 ### Ota Finnasta pois päältä kirjautuminen
 
 Ota kirjautuminen pois käytöstä Finnasta ennen h-hetkeä eli versionvaihdon aloitusta su 22.3.2026 klo 19. Se onnistuu Finnan hallintaliittymässä "tunnistautuminen kirjastokortilla" -kohdasta. Rasti pois oman kimpan kohdalta.
