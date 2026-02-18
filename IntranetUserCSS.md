@@ -290,7 +290,7 @@ body#pat_memberentrygen.pat fieldset#memberentry_patron_attributes.rows { displa
 
 #### Piilota Tekstiviesti numeroon -kenttä Asiakkaan viestiasetuksista asiakkaan muokkauksessa
 
-Tekstiviesti-numero kopioidaan automaattisesti Matkapuhelin-kentästä ja Tekstiviesti numeroon -kenttä lisäksi epäaktivoidaan, jolloin käyttäjät eivät voi sitä muokata. Halutessaan kimppa voi piilottaa Tekstiviesti numeroon -kentän.
+Tekstiviesti-numero kopioidaan automaattisesti Matkapuhelin-kentästä ja Tekstiviesti numeroon -kenttä lisäksi epäaktivoidaan, jolloin käyttäjät eivät voi sitä muokata. Halutessaan kimppa voi piilottaa Tekstiviesti numeroon -kentän. Piilotettavissa myös BorrowerUnwantedField-asetuksessa kohdasta smsalertnumber.
 
 ```
 /* Piilota Tekstiviesti numeroon -kenttä Asiakkaan viestiasetuksista asiakkaan muokkauksessa */
