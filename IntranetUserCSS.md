@@ -904,6 +904,7 @@ a#renew_search-tab { display: none; }
 ### Muita, vapaaehtoiset
 
 #### OpenDocument-vaihtoehdon piilotus raporteista Lataa-valikosta
+Piilotettavissa myös järjestelmäasetuksella ReportsExportFormatODS.
 
 ```
 /* OpenDocumentin piilotus raporteista */
