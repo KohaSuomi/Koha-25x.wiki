@@ -20,3 +20,6 @@ Uudet oikeudet lists-osiossa. Toinen sallii julkisten listojen luomisen ja toine
 
 Ei ole osa version 25.05 uusia käyttäjäoikeuksia, vaan se tuodaan meille vielä uudemmasta versiosta, jotta saamme säilytettyä niteiden eräpoistossa toiminnallisuuden, jolla voidaan poistaa tietueita ilman edit_catalogue-oikeutta. [Tiketti Koha-25 #176](https://github.com/KohaSuomi/Koha-25x/issues/176) ja [tiketti Koha-25 #195](https://github.com/KohaSuomi/Koha-25x/issues/195)
 
+### debug
+
+Ei ole osa version 25.05 uusia käyttäjäoikeuksia, vaan se tuodaan meille vielä uudemmasta versiosta, jotta saadaan käyttöön CSS- ja JS-tiedostojen debuggausominaisuus. [Tiketti Koha-25 #219](https://github.com/KohaSuomi/Koha-25x/issues/219)
