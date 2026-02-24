@@ -4,7 +4,7 @@ Alla on dokumentoituna tämänhetkiset mukautukset eri kielillä.
 
 ## Perustiedot-näyttö
 
-Lisää näin: Työkalut -> Record display customizations -> StaffDetailPage alasvetovalikosta -> muista valita Publication date -kohtaan se päivä, mistä lähtien haluat määritysten näkyvän (valitse tämä päivä)
+Lisää näin: Työkalut -> Tietuenäyttöjen mukautukset -> Luo uusi -> StaffDetailPage alasvetovalikosta -> muista valita Publication date -kohtaan se päivä, mistä lähtien haluat määritysten näkyvän (valitse tämä päivä)
 
 Englanniksi:
 ```
@@ -553,7 +553,7 @@ Ruotsiksi:
 
 ## Hakutuloslista
 
-Lisää näin: Työkalut -> Record display customizations -> StaffResultsPage alasvetovalikosta -> muista valita Publication date -kohtaan se päivä, mistä lähtien haluat määritysten näkyvän (valitse tämä päivä)
+Lisää näin: Työkalut -> Tietuenäyttöjen mukautukset -> Luo uusi -> StaffResultsPage alasvetovalikosta -> muista valita Publication date -kohtaan se päivä, mistä lähtien haluat määritysten näkyvän (valitse tämä päivä)
 
 Suomeksi:
 ```
