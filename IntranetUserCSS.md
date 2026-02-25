@@ -7,6 +7,7 @@ Pvm|Muutos
 18.12.2025| Lisätty Asiakastietojen vapaaehtoiseiin Piilota Asiakkaat->Tiedot-sivulla vaihtoehtoinen yhteys ja osoite-osiot
 19.12.2025| Lisätty Tiedonhaun vapaaehtoisiin Piilota Perustiedot-näytöltä Kokoelmat-taulukosta Tila-valikosta vaihtoehtoja
 13.2.2026 | Poistettu Piilota varausruudusta asiakkaan yhteystiedot -kohdasta alin rimpsu, koska se piilotti palautus-sivulla mahdollisuuden vaihtaa kirjastoa.
+25.2.2026 | Muutettu Piilota varausruudusta asiakkaan yhteystiedot, kun käytössä automaattinen varauksen kiinni jääminen -kohdasta boremail-kohta toisenlaiseksi
 
 ## Toimivaksi testatut
 
@@ -574,7 +575,7 @@ Varausten automaattinen kiinnijääminen päällä. Viimeinen rivi piilottaa sä
 body#circ_returns.circ div.dialog.message.hold-auto-filled ul li:nth-child(4) { display: none; } /* Varaus palautuskirjastossa, puhelinnumero piiloon */
 body#circ_returns.circ li.patronaddress1 { display: none; } 
 body#circ_returns.circ li.patroncity { display: none; } 
-body#circ_returns.circ a#boremail { display: none; }
+body#circ_returns.circ li:has(a#boremail) { display: none; }
 ```
 
 Varausten automaattinen kiinnijääminen ei päällä.
