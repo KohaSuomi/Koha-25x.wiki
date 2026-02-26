@@ -2,6 +2,11 @@ Osa tietuenäyttöjen eli perustiedot-näytön ja hakutuloslistan mukautuksista 
 
 Alla on dokumentoituna tämänhetkiset mukautukset eri kielillä.
 
+## Muutokset
+
+Pvm|Muutos
+26.2.2026| Esityskokoonpano-rimpsu vaihdettu toisenlaiseen.
+
 ## Perustiedot-näyttö
 
 Lisää näin: Työkalut -> Tietuenäyttöjen mukautukset -> Luo uusi -> StaffDetailPage alasvetovalikosta -> muista valita Publication date -kohtaan se päivä, mistä lähtien haluat määritysten näkyvän (valitse tämä päivä)
@@ -95,7 +100,6 @@ Englanniksi:
   </span>
 [% END %]
 
-
 <!-- Esityskokoonpano -->
 [% SET allparts = [] %]
 
@@ -104,49 +108,31 @@ Englanniksi:
     [% NEXT %]
   [% END %]
 
-  [% SET mediums  = [] %]   
-  [% SET soloists = [] %]
+  [% SET parts = [] %]
+  [% SET prefix = '' %]
 
   [% FOREACH sf IN f.subfields %]
-    [% IF sf.0 == 'a' %]
-      [% SET m = { a => sf.1, n => '' } %]
-      [% mediums.push(m) %]
-    [% ELSIF sf.0 == 'n' %]
-      [% SET mcount = mediums.size %]
-      [% IF mcount > 0 %]
-        [% SET last_idx = mcount - 1 %]
-        [% IF !mediums.$last_idx.n %]
-          [% SET mediums.$last_idx.n = sf.1 %]
-        [% ELSE %]
-          [% SET mediums.$last_idx.n = sf.1 %]
-        [% END %]
+
+    [% IF sf.0 == '3' %]
+      [% prefix = sf.1 _ ': ' %]
+
+    [% ELSIF sf.0 == 'a' || sf.0 == 'b' %]
+      [% parts.push(sf.1) %]
+
+    [% ELSIF sf.0 == 'n' || sf.0 == 'e' %]
+      [% SET idx = parts.size - 1 %]
+      [% IF idx >= 0 %]
+        [% parts.$idx = parts.$idx _ ' (' _ sf.1 _ ')' %]
       [% END %]
-    [% ELSIF sf.0 == 'b' %]
-      [% soloists.push(sf.1) %]
-    [% END %]
-  [% END %]
 
-  [% SET parts = [] %]
-
-  [% FOREACH m IN mediums %]
-    [% IF m.a %]
-      [% IF m.n %]
-        [% parts.push(m.a _ ' (' _ m.n _ ')') %]
-      [% ELSE %]
-        [% parts.push(m.a) %]
-      [% END %]
     [% END %]
-  [% END %]
 
-  [% IF soloists.size %]
-    [% FOREACH b IN soloists %]
-      [% parts.push(b) %]
-    [% END %]
   [% END %]
 
   [% IF parts.size %]
-    [% allparts.push(parts.join(', ')) %]
+    [% allparts.push(prefix _ parts.join(', ')) %]
   [% END %]
+
 [% END %]
 
 [% IF allparts.size %]
@@ -284,49 +270,31 @@ Suomeksi:
     [% NEXT %]
   [% END %]
 
-  [% SET mediums  = [] %]   
-  [% SET soloists = [] %]
+  [% SET parts = [] %]
+  [% SET prefix = '' %]
 
   [% FOREACH sf IN f.subfields %]
-    [% IF sf.0 == 'a' %]
-      [% SET m = { a => sf.1, n => '' } %]
-      [% mediums.push(m) %]
-    [% ELSIF sf.0 == 'n' %]
-      [% SET mcount = mediums.size %]
-      [% IF mcount > 0 %]
-        [% SET last_idx = mcount - 1 %]
-        [% IF !mediums.$last_idx.n %]
-          [% SET mediums.$last_idx.n = sf.1 %]
-        [% ELSE %]
-          [% SET mediums.$last_idx.n = sf.1 %]
-        [% END %]
+
+    [% IF sf.0 == '3' %]
+      [% prefix = sf.1 _ ': ' %]
+
+    [% ELSIF sf.0 == 'a' || sf.0 == 'b' %]
+      [% parts.push(sf.1) %]
+
+    [% ELSIF sf.0 == 'n' || sf.0 == 'e' %]
+      [% SET idx = parts.size - 1 %]
+      [% IF idx >= 0 %]
+        [% parts.$idx = parts.$idx _ ' (' _ sf.1 _ ')' %]
       [% END %]
-    [% ELSIF sf.0 == 'b' %]
-      [% soloists.push(sf.1) %]
-    [% END %]
-  [% END %]
 
-  [% SET parts = [] %]
-
-  [% FOREACH m IN mediums %]
-    [% IF m.a %]
-      [% IF m.n %]
-        [% parts.push(m.a _ ' (' _ m.n _ ')') %]
-      [% ELSE %]
-        [% parts.push(m.a) %]
-      [% END %]
     [% END %]
-  [% END %]
 
-  [% IF soloists.size %]
-    [% FOREACH b IN soloists %]
-      [% parts.push(b) %]
-    [% END %]
   [% END %]
 
   [% IF parts.size %]
-    [% allparts.push(parts.join(', ')) %]
+    [% allparts.push(prefix _ parts.join(', ')) %]
   [% END %]
+
 [% END %]
 
 [% IF allparts.size %]
@@ -459,6 +427,7 @@ Ruotsiksi:
 
 
 <!-- Esityskokoonpano -->
+<!-- Esityskokoonpano -->
 [% SET allparts = [] %]
 
 [% FOREACH f IN record.fields %]
@@ -466,49 +435,31 @@ Ruotsiksi:
     [% NEXT %]
   [% END %]
 
-  [% SET mediums  = [] %]   
-  [% SET soloists = [] %]
+  [% SET parts = [] %]
+  [% SET prefix = '' %]
 
   [% FOREACH sf IN f.subfields %]
-    [% IF sf.0 == 'a' %]
-      [% SET m = { a => sf.1, n => '' } %]
-      [% mediums.push(m) %]
-    [% ELSIF sf.0 == 'n' %]
-      [% SET mcount = mediums.size %]
-      [% IF mcount > 0 %]
-        [% SET last_idx = mcount - 1 %]
-        [% IF !mediums.$last_idx.n %]
-          [% SET mediums.$last_idx.n = sf.1 %]
-        [% ELSE %]
-          [% SET mediums.$last_idx.n = sf.1 %]
-        [% END %]
+
+    [% IF sf.0 == '3' %]
+      [% prefix = sf.1 _ ': ' %]
+
+    [% ELSIF sf.0 == 'a' || sf.0 == 'b' %]
+      [% parts.push(sf.1) %]
+
+    [% ELSIF sf.0 == 'n' || sf.0 == 'e' %]
+      [% SET idx = parts.size - 1 %]
+      [% IF idx >= 0 %]
+        [% parts.$idx = parts.$idx _ ' (' _ sf.1 _ ')' %]
       [% END %]
-    [% ELSIF sf.0 == 'b' %]
-      [% soloists.push(sf.1) %]
-    [% END %]
-  [% END %]
 
-  [% SET parts = [] %]
-
-  [% FOREACH m IN mediums %]
-    [% IF m.a %]
-      [% IF m.n %]
-        [% parts.push(m.a _ ' (' _ m.n _ ')') %]
-      [% ELSE %]
-        [% parts.push(m.a) %]
-      [% END %]
     [% END %]
-  [% END %]
 
-  [% IF soloists.size %]
-    [% FOREACH b IN soloists %]
-      [% parts.push(b) %]
-    [% END %]
   [% END %]
 
   [% IF parts.size %]
-    [% allparts.push(parts.join(', ')) %]
+    [% allparts.push(prefix _ parts.join(', ')) %]
   [% END %]
+
 [% END %]
 
 [% IF allparts.size %]
@@ -517,6 +468,7 @@ Ruotsiksi:
     [% allparts.join('; ') %]
   </span>
 [% END %]
+
 
 <!-- Tekijän ominaisuudet -->
 [% SET parts = [] %]
