@@ -5,6 +5,7 @@ Alla on dokumentoituna tämänhetkiset mukautukset eri kielillä.
 ## Muutokset
 
 Pvm|Muutos
+---|---
 26.2.2026| Esityskokoonpano-rimpsu vaihdettu toisenlaiseen.
 
 ## Perustiedot-näyttö
