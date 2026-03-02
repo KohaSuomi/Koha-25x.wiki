@@ -14,6 +14,8 @@ Muutokset tiedonhakuun. Otsikot eri kielillä aineistotyyppi-, hyllytarkenne- ja
 
 ### IntranetUserJS: Checkout report link
 
+Lisää tietueen perustiedot-näytölle linkin raporttiin, joka hakee tietueen niteiden lainahistorian.
+
 ### IntranetUserJS: Hide patrons' protected radio buttons
 
 Hides patrons' Protected radio buttons from non-superlibrarians. (Paikalliskannat) 
