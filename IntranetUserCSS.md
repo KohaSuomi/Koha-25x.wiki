@@ -852,7 +852,7 @@ body#catalog_detail.catalog span.results_summary.add_physical_form { display: no
 Tällä saa piilotettua Perustiedot-näytöltä Kokoelmat-taulukosta Tila-valikosta vaihtoehtoja.
 
 ```
-/* Perustiedot-näytöltä Kokoelmat-taulukosta Tila-valikosta vaihtoehtojen piilotuksia */
+/* Piilotetaan tarpeettomia vaihtoehtoja Tila-valikosta Perustiedot-näytöltä Kokoelmat-taulukosta */
 body#catalog_detail.catalog [class="dt-select-filter"] :is([value='^local_use$'], [value='^withdrawn$'], [value='^recalled$'], [value='^restricted$'],  [value='^in_bundle$']) { display:none; }
 ```
 
