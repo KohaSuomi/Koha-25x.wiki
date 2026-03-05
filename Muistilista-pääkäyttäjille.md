@@ -78,3 +78,9 @@ Kuvailupohjia ei kopioida nexteiltä, joten muutos pitää tehdä manuaalisesti 
 ### Pyydä Finna-toimistoa laittamaan asiakastietoihin näkyville preferred_name
 
 Pyydä Finna-toimistoa laittamaan Finnaan (omaan ja Finna.fi) näkyville preferred_name-kenttä kimpan omien näkyvyys- ja muokattavuuspäätösten mukaisesti.
+
+### Käy laittamassa hyllyvarauslistan tauluasetuksiin päälle valinta "Tallenna haun ja suodatuksen tila sivun vaihtuessa"
+
+[Tiketissä #1261](https://github.com/KohaSuomi/Koha/issues/1261) on ehdotettu, että hyllyvarauslista pitäisi saada rajautumaan kirjautumiskirjaston mukaan automaattisesti. Kokeillaan kuitenkin ensin versiossa 25.05 tullutta uutta ominaisuutta, jolla saadaan taulukot muistamaan valitut suodatukset. Eli kun käyttäjä valitsee taulukosta suodatuksen ja käy muualla, muistaa taulukko valitun suodatuksen, kun käyttäjä tulee sivulle uudestaan. Suodatus pysyy tallessa session ajan eli kunnes käyttäjä kirjautuu ulos.
+
+Valinnan saa päälle näin: Mene hyllyvarauslistalle -> valitse Määritä -> laita rasti kohtaan "Tallenna haun ja suodatuksen tila sivun vaihtuessa" -> Tallenna
