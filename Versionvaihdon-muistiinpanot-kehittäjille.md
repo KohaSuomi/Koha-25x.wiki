@@ -14,6 +14,9 @@
 
    * Aja tämän jälkeen Apachen restart ja korefresh.
 
+* Nexteiltä pudotettavat branchit:
+  * ksdev/ks-0301-K25-Bug-34304-days-in-advance-hold-reminder EI SAA PÄÄTYÄ TUOTANTOIHIN. Lisää viestitäppämuutoksen kantoihin atomicupdatella ja muutos näkyy samoin tein Finnassa. Finnan pää on fiksattava kaikissa kimpoissa uuden version testi-Finnojen kanssa ja kimppojen kanssa on sovittava aikataulusta, milloinka uusi varausten noutomuistutus on valmis otettavaksi käyttöön uusissa tuotannoissa. Tiketti: https://github.com/KohaSuomi/Koha/issues/2178
+
 **Tehdään seuraavat ajot tietokantojen päivityksen yhteydessä:**
 * Vaski, OUTI ja Lastu: [Sarakeen othernames arvojen kopioiminen uuteen preferred_name-sarakkeeseen](https://github.com/KohaSuomi/Koha-25x/issues/128)
 * [Uuden delete_bibliographic_records-oikeuden asettaminen käyttäjille](github.com/KohaSuomi/Koha-25x/issues/195) **HOX!** Ei vielä tiedossa pitääkö tehdä erillinen ajo!
@@ -33,4 +36,3 @@
   * record display modification -työlalulla eli Tietuenäyttöjen mukautukset -työkalulla lisätyt säännöt 
       * additional_contents ja additional_contents_localizations -taulut, joista mukaan otetaan category = record_display
       * additional_contents.id = additional_contents_localizations.additional_content_id
-
