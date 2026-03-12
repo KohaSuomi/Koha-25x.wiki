@@ -21,6 +21,10 @@
 * Vaski, OUTI ja Lastu: [Sarakeen othernames arvojen kopioiminen uuteen preferred_name-sarakkeeseen](https://github.com/KohaSuomi/Koha-25x/issues/128)
 * [Uuden delete_bibliographic_records-oikeuden asettaminen käyttäjille](github.com/KohaSuomi/Koha-25x/issues/195) **HOX!** Ei vielä tiedossa pitääkö tehdä erillinen ajo!
 
+# Tehdään seuraavat muutokset versionvaihdon jälkeen:
+
+* Tarkistetaan, että EmailFieldPrimary-asetuksessa OFF-arvot on tyhjennetty (tässä ollut ongelmia nextien päivityksessä).
+
 # Työjärjestys
 
 * Työjärjestys on kirjattu ylös [tänne](https://github.com/KohaSuomi/koha-suomi-utility/blob/master/docs/principio.md#versiop%C3%A4ivitykset).
