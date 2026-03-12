@@ -10,3 +10,4 @@
 ## Uudet taulusarakkeet
 
 * borrowers.preferred_name
+* accountlines.old_issue_id
