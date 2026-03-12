@@ -11,3 +11,5 @@
 
 * borrowers.preferred_name
 * accountlines.old_issue_id
+* issues.checkin_library
+* old_issues.checkin_library
