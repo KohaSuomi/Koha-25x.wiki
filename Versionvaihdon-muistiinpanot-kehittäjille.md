@@ -19,7 +19,7 @@
 
 **Tehdään seuraavat ajot tietokantojen päivityksen yhteydessä:**
 * Vaski, OUTI ja Lastu: [Sarakeen othernames arvojen kopioiminen uuteen preferred_name-sarakkeeseen](https://github.com/KohaSuomi/Koha-25x/issues/128)
-* [Uuden delete_bibliographic_records-oikeuden asettaminen käyttäjille](github.com/KohaSuomi/Koha-25x/issues/195) **HOX!** Ei vielä tiedossa pitääkö tehdä erillinen ajo!
+* ~[Uuden delete_bibliographic_records-oikeuden asettaminen käyttäjille](https://github.com/KohaSuomi/Koha-25x/issues/195) **HOX!** Ei vielä tiedossa pitääkö tehdä erillinen ajo!~ ****Tehdään kaikille updatedatabase-skriptissä.****
 
 # Tehdään seuraavat muutokset versionvaihdon jälkeen:
 
