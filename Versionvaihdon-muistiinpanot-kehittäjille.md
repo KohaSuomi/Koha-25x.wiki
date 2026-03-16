@@ -16,6 +16,7 @@
 
 * Nexteiltä pudotettavat branchit:
   * ksdev/ks-0301-K25-Bug-34304-days-in-advance-hold-reminder EI SAA PÄÄTYÄ TUOTANTOIHIN. Lisää viestitäppämuutoksen kantoihin atomicupdatella ja muutos näkyy samoin tein Finnassa. Finnan pää on fiksattava kaikissa kimpoissa uuden version testi-Finnojen kanssa ja kimppojen kanssa on sovittava aikataulusta, milloinka uusi varausten noutomuistutus on valmis otettavaksi käyttöön uusissa tuotannoissa. Tiketti: https://github.com/KohaSuomi/Koha/issues/2178
+  * ksdev/ks-0275-bug-35700-Holds-reminder-cronjob-fix-triggered-switch Korjaus todettu toimimattomaksi, noutomuistutuksien lähteminen korjattu edellisen kohdan tiketissä. _Tiputettu 13.3.2026._
 
 **Tehdään seuraavat ajot tietokantojen päivityksen yhteydessä:**
 * Vaski, OUTI ja Lastu: [Sarakeen othernames arvojen kopioiminen uuteen preferred_name-sarakkeeseen](https://github.com/KohaSuomi/Koha-25x/issues/128)
