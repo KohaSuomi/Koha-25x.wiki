@@ -36,6 +36,7 @@
   * (tarvittaessa) liitännäisen repo on poistettava
   * tietokannoista on tyhjennettävä liitännäisen asetukset tauluista plugin_data ja plugin_methods
 * Tarkistetaan, että EmailFieldPrimary-asetuksessa OFF-arvot on tyhjennetty (tässä ollut ongelmia nextien päivityksessä).
+* Poistetaan Laskutustyökalu-liitännäisestä takaajan lainauskieltoon liittyvät asetukset, rimpsut [tiketissä](https://github.com/KohaSuomi/Koha/issues/2118).
 
 # Työjärjestys
 
