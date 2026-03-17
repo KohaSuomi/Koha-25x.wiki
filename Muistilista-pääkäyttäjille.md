@@ -67,6 +67,8 @@ Tarkista, että aikaisemmin järjestelmäasetuksena olleet ohjeistukset ovat sii
 
 Luokitussääntöjä ei kopioida nexteiltä, joten käy valitsemassa YKL-luokitusjärjestelmälle luokitussäännöksi KohaSuomi.
 
+Mene Ylläpito -> Luokitusjärjestelmät
+
 Ennen kuin voit vaihtaa luokitusoppaan (filing rule), pitää sinun ensin luoda uusi luokitusopas:
 
 1. Valitse Uusi luokitusopas (new filing rule)
