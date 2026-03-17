@@ -74,6 +74,9 @@ Ennen kuin voit vaihtaa luokitusoppaan (filing rule), pitää sinun ensin luoda 
 3. Kuvaus (description): Koha-Suomen luokitusopas
 4. Luokitussysteemi (filing routine): KohaSuomi
 5. Tallenna
+
+<img width="717" height="259" alt="kuva" src="https://github.com/user-attachments/assets/c67fa49a-ba49-4d1e-b9c4-3f6851b1404c" />
+
 6. Valitse sitten Muokkaa YKL-nimisen luokitusjärjestelmän (classification source) kohdalta.
 7. Valitse Luokitusopas-valikosta (filing rule) juuri lisäämäsi KohaSuomi
 8. Tallenna
