@@ -63,9 +63,22 @@ Käy läpi Ylläpidossa Taulujen asetukset ja muokkaa kimpan päätöksen mukais
 
 Tarkista, että aikaisemmin järjestelmäasetuksena olleet ohjeistukset ovat siirtyneet oikein HTML-muokkauksiksi. Esim. stafflogininstructions.
 
-### Käy valitsemassa luokitussäännöksi KohaSuomi YKL-luokitusjärjestelmälle
+### Käy lisäämässä ja vaihtamasssa luokitussäännöksi KohaSuomi YKL-luokitusjärjestelmälle
 
 Luokitussääntöjä ei kopioida nexteiltä, joten käy valitsemassa YKL-luokitusjärjestelmälle luokitussäännöksi KohaSuomi.
+
+Ennen kuin voit vaihtaa luokitusoppaan (filing rule), pitää sinun ensin luoda uusi luokitusopas:
+
+1. Valitse Uusi luokitusopas (new filing rule)
+2. Luokitusoppaan tunnus (filing rule code): KohaSuomi
+3. Kuvaus (description): Koha-Suomen luokitusopas
+4. Luokitussysteemi (filing routine): KohaSuomi
+5. Tallenna
+6. Valitse sitten Muokkaa YKL-nimisen luokitusjärjestelmän (classification source) kohdalta.
+7. Valitse Luokitusopas-valikosta (filing rule) juuri lisäämäsi KohaSuomi
+8. Tallenna
+
+Sen jälkeen YKL-luokitusjärjestelmä pitäisi näyttää tältä taulukossa:
 
 <img width="920" height="380" alt="kuva" src="https://github.com/user-attachments/assets/d8433707-c483-41b7-8e6b-adde174b4798" />
 
