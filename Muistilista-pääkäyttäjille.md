@@ -82,6 +82,8 @@ Sen jälkeen YKL-luokitusjärjestelmä pitäisi näyttää tältä taulukossa:
 
 <img width="920" height="380" alt="kuva" src="https://github.com/user-attachments/assets/d8433707-c483-41b7-8e6b-adde174b4798" />
 
+Muut vanhat luokitusoppaat (outi/lumme/helle) voi poistaa sen jälkeen. Niitä ei enää tarvita.
+
 ### Käy valitsemassa kuvailupohjiin oikea signumbuilder
 
 Versionvaihdossa poistuu kaikki muut signumbuilderit paitsi _signum_builder_ks.pl_ ja _fi_signumbuilder_942k_branchloc_942hm.pl_ (Vaaran kuntalyhennettä varten). Varmista, että kaikissa käytössä olevissa kuvailupohjissa on 952$o-kentässä oikea liitännäinen valittuna.
