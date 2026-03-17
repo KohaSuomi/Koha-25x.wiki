@@ -2,7 +2,7 @@
 
 * pysäytetään viestiliikenne su-iltana
 * ajetaan ODUE:t, PREDUEDGST ja DUEDGST viestijonoon valmiiksi maanantaina -> lähetys sitten kun viestiliikenne taas käynnistetään
-* Kimppojen asiakasviestien käynnistäminen-tiketit
+* [Kimppojen asiakasviestien käynnistäminen-tiketit ](https://github.com/KohaSuomi/Koha-25x/issues?q=is%3Aissue+is%3Aopen+asiakasviestinn%C3%A4n)
 * ajetaan maksut
 * muistetaan tarkistaa että pluginien ym. cronjobit on linkitettu oikein cronjobs-hakemistoon
 
@@ -33,7 +33,7 @@
 # Tehdään seuraavat muutokset versionvaihdon jälkeen:
 
 * otetaan käytöstä pois liitännäinen koha-plugin-intranetjs-hide-patron-protected
-  * liitännäisen repo on poistettava
+  * (tarvittaessa) liitännäisen repo on poistettava
   * tietokannoista on tyhjennettävä liitännäisen asetukset tauluista plugin_data ja plugin_methods
 * Tarkistetaan, että EmailFieldPrimary-asetuksessa OFF-arvot on tyhjennetty (tässä ollut ongelmia nextien päivityksessä).
 
