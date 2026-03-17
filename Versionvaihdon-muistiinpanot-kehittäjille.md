@@ -32,6 +32,9 @@
 
 # Tehdään seuraavat muutokset versionvaihdon jälkeen:
 
+* otetaan käytöstä pois liitännäinen koha-plugin-intranetjs-hide-patron-protected
+  * liitännäisen repo on poistettava
+  * tietokannoista on tyhjennettävä liitännäisen asetukset tauluista plugin_data ja plugin_methods
 * Tarkistetaan, että EmailFieldPrimary-asetuksessa OFF-arvot on tyhjennetty (tässä ollut ongelmia nextien päivityksessä).
 
 # Työjärjestys
