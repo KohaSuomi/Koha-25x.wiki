@@ -1,3 +1,11 @@
+# Cronit
+
+* pysäytetään viestiliikenne su-iltana
+* ajetaan ODUE:t, PREDUEDGST ja DUEDGST viestijonoon valmiiksi maanantaina -> lähetys sitten kun viestiliikenne taas käynnistetään
+* Kimppojen asiakasviestien käynnistäminen-tiketit
+* ajetaan maksut
+* muistetaan tarkistaa että pluginien ym. cronjobit on linkitettu oikein cronjobs-hakemistoon
+
 # Tehdään seuraavat muutokset ennen versionvaihtoa:
 
 * Redusoidaan nextit tuotannosta (näin jatkossa, tällä kertaa nextit luotiin testien pohjalta)
@@ -29,14 +37,6 @@
 # Työjärjestys
 
 * Työjärjestys on kirjattu ylös [tänne](https://github.com/KohaSuomi/koha-suomi-utility/blob/master/docs/principio.md#versiop%C3%A4ivitykset).
-
-# Cronit
-
-* pysäytetään viestiliikenne su-iltana
-* ajetaan ODUE:t, PREDUEDGST ja DUEDGST viestijonoon valmiiksi maanantaina -> lähetys sitten kun viestiliikenne taas käynnistetään
-* Kimppojen asiakasviestien käynnistäminen-tiketit
-* ajetaan maksut
-* muistetaan tarkistaa että pluginien ym. cronjobit on linkitettu oikein cronjobs-hakemistoon
 
 # Nexteiltä kopioitavat tiedot
 
