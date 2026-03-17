@@ -32,6 +32,12 @@
 
 # Cronit
 
+* pysäytetään viestiliikenne su-iltana
+* ajetaan ODUE:t, PREDUEDGST ja DUEDGST viestijonoon valmiiksi maanantaina -> lähetys sitten kun viestiliikenne taas käynnistetään
+* Kimppojen asiakasviestien käynnistäminen-tiketit
+* ajetaan maksut
+* muistetaan tarkistaa että pluginien ym. cronjobit on linkitettu oikein cronjobs-hakemistoon
+
 # Nexteiltä kopioitavat tiedot
 
 * next-kannoista kopioidaan tuotantoon:
