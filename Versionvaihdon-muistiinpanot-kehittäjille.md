@@ -1,3 +1,7 @@
+# Versionvaihdon aloitus
+
+* Luodaan tiketti sähköpostien lähetyksen tsekkaukselle
+
 # Cronit
 
 * pysäytetään viestiliikenne su-iltana
