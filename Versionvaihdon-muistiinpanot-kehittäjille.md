@@ -1,6 +1,6 @@
 # Versionvaihdon aloitus
 
-* Luodaan tiketti sähköpostien lähetyksen tsekkaukselle
+* Luodaan tiketti sähköpostien lähetyksen tsekkaukselle (tarkistettava, että dkim:t, dmarc:it OK)
 
 # Cronit
 
