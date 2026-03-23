@@ -8,6 +8,7 @@ Pvm|Muutos
 19.12.2025| Lisätty Tiedonhaun vapaaehtoisiin Piilota Perustiedot-näytöltä Kokoelmat-taulukosta Tila-valikosta vaihtoehtoja
 13.2.2026 | Poistettu Piilota varausruudusta asiakkaan yhteystiedot -kohdasta alin rimpsu, koska se piilotti palautus-sivulla mahdollisuuden vaihtaa kirjastoa.
 25.2.2026 | Muutettu Piilota varausruudusta asiakkaan yhteystiedot, kun käytössä automaattinen varauksen kiinni jääminen -kohdasta boremail-kohta toisenlaiseksi
+23.3.2026 | Lisätty Tiedonhaku-osion vapaaehtoisiin Muuta Kokoelmat-taulukko Perustiedot-näytöllä koko näytön levyiseksi
 
 ## Toimivaksi testatut
 
@@ -856,6 +857,25 @@ Tällä saa piilotettua Perustiedot-näytöltä Kokoelmat-taulukosta Tila-valiko
 body#catalog_detail.catalog [class="dt-select-filter"] :is([value='^local_use$'], [value='^withdrawn$'], [value='^recalled$'], [value='^restricted$'],  [value='^in_bundle$']) { display:none; }
 ```
 
+#### Muuta Kokoelmat-taulukko Perustiedot-näytöllä koko näytön levyiseksi
+
+Liittyy tikettiin [Koha-25 #231](https://github.com/KohaSuomi/Koha-25x/issues/231)
+
+```
+/* Perustiedot - näytön kokoelmat-taulukon sijoittelu vasempaan reunaan */
+@media only screen and (min-width: 1000px) {
+  body#catalog_detail div#catalogue_detail_biblio {
+  	min-height: 28rem;
+  }
+  body#catalog_detail div#bibliodetails {
+	position: absolute;
+	left: 1rem;
+    width: 100%;
+    padding-right: 2rem;
+    padding-bottom: 4rem;
+  }
+}
+```
 
 ## Varaukset
 
