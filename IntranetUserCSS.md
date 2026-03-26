@@ -9,6 +9,7 @@ Pvm|Muutos
 13.2.2026 | Poistettu Piilota varausruudusta asiakkaan yhteystiedot -kohdasta alin rimpsu, koska se piilotti palautus-sivulla mahdollisuuden vaihtaa kirjastoa.
 25.2.2026 | Muutettu Piilota varausruudusta asiakkaan yhteystiedot, kun käytössä automaattinen varauksen kiinni jääminen -kohdasta boremail-kohta toisenlaiseksi
 23.3.2026 | Lisätty Tiedonhaku-osion vapaaehtoisiin Muuta Kokoelmat-taulukko Perustiedot-näytöllä koko näytön levyiseksi
+26.3.2026 | Lisätty Lainaus ja palautus vapaaehtoisiin Piilota Kerättävät käyttövaraukset-painike lainaus ja palautus-sivulta
 
 ## Toimivaksi testatut
 
@@ -535,6 +536,13 @@ div.circ-nav-menu a[href*="/cgi-bin/koha/circ/renew.pl"] { display: none; }
 /* Piilota 'Peruuta varaus' nappi varausvaroituksesta Kuljetukset ja siirrot -sivulla */
 div#transfer_confirm.modal div.modal-footer div:has(input[value="cud-KillReserved"]) { display: none; }
 div#transfer_confirm.modal div.modal-footer div:has(input[value="cud-KillWaiting"]) { display: none; }
+```
+
+#### Piilota Kerättävät käyttövaraukset-painike lainaus ja palautus-sivulta
+
+```
+/* Piilota Kerättävät käyttövaraukset-painike lainaus ja palautus-sivulta */
+body#circ_circulation-home .circ-button.bookings-to-collect { display: none; }
 ```
 
 ## Lainaaminen
