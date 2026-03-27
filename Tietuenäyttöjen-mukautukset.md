@@ -22,6 +22,7 @@ Englanniksi:
   </span>
 [% END %]
 
+<!-- Sidostyyppi -->
 [% IF record.subfield('020' , 'q') %]
   <span class="results_summary binding">
       <span class="label">Binding form: </span>
@@ -29,6 +30,7 @@ Englanniksi:
   </span>
 [% END %]
 
+<!-- Ikäraja -->
 [% IF record.subfield('049','c') %]
   <span class="results_summary agelimit">
       <span class="label">Age limit: </span>
@@ -37,7 +39,6 @@ Englanniksi:
 [% END %]
 
 <!-- Tuottajan maa -->
-
 [% SET values = [] %]
 
 [% FOREACH f IN record.fields %]
